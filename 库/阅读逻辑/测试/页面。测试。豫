@@ -24,7 +24,11 @@
 　　或有（「缀」于得「项」于得「尾」）则（（「查串」
 　　　于「说明」曰（『补全阅读页：』接（「项」中「零」））
 　　　于「期望」曰（「项」中「四」）
-　　　于「实际」曰（「补全阅读页」于「网页」曰（「项」中「零」）于「门户来源」曰（「项」中「一」）于「编号」曰（「项」中「二」）于「文件」曰（「项」中「三」）））而后
+　　　于「实际」曰（「补全阅读页」
+　　　　于「网页」曰（「项」中「零」）
+　　　　于「门户来源」曰（「项」中「一」）
+　　　　于「编号」曰（「项」中「二」）
+　　　　于「文件」曰（「项」中「三」）））而后
 　　　（「查补全们」于「尾」））
 也。
 
@@ -1432,7 +1436,10 @@ b。豫</p><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;r
 说明"></a></template>』
 　　）
 　】）。
-「查串」于「说明」曰『非数组得空模板』于「期望」曰『<template id="限定引用资料"></template>』于「实际」曰（「限定引用模板」于（「结绳字符串」于『x』）于『han』）。
+「查串」
+　于「说明」曰『非数组得空模板』
+　于「期望」曰『<template id="限定引用资料"></template>』
+　于「实际」曰（「限定引用模板」于（「结绳字符串」于『x』）于『han』）。
 「：汉语：用旧 阅读入口 对假 R2 的实际响应（状态、Location、页面 HTML）核对本库各构造函数按同样的分支拼出的结果。「门户」取默认来源。
 　　文言：阅读入口之各响应。：」
 「默认」乃「文」也。
@@ -1441,7 +1448,11 @@ b。豫</p><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;r
 「查串」
 　于「说明」曰『入口：文档无映射：例。豫』
 　于「期望」曰『<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>包文件阅读</title><style>body{margin:2rem;font:17px/1.7 system-ui;padding-bottom:5rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}.line{display:block}.line:target{background:#fff3b0}.num{display:inline-block;min-width:4em;color:#777}</style><body><h1>例。豫</h1><p>此文件暂无生成文档。可切换源代码，或查看文档目录。</p><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;right:1rem;z-index:2147483647;background:#fff;color:#222;border:1px solid #888;padding:.7rem;max-width:90vw;writing-mode:horizontal-tb"><a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa">包首页</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/docs">文档目录</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/files">所有文件</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%E4%BE%8B%E3%80%82%E8%B1%AB&amp;view=docs">文档</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%E4%BE%8B%E3%80%82%E8%B1%AB&amp;view=source">源代码</a></nav></body></html>』
-　于「实际」曰（「阅读提示页」于「门户来源」曰「默认」于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』于「文件」曰『例。豫』于「正文」曰（「提示体暂无文档」于『例。豫』））。
+　于「实际」曰（「阅读提示页」
+　　于「门户来源」曰「默认」
+　　于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』
+　　于「文件」曰『例。豫』
+　　于「正文」曰（「提示体暂无文档」于『例。豫』））。
 「查串」
 　于「说明」曰『入口：文档映射命中：接口/模块-7.html』
 　于「期望」曰『/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/%E6%8E%A5%E5%8F%A3/%E6%A8%A1%E5%9D%97-7.html?reader=1&file=%E4%BE%8B%E3%80%82%E8%B1%AB』
@@ -1449,7 +1460,11 @@ b。豫</p><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;r
 「查串」
 　于「说明」曰『入口：文档映射失败：例。豫』
 　于「期望」曰『<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>包文件阅读</title><style>body{margin:2rem;font:17px/1.7 system-ui;padding-bottom:5rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}.line{display:block}.line:target{background:#fff3b0}.num{display:inline-block;min-width:4em;color:#777}</style><body><h1>例。豫</h1><p>文档映射暂不可用，可切换源码或查看文档目录。</p><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;right:1rem;z-index:2147483647;background:#fff;color:#222;border:1px solid #888;padding:.7rem;max-width:90vw;writing-mode:horizontal-tb"><a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa">包首页</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/docs">文档目录</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/files">所有文件</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%E4%BE%8B%E3%80%82%E8%B1%AB&amp;view=docs">文档</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%E4%BE%8B%E3%80%82%E8%B1%AB&amp;view=source">源代码</a></nav></body></html>』
-　于「实际」曰（「阅读提示页」于「门户来源」曰「默认」于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』于「文件」曰『例。豫』于「正文」曰（「提示体映射不可用」于『例。豫』））。
+　于「实际」曰（「阅读提示页」
+　　于「门户来源」曰「默认」
+　　于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』
+　　于「文件」曰『例。豫』
+　　于「正文」曰（「提示体映射不可用」于『例。豫』））。
 「查串」
 　于「说明」曰『入口：无此文件：例。豫』
 　于「期望」曰『<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>包文件阅读</title><style>body{margin:2rem;font:17px/1.7 system-ui;padding-bottom:5rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}.line{display:block}.line:target{background:#fff3b0}.num{display:inline-block;min-width:4em;color:#777}</style><body>该修订没有此文件，或上传尚未完成。<nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;right:1rem;z-index:2147483647;background:#fff;color:#222;border:1px solid #888;padding:.7rem;max-width:90vw;writing-mode:horizontal-tb"><a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa">包首页</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/docs">文档目录</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/files">所有文件</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%E4%BE%8B%E3%80%82%E8%B1%AB&amp;view=docs">文档</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%E4%BE%8B%E3%80%82%E8%B1%AB&amp;view=source">源代码</a></nav></body></html>』
@@ -1461,7 +1476,11 @@ b。豫</p><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;r
 「查串」
 　于「说明」曰『入口：文档无映射：含 空格&符号。豫』
 　于「期望」曰『<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>包文件阅读</title><style>body{margin:2rem;font:17px/1.7 system-ui;padding-bottom:5rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}.line{display:block}.line:target{background:#fff3b0}.num{display:inline-block;min-width:4em;color:#777}</style><body><h1>含 空格&amp;符号。豫</h1><p>此文件暂无生成文档。可切换源代码，或查看文档目录。</p><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;right:1rem;z-index:2147483647;background:#fff;color:#222;border:1px solid #888;padding:.7rem;max-width:90vw;writing-mode:horizontal-tb"><a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa">包首页</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/docs">文档目录</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/files">所有文件</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%E5%90%AB+%E7%A9%BA%E6%A0%BC%26%E7%AC%A6%E5%8F%B7%E3%80%82%E8%B1%AB&amp;view=docs">文档</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%E5%90%AB+%E7%A9%BA%E6%A0%BC%26%E7%AC%A6%E5%8F%B7%E3%80%82%E8%B1%AB&amp;view=source">源代码</a></nav></body></html>』
-　于「实际」曰（「阅读提示页」于「门户来源」曰「默认」于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』于「文件」曰『含 空格&符号。豫』于「正文」曰（「提示体暂无文档」于『含 空格&符号。豫』））。
+　于「实际」曰（「阅读提示页」
+　　于「门户来源」曰「默认」
+　　于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』
+　　于「文件」曰『含 空格&符号。豫』
+　　于「正文」曰（「提示体暂无文档」于『含 空格&符号。豫』））。
 「查串」
 　于「说明」曰『入口：文档映射命中：接口/模块-7.html』
 　于「期望」曰『/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/%E6%8E%A5%E5%8F%A3/%E6%A8%A1%E5%9D%97-7.html?reader=1&file=%E5%90%AB+%E7%A9%BA%E6%A0%BC%26%E7%AC%A6%E5%8F%B7%E3%80%82%E8%B1%AB』
@@ -1469,11 +1488,19 @@ b。豫</p><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;r
 「查串」
 　于「说明」曰『入口：文档映射失败：含 空格&符号。豫』
 　于「期望」曰『<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>包文件阅读</title><style>body{margin:2rem;font:17px/1.7 system-ui;padding-bottom:5rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}.line{display:block}.line:target{background:#fff3b0}.num{display:inline-block;min-width:4em;color:#777}</style><body><h1>含 空格&amp;符号。豫</h1><p>文档映射暂不可用，可切换源码或查看文档目录。</p><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;right:1rem;z-index:2147483647;background:#fff;color:#222;border:1px solid #888;padding:.7rem;max-width:90vw;writing-mode:horizontal-tb"><a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa">包首页</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/docs">文档目录</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/files">所有文件</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%E5%90%AB+%E7%A9%BA%E6%A0%BC%26%E7%AC%A6%E5%8F%B7%E3%80%82%E8%B1%AB&amp;view=docs">文档</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%E5%90%AB+%E7%A9%BA%E6%A0%BC%26%E7%AC%A6%E5%8F%B7%E3%80%82%E8%B1%AB&amp;view=source">源代码</a></nav></body></html>』
-　于「实际」曰（「阅读提示页」于「门户来源」曰「默认」于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』于「文件」曰『含 空格&符号。豫』于「正文」曰（「提示体映射不可用」于『含 空格&符号。豫』））。
+　于「实际」曰（「阅读提示页」
+　　于「门户来源」曰「默认」
+　　于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』
+　　于「文件」曰『含 空格&符号。豫』
+　　于「正文」曰（「提示体映射不可用」于『含 空格&符号。豫』））。
 「查串」
 　于「说明」曰『入口：无此文件：含 空格&符号。豫』
 　于「期望」曰『<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>包文件阅读</title><style>body{margin:2rem;font:17px/1.7 system-ui;padding-bottom:5rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}.line{display:block}.line:target{background:#fff3b0}.num{display:inline-block;min-width:4em;color:#777}</style><body>该修订没有此文件，或上传尚未完成。<nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;right:1rem;z-index:2147483647;background:#fff;color:#222;border:1px solid #888;padding:.7rem;max-width:90vw;writing-mode:horizontal-tb"><a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa">包首页</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/docs">文档目录</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/files">所有文件</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%E5%90%AB+%E7%A9%BA%E6%A0%BC%26%E7%AC%A6%E5%8F%B7%E3%80%82%E8%B1%AB&amp;view=docs">文档</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%E5%90%AB+%E7%A9%BA%E6%A0%BC%26%E7%AC%A6%E5%8F%B7%E3%80%82%E8%B1%AB&amp;view=source">源代码</a></nav></body></html>』
-　于「实际」曰（「阅读提示页」于「门户来源」曰「默认」于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』于「文件」曰『含 空格&符号。豫』于「正文」曰「提示体无此文件」）。
+　于「实际」曰（「阅读提示页」
+　　于「门户来源」曰「默认」
+　　于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』
+　　于「文件」曰『含 空格&符号。豫』
+　　于「正文」曰「提示体无此文件」）。
 「查串」
 　于「说明」曰『入口：源码有源码浏览：含 空格&符号。豫』
 　于「期望」曰『/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/%E6%BA%90%E7%A0%81%E6%B5%8F%E8%A7%88/index.html?reader=1&file=%E5%90%AB+%E7%A9%BA%E6%A0%BC%26%E7%AC%A6%E5%8F%B7%E3%80%82%E8%B1%AB』
@@ -1481,7 +1508,11 @@ b。豫</p><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;r
 「查串」
 　于「说明」曰『入口：文档无映射：目录/深层。豫』
 　于「期望」曰『<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>包文件阅读</title><style>body{margin:2rem;font:17px/1.7 system-ui;padding-bottom:5rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}.line{display:block}.line:target{background:#fff3b0}.num{display:inline-block;min-width:4em;color:#777}</style><body><h1>目录/深层。豫</h1><p>此文件暂无生成文档。可切换源代码，或查看文档目录。</p><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;right:1rem;z-index:2147483647;background:#fff;color:#222;border:1px solid #888;padding:.7rem;max-width:90vw;writing-mode:horizontal-tb"><a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa">包首页</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/docs">文档目录</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/files">所有文件</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%E7%9B%AE%E5%BD%95%2F%E6%B7%B1%E5%B1%82%E3%80%82%E8%B1%AB&amp;view=docs">文档</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%E7%9B%AE%E5%BD%95%2F%E6%B7%B1%E5%B1%82%E3%80%82%E8%B1%AB&amp;view=source">源代码</a></nav></body></html>』
-　于「实际」曰（「阅读提示页」于「门户来源」曰「默认」于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』于「文件」曰『目录/深层。豫』于「正文」曰（「提示体暂无文档」于『目录/深层。豫』））。
+　于「实际」曰（「阅读提示页」
+　　于「门户来源」曰「默认」
+　　于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』
+　　于「文件」曰『目录/深层。豫』
+　　于「正文」曰（「提示体暂无文档」于『目录/深层。豫』））。
 「查串」
 　于「说明」曰『入口：文档映射命中：接口/模块-7.html』
 　于「期望」曰『/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/%E6%8E%A5%E5%8F%A3/%E6%A8%A1%E5%9D%97-7.html?reader=1&file=%E7%9B%AE%E5%BD%95%2F%E6%B7%B1%E5%B1%82%E3%80%82%E8%B1%AB』
@@ -1489,11 +1520,19 @@ b。豫</p><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;r
 「查串」
 　于「说明」曰『入口：文档映射失败：目录/深层。豫』
 　于「期望」曰『<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>包文件阅读</title><style>body{margin:2rem;font:17px/1.7 system-ui;padding-bottom:5rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}.line{display:block}.line:target{background:#fff3b0}.num{display:inline-block;min-width:4em;color:#777}</style><body><h1>目录/深层。豫</h1><p>文档映射暂不可用，可切换源码或查看文档目录。</p><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;right:1rem;z-index:2147483647;background:#fff;color:#222;border:1px solid #888;padding:.7rem;max-width:90vw;writing-mode:horizontal-tb"><a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa">包首页</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/docs">文档目录</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/files">所有文件</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%E7%9B%AE%E5%BD%95%2F%E6%B7%B1%E5%B1%82%E3%80%82%E8%B1%AB&amp;view=docs">文档</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%E7%9B%AE%E5%BD%95%2F%E6%B7%B1%E5%B1%82%E3%80%82%E8%B1%AB&amp;view=source">源代码</a></nav></body></html>』
-　于「实际」曰（「阅读提示页」于「门户来源」曰「默认」于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』于「文件」曰『目录/深层。豫』于「正文」曰（「提示体映射不可用」于『目录/深层。豫』））。
+　于「实际」曰（「阅读提示页」
+　　于「门户来源」曰「默认」
+　　于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』
+　　于「文件」曰『目录/深层。豫』
+　　于「正文」曰（「提示体映射不可用」于『目录/深层。豫』））。
 「查串」
 　于「说明」曰『入口：无此文件：目录/深层。豫』
 　于「期望」曰『<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>包文件阅读</title><style>body{margin:2rem;font:17px/1.7 system-ui;padding-bottom:5rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}.line{display:block}.line:target{background:#fff3b0}.num{display:inline-block;min-width:4em;color:#777}</style><body>该修订没有此文件，或上传尚未完成。<nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;right:1rem;z-index:2147483647;background:#fff;color:#222;border:1px solid #888;padding:.7rem;max-width:90vw;writing-mode:horizontal-tb"><a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa">包首页</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/docs">文档目录</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/files">所有文件</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%E7%9B%AE%E5%BD%95%2F%E6%B7%B1%E5%B1%82%E3%80%82%E8%B1%AB&amp;view=docs">文档</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%E7%9B%AE%E5%BD%95%2F%E6%B7%B1%E5%B1%82%E3%80%82%E8%B1%AB&amp;view=source">源代码</a></nav></body></html>』
-　于「实际」曰（「阅读提示页」于「门户来源」曰「默认」于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』于「文件」曰『目录/深层。豫』于「正文」曰「提示体无此文件」）。
+　于「实际」曰（「阅读提示页」
+　　于「门户来源」曰「默认」
+　　于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』
+　　于「文件」曰『目录/深层。豫』
+　　于「正文」曰「提示体无此文件」）。
 「查串」
 　于「说明」曰『入口：源码有源码浏览：目录/深层。豫』
 　于「期望」曰『/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/%E6%BA%90%E7%A0%81%E6%B5%8F%E8%A7%88/index.html?reader=1&file=%E7%9B%AE%E5%BD%95%2F%E6%B7%B1%E5%B1%82%E3%80%82%E8%B1%AB』
@@ -1501,7 +1540,11 @@ b。豫</p><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;r
 「查串」
 　于「说明」曰『入口：文档无映射：绑定.c』
 　于「期望」曰『<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>包文件阅读</title><style>body{margin:2rem;font:17px/1.7 system-ui;padding-bottom:5rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}.line{display:block}.line:target{background:#fff3b0}.num{display:inline-block;min-width:4em;color:#777}</style><body><h1>绑定.c</h1><p>此文件暂无生成文档。可切换源代码，或查看文档目录。</p><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;right:1rem;z-index:2147483647;background:#fff;color:#222;border:1px solid #888;padding:.7rem;max-width:90vw;writing-mode:horizontal-tb"><a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa">包首页</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/docs">文档目录</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/files">所有文件</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%E7%BB%91%E5%AE%9A.c&amp;view=docs">文档</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%E7%BB%91%E5%AE%9A.c&amp;view=source">源代码</a></nav></body></html>』
-　于「实际」曰（「阅读提示页」于「门户来源」曰「默认」于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』于「文件」曰『绑定.c』于「正文」曰（「提示体暂无文档」于『绑定.c』））。
+　于「实际」曰（「阅读提示页」
+　　于「门户来源」曰「默认」
+　　于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』
+　　于「文件」曰『绑定.c』
+　　于「正文」曰（「提示体暂无文档」于『绑定.c』））。
 「查串」
 　于「说明」曰『入口：文档映射命中：接口/模块-7.html』
 　于「期望」曰『/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/%E6%8E%A5%E5%8F%A3/%E6%A8%A1%E5%9D%97-7.html?reader=1&file=%E7%BB%91%E5%AE%9A.c』
@@ -1509,7 +1552,11 @@ b。豫</p><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;r
 「查串」
 　于「说明」曰『入口：文档映射失败：绑定.c』
 　于「期望」曰『<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>包文件阅读</title><style>body{margin:2rem;font:17px/1.7 system-ui;padding-bottom:5rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}.line{display:block}.line:target{background:#fff3b0}.num{display:inline-block;min-width:4em;color:#777}</style><body><h1>绑定.c</h1><p>文档映射暂不可用，可切换源码或查看文档目录。</p><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;right:1rem;z-index:2147483647;background:#fff;color:#222;border:1px solid #888;padding:.7rem;max-width:90vw;writing-mode:horizontal-tb"><a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa">包首页</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/docs">文档目录</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/files">所有文件</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%E7%BB%91%E5%AE%9A.c&amp;view=docs">文档</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%E7%BB%91%E5%AE%9A.c&amp;view=source">源代码</a></nav></body></html>』
-　于「实际」曰（「阅读提示页」于「门户来源」曰「默认」于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』于「文件」曰『绑定.c』于「正文」曰（「提示体映射不可用」于『绑定.c』））。
+　于「实际」曰（「阅读提示页」
+　　于「门户来源」曰「默认」
+　　于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』
+　　于「文件」曰『绑定.c』
+　　于「正文」曰（「提示体映射不可用」于『绑定.c』））。
 「查串」
 　于「说明」曰『入口：无此文件：绑定.c』
 　于「期望」曰『<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>包文件阅读</title><style>body{margin:2rem;font:17px/1.7 system-ui;padding-bottom:5rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}.line{display:block}.line:target{background:#fff3b0}.num{display:inline-block;min-width:4em;color:#777}</style><body>该修订没有此文件，或上传尚未完成。<nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;right:1rem;z-index:2147483647;background:#fff;color:#222;border:1px solid #888;padding:.7rem;max-width:90vw;writing-mode:horizontal-tb"><a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa">包首页</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/docs">文档目录</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/files">所有文件</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%E7%BB%91%E5%AE%9A.c&amp;view=docs">文档</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%E7%BB%91%E5%AE%9A.c&amp;view=source">源代码</a></nav></body></html>』
@@ -1521,11 +1568,18 @@ b。豫</p><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;r
 　　于「门户来源」曰「默认」
 　　于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』
 　　于「文件」曰『绑定.c』
-　　于「正文」曰（「源码预览体」于「文件」曰『绑定.c』于「下载地址」曰（「源码文件下载地址」于「门户来源」曰「默认」于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』于「文件」曰『绑定.c』）于「文本」曰『源码』））。
+　　于「正文」曰（「源码预览体」
+　　　于「文件」曰『绑定.c』
+　　　于「下载地址」曰（「源码文件下载地址」于「门户来源」曰「默认」于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』于「文件」曰『绑定.c』）
+　　　于「文本」曰『源码』））。
 「查串」
 　于「说明」曰『入口：文档无映射：😀。txt』
 　于「期望」曰『<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>包文件阅读</title><style>body{margin:2rem;font:17px/1.7 system-ui;padding-bottom:5rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}.line{display:block}.line:target{background:#fff3b0}.num{display:inline-block;min-width:4em;color:#777}</style><body><h1>😀。txt</h1><p>此文件暂无生成文档。可切换源代码，或查看文档目录。</p><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;right:1rem;z-index:2147483647;background:#fff;color:#222;border:1px solid #888;padding:.7rem;max-width:90vw;writing-mode:horizontal-tb"><a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa">包首页</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/docs">文档目录</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/files">所有文件</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%F0%9F%98%80%E3%80%82txt&amp;view=docs">文档</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%F0%9F%98%80%E3%80%82txt&amp;view=source">源代码</a></nav></body></html>』
-　于「实际」曰（「阅读提示页」于「门户来源」曰「默认」于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』于「文件」曰『😀。txt』于「正文」曰（「提示体暂无文档」于『😀。txt』））。
+　于「实际」曰（「阅读提示页」
+　　于「门户来源」曰「默认」
+　　于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』
+　　于「文件」曰『😀。txt』
+　　于「正文」曰（「提示体暂无文档」于『😀。txt』））。
 「查串」
 　于「说明」曰『入口：文档映射命中：接口/模块-7.html』
 　于「期望」曰『/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/%E6%8E%A5%E5%8F%A3/%E6%A8%A1%E5%9D%97-7.html?reader=1&file=%F0%9F%98%80%E3%80%82txt』
@@ -1533,7 +1587,11 @@ b。豫</p><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;r
 「查串」
 　于「说明」曰『入口：文档映射失败：😀。txt』
 　于「期望」曰『<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>包文件阅读</title><style>body{margin:2rem;font:17px/1.7 system-ui;padding-bottom:5rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}.line{display:block}.line:target{background:#fff3b0}.num{display:inline-block;min-width:4em;color:#777}</style><body><h1>😀。txt</h1><p>文档映射暂不可用，可切换源码或查看文档目录。</p><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;right:1rem;z-index:2147483647;background:#fff;color:#222;border:1px solid #888;padding:.7rem;max-width:90vw;writing-mode:horizontal-tb"><a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa">包首页</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/docs">文档目录</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/files">所有文件</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%F0%9F%98%80%E3%80%82txt&amp;view=docs">文档</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%F0%9F%98%80%E3%80%82txt&amp;view=source">源代码</a></nav></body></html>』
-　于「实际」曰（「阅读提示页」于「门户来源」曰「默认」于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』于「文件」曰『😀。txt』于「正文」曰（「提示体映射不可用」于『😀。txt』））。
+　于「实际」曰（「阅读提示页」
+　　于「门户来源」曰「默认」
+　　于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』
+　　于「文件」曰『😀。txt』
+　　于「正文」曰（「提示体映射不可用」于『😀。txt』））。
 「查串」
 　于「说明」曰『入口：无此文件：😀。txt』
 　于「期望」曰『<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>包文件阅读</title><style>body{margin:2rem;font:17px/1.7 system-ui;padding-bottom:5rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}.line{display:block}.line:target{background:#fff3b0}.num{display:inline-block;min-width:4em;color:#777}</style><body>该修订没有此文件，或上传尚未完成。<nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;right:1rem;z-index:2147483647;background:#fff;color:#222;border:1px solid #888;padding:.7rem;max-width:90vw;writing-mode:horizontal-tb"><a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa">包首页</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/docs">文档目录</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/files">所有文件</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%F0%9F%98%80%E3%80%82txt&amp;view=docs">文档</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%F0%9F%98%80%E3%80%82txt&amp;view=source">源代码</a></nav></body></html>』
@@ -1545,7 +1603,10 @@ b。豫</p><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;r
 　　于「门户来源」曰「默认」
 　　于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』
 　　于「文件」曰『😀。txt』
-　　于「正文」曰（「源码预览体」于「文件」曰『😀。txt』于「下载地址」曰（「源码文件下载地址」于「门户来源」曰「默认」于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』于「文件」曰『😀。txt』）于「文本」曰『源码』））。
+　　于「正文」曰（「源码预览体」
+　　　于「文件」曰『😀。txt』
+　　　于「下载地址」曰（「源码文件下载地址」于「门户来源」曰「默认」于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』于「文件」曰『😀。txt』）
+　　　于「文本」曰『源码』））。
 「查串」
 　于「说明」曰『入口：参数无效路径：../x』
 　于「期望」曰『<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>包文件阅读</title><style>body{margin:2rem;font:17px/1.7 system-ui;padding-bottom:5rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}.line{display:block}.line:target{background:#fff3b0}.num{display:inline-block;min-width:4em;color:#777}</style><body>文件参数无效<nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;right:1rem;z-index:2147483647;background:#fff;color:#222;border:1px solid #888;padding:.7rem;max-width:90vw;writing-mode:horizontal-tb"><a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa">包首页</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/docs">文档目录</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/files">所有文件</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=..%2Fx&amp;view=docs">文档</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=..%2Fx&amp;view=source">源代码</a></nav></body></html>』
@@ -1585,7 +1646,10 @@ b。豫</p><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;r
 　　于「门户来源」曰「默认」
 　　于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』
 　　于「文件」曰『含 空格&符号。豫』
-　　于「正文」曰（「源码预览体」于「文件」曰『含 空格&符号。豫』于「下载地址」曰（「源码文件下载地址」于「门户来源」曰「默认」于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』于「文件」曰『含 空格&符号。豫』）于「文本」曰『第一行』））。
+　　于「正文」曰（「源码预览体」
+　　　于「文件」曰『含 空格&符号。豫』
+　　　于「下载地址」曰（「源码文件下载地址」于「门户来源」曰「默认」于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』于「文件」曰『含 空格&符号。豫』）
+　　　于「文本」曰『第一行』））。
 「查串」
 　于「说明」曰『入口：源码预览：😀。txt』
 　于「期望」曰『<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>包文件阅读</title><style>body{margin:2rem;font:17px/1.7 system-ui;padding-bottom:5rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}.line{display:block}.line:target{background:#fff3b0}.num{display:inline-block;min-width:4em;color:#777}</style><body><h1>😀。txt</h1><p><a href="https://packages.yuyan-lang.org/api/releases/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/files/source/%F0%9F%98%80%E3%80%82txt">下载原文件</a></p><pre><span class="line" id="L1"><a class="num" href="#L1">1</a>第一行</span><span class="line" id="L2"><a class="num" href="#L2">2</a>第二行</span></pre><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;right:1rem;z-index:2147483647;background:#fff;color:#222;border:1px solid #888;padding:.7rem;max-width:90vw;writing-mode:horizontal-tb"><a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa">包首页</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/docs">文档目录</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/files">所有文件</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%F0%9F%98%80%E3%80%82txt&amp;view=docs">文档</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%F0%9F%98%80%E3%80%82txt&amp;view=source">源代码</a></nav></body></html>』
@@ -1593,7 +1657,10 @@ b。豫</p><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;r
 　　于「门户来源」曰「默认」
 　　于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』
 　　于「文件」曰『😀。txt』
-　　于「正文」曰（「源码预览体」于「文件」曰『😀。txt』于「下载地址」曰（「源码文件下载地址」于「门户来源」曰「默认」于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』于「文件」曰『😀。txt』）于「文本」曰『第一行「：换行：」第二行』））。
+　　于「正文」曰（「源码预览体」
+　　　于「文件」曰『😀。txt』
+　　　于「下载地址」曰（「源码文件下载地址」于「门户来源」曰「默认」于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』于「文件」曰『😀。txt』）
+　　　于「文本」曰『第一行「：换行：」第二行』））。
 「查串」
 　于「说明」曰『入口：源码预览：😀。txt』
 　于「期望」曰『<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>包文件阅读</title><style>body{margin:2rem;font:17px/1.7 system-ui;padding-bottom:5rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}.line{display:block}.line:target{background:#fff3b0}.num{display:inline-block;min-width:4em;color:#777}</style><body><h1>😀。txt</h1><p><a href="https://packages.yuyan-lang.org/api/releases/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/files/source/%F0%9F%98%80%E3%80%82txt">下载原文件</a></p><pre><span class="line" id="L1"><a class="num" href="#L1">1</a>带 &lt;标签&gt; &amp; &quot;引号&quot; &#39;单&#39;</span><span class="line" id="L2"><a class="num" href="#L2">2</a></span></pre><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;right:1rem;z-index:2147483647;background:#fff;color:#222;border:1px solid #888;padding:.7rem;max-width:90vw;writing-mode:horizontal-tb"><a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa">包首页</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/docs">文档目录</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/files">所有文件</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%F0%9F%98%80%E3%80%82txt&amp;view=docs">文档</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%F0%9F%98%80%E3%80%82txt&amp;view=source">源代码</a></nav></body></html>』
@@ -1612,7 +1679,10 @@ b。豫</p><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;r
 　　于「门户来源」曰「默认」
 　　于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』
 　　于「文件」曰『目录/深层。豫』
-　　于「正文」曰（「源码预览体」于「文件」曰『目录/深层。豫』于「下载地址」曰（「源码文件下载地址」于「门户来源」曰「默认」于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』于「文件」曰『目录/深层。豫』）于「文本」曰『』））。
+　　于「正文」曰（「源码预览体」
+　　　于「文件」曰『目录/深层。豫』
+　　　于「下载地址」曰（「源码文件下载地址」于「门户来源」曰「默认」于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』于「文件」曰『目录/深层。豫』）
+　　　于「文本」曰『』））。
 「查串」
 　于「说明」曰『入口：源码预览：目录/深层。豫』
 　于「期望」曰『<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>包文件阅读</title><style>body{margin:2rem;font:17px/1.7 system-ui;padding-bottom:5rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}.line{display:block}.line:target{background:#fff3b0}.num{display:inline-block;min-width:4em;color:#777}</style><body><h1>目录/深层。豫</h1><p><a href="https://packages.yuyan-lang.org/api/releases/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/files/source/%E7%9B%AE%E5%BD%95/%E6%B7%B1%E5%B1%82%E3%80%82%E8%B1%AB">下载原文件</a></p><pre><span class="line" id="L1"><a class="num" href="#L1">1</a></span><span class="line" id="L2"><a class="num" href="#L2">2</a></span></pre><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;right:1rem;z-index:2147483647;background:#fff;color:#222;border:1px solid #888;padding:.7rem;max-width:90vw;writing-mode:horizontal-tb"><a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa">包首页</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/docs">文档目录</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/files">所有文件</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%E7%9B%AE%E5%BD%95%2F%E6%B7%B1%E5%B1%82%E3%80%82%E8%B1%AB&amp;view=docs">文档</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%E7%9B%AE%E5%BD%95%2F%E6%B7%B1%E5%B1%82%E3%80%82%E8%B1%AB&amp;view=source">源代码</a></nav></body></html>』
@@ -1620,7 +1690,10 @@ b。豫</p><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;r
 　　于「门户来源」曰「默认」
 　　于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』
 　　于「文件」曰『目录/深层。豫』
-　　于「正文」曰（「源码预览体」于「文件」曰『目录/深层。豫』于「下载地址」曰（「源码文件下载地址」于「门户来源」曰「默认」于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』于「文件」曰『目录/深层。豫』）于「文本」曰『「：换行：」』））。
+　　于「正文」曰（「源码预览体」
+　　　于「文件」曰『目录/深层。豫』
+　　　于「下载地址」曰（「源码文件下载地址」于「门户来源」曰「默认」于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』于「文件」曰『目录/深层。豫』）
+　　　于「文本」曰『「：换行：」』））。
 「查串」
 　于「说明」曰『入口：源码预览：😀。txt』
 　于「期望」曰『<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>包文件阅读</title><style>body{margin:2rem;font:17px/1.7 system-ui;padding-bottom:5rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}.line{display:block}.line:target{background:#fff3b0}.num{display:inline-block;min-width:4em;color:#777}</style><body><h1>😀。txt</h1><p><a href="https://packages.yuyan-lang.org/api/releases/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/files/source/%F0%9F%98%80%E3%80%82txt">下载原文件</a></p><pre><span class="line" id="L1"><a class="num" href="#L1">1</a></span><span class="line" id="L2"><a class="num" href="#L2">2</a></span><span class="line" id="L3"><a class="num" href="#L3">3</a></span></pre><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;right:1rem;z-index:2147483647;background:#fff;color:#222;border:1px solid #888;padding:.7rem;max-width:90vw;writing-mode:horizontal-tb"><a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa">包首页</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/docs">文档目录</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/files">所有文件</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%F0%9F%98%80%E3%80%82txt&amp;view=docs">文档</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%F0%9F%98%80%E3%80%82txt&amp;view=source">源代码</a></nav></body></html>』
@@ -1628,7 +1701,10 @@ b。豫</p><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;r
 　　于「门户来源」曰「默认」
 　　于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』
 　　于「文件」曰『😀。txt』
-　　于「正文」曰（「源码预览体」于「文件」曰『😀。txt』于「下载地址」曰（「源码文件下载地址」于「门户来源」曰「默认」于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』于「文件」曰『😀。txt』）于「文本」曰『「：换行：」「：换行：」』））。
+　　于「正文」曰（「源码预览体」
+　　　于「文件」曰『😀。txt』
+　　　于「下载地址」曰（「源码文件下载地址」于「门户来源」曰「默认」于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』于「文件」曰『😀。txt』）
+　　　于「文本」曰『「：换行：」「：换行：」』））。
 「查串」
 　于「说明」曰『入口：源码预览：😀。txt』
 　于「期望」曰（『<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>包文件阅读</title><style>body{margin:2rem;font:17px/1.7 system-ui;padding-bottom:5rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}.line{display:block}.line:target{background:#fff3b0}.num{display:inline-block;min-width:4em;color:#777}</style><body><h1>😀。txt</h1><p><a href="https://packages.yuyan-lang.org/api/releases/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/files/source/%F0%9F%98%80%E3%80%82txt">下载原文件</a></p><pre><span class="line" id="L1"><a class="num" href="#L1">1</a>a』
@@ -1682,7 +1758,10 @@ b。豫</p><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;r
 　　于「门户来源」曰「默认」
 　　于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』
 　　于「文件」曰『😀。txt』
-　　于「正文」曰（「源码预览体」于「文件」曰『😀。txt』于「下载地址」曰（「源码文件下载地址」于「门户来源」曰「默认」于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』于「文件」曰『😀。txt』）于「文本」曰『<0>
+　　于「正文」曰（「源码预览体」
+　　　于「文件」曰『😀。txt』
+　　　于「下载地址」曰（「源码文件下载地址」于「门户来源」曰「默认」于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』于「文件」曰『😀。txt』）
+　　　于「文本」曰『<0>
 & 1
 & 2
 & 3
@@ -1719,7 +1798,9 @@ b。豫</p><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;r
 　　于「门户来源」曰「默认」
 　　于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』
 　　于「文件」曰『大。txt』
-　　于「正文」曰（「提示体文件过大」于『大。txt』于（「源码文件下载地址」于「门户来源」曰「默认」于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』于「文件」曰『大。txt』）））。
+　　于「正文」曰（「提示体文件过大」
+　　　于『大。txt』
+　　　于（「源码文件下载地址」于「门户来源」曰「默认」于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』于「文件」曰『大。txt』）））。
 「查串」
 　于「说明」曰『入口：源码恰上限：限。txt』
 　于「期望」曰『<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>包文件阅读</title><style>body{margin:2rem;font:17px/1.7 system-ui;padding-bottom:5rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}.line{display:block}.line:target{background:#fff3b0}.num{display:inline-block;min-width:4em;color:#777}</style><body><h1>限。txt</h1><p><a href="https://packages.yuyan-lang.org/api/releases/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/files/source/%E9%99%90%E3%80%82txt">下载原文件</a></p><pre><span class="line" id="L1"><a class="num" href="#L1">1</a>xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx</span></pre><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;right:1rem;z-index:2147483647;background:#fff;color:#222;border:1px solid #888;padding:.7rem;max-width:90vw;writing-mode:horizontal-tb"><a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa">包首页</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/docs">文档目录</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/files">所有文件</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%E9%99%90%E3%80%82txt&amp;view=docs">文档</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%E9%99%90%E3%80%82txt&amp;view=source">源代码</a></nav></body></html>』
@@ -1738,7 +1819,9 @@ b。豫</p><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;r
 　　于「门户来源」曰「默认」
 　　于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』
 　　于「文件」曰『二进制.bin』
-　　于「正文」曰（「提示体不宜预览」于『二进制.bin』于（「源码文件下载地址」于「门户来源」曰「默认」于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』于「文件」曰『二进制.bin』）））。
+　　于「正文」曰（「提示体不宜预览」
+　　　于『二进制.bin』
+　　　于（「源码文件下载地址」于「门户来源」曰「默认」于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』于「文件」曰『二进制.bin』）））。
 「查串」
 　于「说明」曰『入口：源码非法UTF8：坏.bin』
 　于「期望」曰『<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>包文件阅读</title><style>body{margin:2rem;font:17px/1.7 system-ui;padding-bottom:5rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}.line{display:block}.line:target{background:#fff3b0}.num{display:inline-block;min-width:4em;color:#777}</style><body><h1>坏.bin</h1><p><a href="https://packages.yuyan-lang.org/api/releases/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/files/source/%E5%9D%8F.bin">下载原文件</a></p><p>此文件不适合文本预览，请下载查看。</p><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;right:1rem;z-index:2147483647;background:#fff;color:#222;border:1px solid #888;padding:.7rem;max-width:90vw;writing-mode:horizontal-tb"><a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa">包首页</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/docs">文档目录</a> · <a href="https://packages.yuyan-lang.org/release/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/files">所有文件</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%E5%9D%8F.bin&amp;view=docs">文档</a> · <a href="/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/阅读?file=%E5%9D%8F.bin&amp;view=source">源代码</a></nav></body></html>』
@@ -1746,7 +1829,9 @@ b。豫</p><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;r
 　　于「门户来源」曰「默认」
 　　于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』
 　　于「文件」曰『坏.bin』
-　　于「正文」曰（「提示体不宜预览」于『坏.bin』于（「源码文件下载地址」于「门户来源」曰「默认」于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』于「文件」曰『坏.bin』）））。
+　　于「正文」曰（「提示体不宜预览」
+　　　于『坏.bin』
+　　　于（「源码文件下载地址」于「门户来源」曰「默认」于「编号」曰『aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa』于「文件」曰『坏.bin』）））。
 「：汉语：源码各行HTML 对 n 行文本（第 i 行是「行 i」）的结果，应等于逐行用「源码行超文本标记」拼成的结果；n 取 2048 一块的边界值与更大值，有无末尾换行都验。
 　　文言：长文本分块。：」
 「造行们」乃化「数」又化「数」为（「列」于「文」）者也。
@@ -1870,7 +1955,10 @@ b。豫</p><nav aria-label="包阅读导航" style="position:fixed;bottom:1rem;r
 「查静页」乃化「名」曰「文」又化「页」曰「文」又化「数」又化（「列」于「文」）为「有」者也。
 「查静页」者得「名」曰「名」又得「页」曰「页」又得「字节数」又得「标记们」而
 　（（「查整」于（「名」接『：字节数』）于「期望」曰「字节数」于「实际」曰（「计文字节」于「页」））而后
-　　（「查爻」于（「名」接『：全部标记在』）于「期望」曰「阳」于「实际」曰（「皆」以「文」于（得「标记」而「文含」于「针」曰「标记」于「全文」曰「页」）于「标记们」））而后
+　　（「查爻」
+　　　于（「名」接『：全部标记在』）
+　　　于「期望」曰「阳」
+　　　于「实际」曰（「皆」以「文」于（得「标记」而「文含」于「针」曰「标记」于「全文」曰「页」）于「标记们」））而后
 　　（「查爻」于（「名」接『：以换行结尾』）于「期望」曰「阳」于「实际」曰（「尾同」于（『</html>「：换行：」』）于「页」））而后
 　　（「查爻」于（「名」接『：以文档类型开头』）于「期望」曰「阳」于「实际」曰（「首同」于『<!doctype html>』于「页」）））
 也。

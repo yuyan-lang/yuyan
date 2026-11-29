@@ -160,10 +160,8 @@
 　　　　】）而
 　令「」为「对照整数调用」于「图形」于『CGContextSetShouldAntialias』于「外无」于（「列」【「外址」，「外爻」】）于（「列」【「画布」，「一」】）而
 　令「」为「对照整数调用」于「图形」于『CGContextSetShouldSmoothFonts』于「外无」于（「列」【「外址」，「外爻」】）于（「列」【「画布」，「零」】）而
-　令「」为
-　　「对照整数调用」于「图形」于『CGContextSetShouldSubpixelPositionFonts』于「外无」于（「列」【「外址」，「外爻」】）于（「列」【「画布」，「一」】）而
-　令「」为
-　　「对照整数调用」于「图形」于『CGContextSetShouldSubpixelQuantizeFonts』于「外无」于（「列」【「外址」，「外爻」】）于（「列」【「画布」，「零」】）而
+　令「」为「对照整数调用」于「图形」于『CGContextSetShouldSubpixelPositionFonts』于「外无」于（「列」【「外址」，「外爻」】）于（「列」【「画布」，「一」】）而
+　令「」为「对照整数调用」于「图形」于『CGContextSetShouldSubpixelQuantizeFonts』于「外无」于（「列」【「外址」，「外爻」】）于（「列」【「画布」，「零」】）而
 　令「」为
 　　「对照整数调用」
 　　　于「图形」
