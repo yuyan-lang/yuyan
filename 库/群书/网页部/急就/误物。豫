@@ -31,6 +31,51 @@
 　】
 也。
 
+「：汉语：通称 DOM 异常名列（DOM exception names）。DOM 异常的标准名；宿主抛「名：消息」而名在此列的，经「急就篇祸桥」造成 DOMException 对象，不造成 Error 的原生子类。「DOMSyntaxError」是 DOM 的 SyntaxError 异常（与 JS 的 SyntaxError 区分，由宿主文的前缀写明），不是标准名。
+　　文言：DOM 异常之标准名列；宿主抛「名：消息」而名在列者，经「急就篇祸桥」造为 DOMException 之物，不造 Error 之原生子类。「DOMSyntaxError」者，DOM 之 SyntaxError 异常也（以别于 JS 之 SyntaxError，以宿主文之前缀明之），非标准名。：」
+「急就篇祸名列」乃化「有」为（「列」于「文」）者也。
+「急就篇祸名列」者得「无」而
+　「列」
+　【『IndexSizeError』
+　，『HierarchyRequestError』
+　，『WrongDocumentError』
+　，『InvalidCharacterError』
+　，『NoModificationAllowedError』
+　，『NotFoundError』
+　，『NotSupportedError』
+　，『InUseAttributeError』
+　，『InvalidStateError』
+　，『InvalidModificationError』
+　，『NamespaceError』
+　，『InvalidAccessError』
+　，『TypeMismatchError』
+　，『SecurityError』
+　，『NetworkError』
+　，『AbortError』
+　，『URLMismatchError』
+　，『QuotaExceededError』
+　，『TimeoutError』
+　，『InvalidNodeTypeError』
+　，『DataCloneError』
+　，『EncodingError』
+　，『NotReadableError』
+　，『UnknownError』
+　，『ConstraintError』
+　，『DataError』
+　，『TransactionInactiveError』
+　，『ReadOnlyError』
+　，『VersionError』
+　，『OperationError』
+　，『NotAllowedError』
+　，『OptOutError』
+　，『DOMSyntaxError』
+　】
+也。
+
+「：汉语：通称 DOM 异常桥（DOM exception bridge）。一个匣，初值可无：网页层装好 DOMException 以后把造异常的函数放进来（收消息与异常名，返回 DOMException 对象）；捷思引擎自己不识 DOMException。
+　　文言：篇祸桥：一匣，初可无：网页层装 DOMException 既毕，以造异常之函置之（受消息与异名，还 DOMException 之物）；捷思之引擎自不识 DOMException。：」
+「急就篇祸桥」者「置匣」以（「或可有」于（化「文」又化「文」为「急就值」））于「可无」也。
+
 「：汉语：通称宿主错误名归类（host error name classification）。接收宿主抛出的异常文本，先检查是否已以标准错误名加冒号开头（全角或半角冒号），有则直接返回该标准名；否则按「急就东道误前缀表」逐项比对消息前缀，命中则返回对应的标准错误名；都不命中返回「Error」。
 　　文言：东道者，主也；误名者，误之号也。受其文，先察其首，已具标准之号则仍之；否则按前缀之表，逐项比之，中则从其所归；皆不中，则仍曰 Error。
 　　赋曰：宿主抛文无定称，先寻前缀表中行。全角半角皆相较，不中仍归错误名。：」
@@ -47,7 +92,9 @@
 　　　　　若「俱或」于（「文同」于「前缀」于（「候选名」接『：』））于（「文同」于「前缀」于（「候选名」接『:』））则「候选名」否则「旧名」
 　　　）
 　　　于『Error』
-　　　于（「列」【『EvalError』，『RangeError』，『ReferenceError』，『SyntaxError』，『TypeError』，『URIError』，『AggregateError』】）而
+　　　于（「接列」
+　　　　于（「列」【『EvalError』，『RangeError』，『ReferenceError』，『SyntaxError』，『TypeError』，『URIError』，『AggregateError』】）
+　　　　于（「急就篇祸名列」于「元」））而
 　若「文同」于「标准名」于『Error』则
 　　「叠」以（「文」合「文」）又以「文」
 　　　于（得「项」又得「旧名」而若「俱且」于（「文同」于「旧名」于『Error』）于（「首同」于（「项」中「零」）于「异常文」）则（「项」中「一」）否则「旧名」）
@@ -71,6 +118,19 @@
 　　　　「截文段」于「始」曰（「长」）于「止」曰（（「计字」于「异常文」））于「文」曰（「异常文」）
 　否则
 　　「异常文」
+也。
+
+「：汉语：通称造 DOM 异常值（make a DOM exception value）。错误名在 DOM 异常名列里、桥也接上时，经桥造 DOMException 对象；否则可无。
+　　文言：造 DOM 异常之值：误名在 DOM 异常之列而桥既接者，经桥造 DOMException 之物；否则可无。：」
+「急就篇祸值」乃化「误名」曰「文」又化「异常文」曰「文」为（「或可有」于「急就值」）者也。
+「急就篇祸值」者得「误名」曰「误名」又得「异常文」曰「异常文」而
+　若「有一」以「文」于（得「名」而「文同」于「名」于「误名」）于（「急就篇祸名列」于「元」）则
+　　鉴（「读匣」以（「或可有」于（化「文」又化「文」为「急就值」））于「急就篇祸桥」）而
+　　　或有（「可有」于得「桥」）则
+　　　　「可有」于（「桥」于（「急就东道误信」于「异常文」）于（若「文同」于「误名」于『DOMSyntaxError』则『SyntaxError』否则「误名」））
+　　　或有「可无」则「可无」以「急就值」
+　否则
+　　「可无」以「急就值」
 也。
 
 「：汉语：通称取实参（argument access）。接收实参列与下标，返回该下标的实参；下标从零起，列不足或下标越界时返回「急就未定义」。
