@@ -137,7 +137,7 @@
 「列远端引」者得「调用」曰「调用」又得「网址」曰「网址」而
 　令「宣告」为
 　　「必成」
-　　　于「果」曰（「调用」于『GET』于（「网址」接『/info/refs?service=git-upload-pack』）于（「列」【『Git-Protocol』与『version=2』】）于（「空帛」于「元」））
+　　　于「果」曰（「调用」于「方法」曰『GET』于「网址」曰（「网址」接『/info/refs?service=git-upload-pack』）于（「列」【『Git-Protocol』与『version=2』】）于（「空帛」于「元」））
 　　　于「网址」曰「网址」而
 　若非（「文含」于「针」曰『version 2』于「全文」曰（「本术」之「强作」以「帛」又以「文」于「宣告」））则
 　　「告祸」以（「列」于「远端引用项」）于『远端不支持吉特协议第二版（待办事项：第零版取对象）』
@@ -154,8 +154,8 @@
 　　令「响应」为
 　　　「必成」
 　　　　于「果」曰（「调用」
-　　　　　于『POST』
-　　　　　于（「网址」接『/git-upload-pack』）
+　　　　　于「方法」曰『POST』
+　　　　　于「网址」曰（「网址」接『/git-upload-pack』）
 　　　　　于（「列」
 　　　　　　【『Git-Protocol』与『version=2』
 　　　　　　，『Content-Type』与『application/x-git-upload-pack-request』
@@ -260,8 +260,8 @@
 　令「响应」为
 　　「必成」
 　　　于「果」曰（「调用」
-　　　　于『POST』
-　　　　于（「网址」接『/git-upload-pack』）
+　　　　于「方法」曰『POST』
+　　　　于「网址」曰（「网址」接『/git-upload-pack』）
 　　　　于（「列」
 　　　　　【『Git-Protocol』与『version=2』
 　　　　　，『Content-Type』与『application/x-git-upload-pack-request』
@@ -278,7 +278,7 @@
 「推送端引」者得「调用」曰「调用」又得「网址」曰「网址」而
 　令「宣告」为
 　　「必成」
-　　　于「果」曰（「调用」于『GET』于（「网址」接『/info/refs?service=git-receive-pack』）于（「罄」以（「文」合「文」））于（「空帛」于「元」））
+　　　于「果」曰（「调用」于「方法」曰『GET』于「网址」曰（「网址」接『/info/refs?service=git-receive-pack』）于（「罄」以（「文」合「文」））于（「空帛」于「元」））
 　　　于「网址」曰「网址」而
 　「叠」以「协议包行」又以（「列」于（「文」合「文」））
 　　于（得「包行」又得「积」而
@@ -439,8 +439,8 @@
 　令「响应」为
 　　「必成」
 　　　于「果」曰（「调用」
-　　　　于『POST』
-　　　　于（「网址」接『/git-receive-pack』）
+　　　　于「方法」曰『POST』
+　　　　于「网址」曰（「网址」接『/git-receive-pack』）
 　　　　于（「列」【『Content-Type』与『application/x-git-receive-pack-request』，『Accept』与『application/x-git-receive-pack-result』】）
 　　　　于「请求」）
 　　　于「网址」曰「网址」而
