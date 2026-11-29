@@ -410,6 +410,8 @@ export async function 执行模块(模块, 桥模块, 文件, 参数 = [], { 编
       抛豫言 = 胶水.造豫言抛出(() => 实例?.exports?.yy_错误 ?? null, 桥.原);
     }
     const 带型导入 = 胶水 ? 胶水.造边界导入(模块, 桥.原, { 豫章: 标准库, 营造: 构建基础 }) : {};
+    // 文言：装时缺实者一次尽书于开发之台（提案〇〇〇五八第五步）。汉语：装载时把没有实现的导入一次全报到开发者控制台（提案 00058 第五步）。
+    if (带型导入.未绑定?.length) globalThis.console?.warn?.("接口函数未绑定（装载时一次报全，调到时抛错）：" + 带型导入.未绑定.join("、"));
     实例 = new WebAssembly.Instance(模块, { ...带型导入, "yuyan:browser/v1": { check: () => {
       if (performance.now() >= 截止) throw Error("Wasm 执行超过时限");
     }, fail: 值 => { throw Error("未捕捉的豫言异常：\n" + 文(桥.解(值))); } } });
