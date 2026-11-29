@@ -17,7 +17,7 @@
 　「读便携信」于『msgid "apple"「：换行：」msgid_plural "caf\303"「：换行：」"\251"「：换行：」msgstr[0] "fruit"「：换行：」msgstr[1] "fruits"「：换行：」』
 也。
 
-「断文同」于『fruits』于（「寻复数形信」于「续复数」于『』于『apple』于『apples』于「一」）。
+「断文同」于『fruits』于（「寻复数形信」于「续复数」于「上下文」曰『』于「单数」曰『apple』于「复数」曰『apples』于「一」）。
 「坏续复数」者「读便携信」于『msgid "apple"「：换行：」msgid_plural "apples"「：换行：」"\0"「：换行：」msgstr[0] "fruit"「：换行：」』也。
 
 「断文同」于『apple』于（「寻信」于「坏续复数」于『apple』）。
@@ -223,13 +223,13 @@
 「断文同」于『apple』于（「寻信」于「空序壳」于『apple』）。
 「坏上下文前缀」者「读便携信」于『msgctxt junk "menu"「：换行：」msgid "apple" msgstr "wrong"「：换行：」msgid "next" msgstr "good"「：换行：」』也。
 
-「断文同」于『apple』于（「寻境信」于「坏上下文前缀」于『menu』于『apple』）。
+「断文同」于『apple』于（「寻境信」于「坏上下文前缀」于「上下文」曰『menu』于「标识」曰『apple』）。
 「断文同」于『good』于（「寻信」于「坏上下文前缀」于『next』）。
 「拆开的序」者「读便携信」于『msgid "apple"「：换行：」msgid_plural "apples"「：换行：」msgstr[1 0] "wrong"「：换行：」』也。
 
-「断文同」于『apples』于（「寻复数形信」于「拆开的序」于『』于『apple』于『apples』于「一零」）。
+「断文同」于『apples』于（「寻复数形信」于「拆开的序」于「上下文」曰『』于「单数」曰『apple』于「复数」曰『apples』于「一零」）。
 「空白壳合法」者
 　「读便携信」于『msgid "apple"「：换行：」msgid_plural "apples"「：换行：」msgstr [ 0 ] "fruit"「：换行：」msgstr [ 1 ] "fruits"「：换行：」』
 也。
 
-「断文同」于『fruits』于（「寻复数形信」于「空白壳合法」于『』于『apple』于『apples』于「一」）。
+「断文同」于『fruits』于（「寻复数形信」于「空白壳合法」于「上下文」曰『』于「单数」曰『apple』于「复数」曰『apples』于「一」）。
