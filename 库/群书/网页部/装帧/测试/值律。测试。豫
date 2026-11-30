@@ -1,0 +1,112 @@
+「：汉语：值律的对照测试：每条是属性名、写法与应得的规范文（空文表示应判不合法）。
+　　文言：值律之对照：每条为属名、书法与当得之规范文（空文则当判不合）。：」
+寻观「豫章」之书。
+寻「豫章」之「出纳」之「笔」之书。
+寻观「装帧」之「组件」之书。
+寻观「装帧」之「值律」之书。
+
+「律例」即「文」合「文」合「文」也。
+
+「律例们」者
+　「列」
+　【『color』与『RED』与『red』
+　，『color』与『#f00』与『rgb(255, 0, 0)』
+　，『color』与『rgb(0 0 0 / 50%)』与『rgba(0, 0, 0, 0.5)』
+　，『color』与『rgb(128 none none)』与『color(srgb 0.501961 none none)』
+　，『color』与『hsl(120 30% 50%)』与『rgb(89, 166, 89)』
+　，『color』与『hsl(120 none 50)』与『hsl(120 none 50%)』
+　，『color』与『hwb(120 30% 50%)』与『rgb(77, 128, 77)』
+　，『color』与『lab(50 -20% -20%)』与『lab(50 -25 -25)』
+　，『color』与『lab(calc(-50 * 3) calc(0.5 + 1) calc(-1.5) / calc(-0.5 * 2))』与『lab(calc(-150) calc(1.5) calc(-1.5) / calc(-1))』
+　，『color』与『lch(10 20 380deg)』与『lch(10 20 20)』
+　，『color』与『color(xyz 20% 0 10/50%)』与『color(xyz-d65 0.2 0 10 / 0.5)』
+　，『color』与『color-mix(in srgb, 70% red, 50% blue)』与『color-mix(in srgb, red 70%, blue 50%)』
+　，『color』与『color-mix(in hsl, red 25%, blue)』与『color-mix(in hsl, red 25%, blue 75%)』
+　，『color』与『color-mix(in hsl shorter hue, red 50%, blue)』与『color-mix(in hsl, red, blue)』
+　，『color』与『rgb(from rebeccapurple 20% g b / 0.5)』与『rgb(from rebeccapurple 20% g b / 0.5)』
+　，『color』与『rgb(from rebeccapurple calc(r * .5 + g * .5) 10 b)』与『rgb(from rebeccapurple calc((0.5 * r) + (0.5 * g)) 10 b)』
+　，『color』与『rgba(calc(50% + (sign(1em - 10px) * 10%)), 0%, 0%, 50%)』与『rgb(calc(50% + (10% * sign(1em - 10px))) 0 0 / 0.5)』
+　，『color』与『rgb(1, 2)』与『』
+　，『width』与『calc(1px + 2px)』与『calc(3px)』
+　，『width』与『calc(1em + 2px + 50%)』与『calc(50% + 1em + 2px)』
+　，『width』与『calc(1px * NaN)』与『calc(NaN * 1px)』
+　，『width』与『calc(1px * 2px)』与『』
+　，『width』与『min(1px, 2px)』与『calc(1px)』
+　，『width』与『max(1em, 2px)』与『max(1em, 2px)』
+　，『width』与『calc(1 * min(NaN * 2px, NaN * 4em))』与『calc(1 * min(NaN * 1px, NaN * 1em))』
+　，『margin-top』与『calc(0px - clamp(1px, 1em, 1vh))』与『calc(0px - clamp(1px, 1em, 1vh))』
+　，『margin-top』与『clamp(none, 33px, 30px)』与『calc(30px)』
+　，『width』与『-1px』与『』
+　，『width』与『0』与『0px』
+　，『width』与『10』与『』
+　，『opacity』与『calc(1 + 1)』与『calc(2)』
+　，『opacity』与『50%』与『50%』
+　，『z-index』与『1.5』与『』
+　，『z-index』与『-3』与『-3』
+　，『font-weight』与『1000』与『1000』
+　，『font-weight』与『1001』与『』
+　，『font-family』与『"New Century Schoolbook", Serif』与『New Century Schoolbook, serif』
+　，『font-family』与『'21st Century', fantasy』与『"21st Century", fantasy』
+　，『font-family』与『"inherit", "Serif"』与『"inherit", "Serif"』
+　，『font-family』与『inherit, serif』与『』
+　，『background-position』与『top』与『center top』
+　，『background-position』与『bottom 10% right 20%』与『right 20% bottom 10%』
+　，『background-position』与『center left』与『left center』
+　，『background-repeat』与『repeat no-repeat, space space』与『repeat-x, space』
+　，『background-size』与『10px』与『10px auto』
+　，『background-image』与『linear-gradient(to bottom, RED, blue 50%)』与『linear-gradient(red, blue 50%)』
+　，『background-image』与『radial-gradient(circle at bottom, red, blue)』与『radial-gradient(circle at center bottom, red, blue)』
+　，『background-image』与『url(a.png)』与『url("a.png")』
+　，『box-shadow』与『inset 1px 2px RED』与『red 1px 2px inset』
+　，『transform』与『translateX(10px) rotate(0) scale(50%)』与『translateX(10px) rotate(0deg) scale(0.5)』
+　，『transform』与『rotate(10)』与『』
+　，『transform-origin』与『top left』与『left top』
+　，『grid-template-columns』与『[a b] 1fr repeat(2, minmax(10px, 1fr)) [c]』与『[a b] 1fr repeat(2, minmax(10px, 1fr)) [c]』
+　，『grid-template-columns』与『repeat(auto-fill, 10px)』与『repeat(auto-fill, 10px)』
+　，『grid-template-columns』与『repeat(auto-fill, auto)』与『』
+　，『grid-template-areas』与『"a a . ." "b b . c"』与『"a a . ." "b b . c"』
+　，『grid-template-areas』与『"a b" "b a"』与『』
+　，『grid-row-start』与『span 2 foo』与『span 2 foo』
+　，『grid-row-start』与『0』与『』
+　，『display』与『inline flow-root』与『inline-block』
+　，『display』与『block flex』与『flex』
+　，『display』与『foo』与『』
+　，『content』与『"a" counter(x) url(b)』与『"a" counter(x) url("b")』
+　，『filter』与『blur(1px) drop-shadow(1px 2px red)』与『blur(1px) drop-shadow(red 1px 2px)』
+　，『clip-path』与『circle(10px at left)』与『circle(10px at left center)』
+　，『animation-timing-function』与『steps(2, end), cubic-bezier(0.1, 2, 0.3, -1)』与『steps(2), cubic-bezier(0.1, 2, 0.3, -1)』
+　，『animation-timing-function』与『cubic-bezier(2, 0, 0, 1)』与『』
+　，『aspect-ratio』与『16 / 9 auto』与『auto 16 / 9』
+　，『aspect-ratio』与『2』与『2 / 1』
+　，『font-style』与『oblique 14deg』与『oblique』
+　，『font-feature-settings』与『"abcd" on, "efgh" off』与『"abcd", "efgh" 0』
+　，『text-decoration-line』与『overline underline』与『underline overline』
+　，『contain』与『paint size』与『size paint』
+　，『scale』与『100% 1』与『1』
+　，『translate』与『1px 0px』与『1px』
+　，『cursor』与『url(a.cur) 1 2, pointer』与『url("a.cur") 1 2, pointer』
+　，『will-change』与『transform, opacity』与『transform, opacity』
+　，『width』与『INHERIT』与『inherit』
+　】
+也。
+
+「验律例」乃化「律例」为「数」者也。
+「验律例」者得「例」而
+　令「得文」为
+　　鉴「规范属性文」于（「例」中「零」）于（「析样式组件」于（「例」中「一」））而
+　　　或有（「可有」于得「其文」）则「其文」
+　　　或有「可无」则『』而
+　若「文同」于「得文」于（「例」中「二」）则
+　　「零」
+　否则
+　　令「」为「笔」之「书」于（『不合：』接（「例」中「零」）接『：』接（「例」中「一」）接『 → 』接「得文」接『 ，应 』接（「例」中「二」））而
+　　「一」
+也。
+
+「验诸律例」乃化「有」为「有」者也。
+「验诸律例」者得「无」而
+　令「败数」为「叠」以「律例」又以「数」于（得「例」又得「积」而「积」加（「验律例」于「例」））于「零」于「律例们」而
+　「笔」之「书」于（『值律对照：共 』接（「述数」于（「计」于「律例们」））接『 例，不合 』接（「述数」于「败数」）接『 例』）
+也。
+
+「验诸律例」于「元」。

@@ -1,0 +1,588 @@
+「：汉语：通称层叠样式文法表（CSS value definition table）。「属文法表」每条是属性名与它的值定义文法（Value Definition Syntax，照各规范原样写），「型文法表」每条是文法里尖括号引用的非终结型。装帧的「值律」按名取文法、析成树、据以验值与成文。
+　　文言：样式文法之表：属文法表者，每条一属之名与其值之文法（依诸规范之原书）；型文法表者，文法中尖括所引之型。装帧之值律按名取之，析之为树，据以验值成文。
+　　赋曰：观夫百属之值，各有定律；词数长百，分合有秩。竖线判其可否，双竖任其出入；两并求其皆至，井号许其叠出。律文存乎一表，诸器同其规矩；验之则邪正分，述之则先后密。：」
+寻观「豫章」之书。
+
+「：汉语：通称属文法表（property grammars）。
+　　文言：属文法之表。：」
+「属文法表」者
+　「列」
+　【「组值」【「名」者『accent-color』也，「文法」者『auto | <color>』也】
+　，「组值」【「名」者『align-content』也，「文法」者『normal | <baseline-position> | <content-distribution> | <overflow-position>? <content-position>』也】
+　，「组值」【「名」者『align-items』也，「文法」者『normal | stretch | <baseline-position> | <overflow-position>? <self-position> | anchor-center』也】
+　，「组值」【「名」者『align-self』也，「文法」者『auto | normal | stretch | <baseline-position> | <overflow-position>? <self-position> | anchor-center』也】
+　，「组值」【「名」者『justify-content』也，「文法」者『normal | <content-distribution> | <overflow-position>? [ <content-position> | left | right ]』也】
+　，「组值」【「名」者『justify-items』也，「文法」者『normal | stretch | <baseline-position> | <overflow-position>? [ <self-position> | left | right ] | legacy && [ left | right | center ]? | anchor-center』也】
+　，「组值」【「名」者『justify-self』也，「文法」者『auto | normal | stretch | <baseline-position> | <overflow-position>? [ <self-position> | left | right ] | anchor-center』也】
+　，「组值」【「名」者『animation-name』也，「文法」者『[ none | <custom-ident!none> | <string> ]#』也】
+　，「组值」【「名」者『animation-duration』也，「文法」者『[ auto | <time [0,∞]> ]#』也】
+　，「组值」【「名」者『animation-timing-function』也，「文法」者『<easing-function>#』也】
+　，「组值」【「名」者『animation-delay』也，「文法」者『<time>#』也】
+　，「组值」【「名」者『animation-iteration-count』也，「文法」者『[ infinite | <number [0,∞]> ]#』也】
+　，「组值」【「名」者『animation-direction』也，「文法」者『[ normal | reverse | alternate | alternate-reverse ]#』也】
+　，「组值」【「名」者『animation-fill-mode』也，「文法」者『[ none | forwards | backwards | both ]#』也】
+　，「组值」【「名」者『animation-play-state』也，「文法」者『[ running | paused ]#』也】
+　，「组值」【「名」者『animation-composition』也，「文法」者『[ replace | add | accumulate ]#』也】
+　，「组值」【「名」者『transition-property』也，「文法」者『none | [ all | <transition-ident> ]#』也】
+　，「组值」【「名」者『transition-duration』也，「文法」者『<time [0,∞]>#』也】
+　，「组值」【「名」者『transition-timing-function』也，「文法」者『<easing-function>#』也】
+　，「组值」【「名」者『transition-delay』也，「文法」者『<time>#』也】
+　，「组值」【「名」者『transition-behavior』也，「文法」者『[ normal | allow-discrete ]#』也】
+　，「组值」【「名」者『appearance』也，「文法」者『none | auto | base | base-select | searchfield | textarea | checkbox | radio | menulist | listbox | meter | progress-bar | button | textfield | menulist-button』也】
+　，「组值」【「名」者『aspect-ratio』也，「文法」者『auto || <ratio>』也】
+　，「组值」【「名」者『backface-visibility』也，「文法」者『visible | hidden』也】
+　，「组值」【「名」者『background-attachment』也，「文法」者『[ scroll | fixed | local ]#』也】
+　，「组值」【「名」者『background-blend-mode』也，「文法」者『<blend-mode>#』也】
+　，「组值」【「名」者『background-clip』也，「文法」者『[ <visual-box> | border-area | text ]#』也】
+　，「组值」【「名」者『background-color』也，「文法」者『<color>』也】
+　，「组值」【「名」者『background-image』也，「文法」者『[ none | <image> ]#』也】
+　，「组值」【「名」者『background-origin』也，「文法」者『<visual-box>#』也】
+　，「组值」【「名」者『background-position』也，「文法」者『<bg-position>#』也】
+　，「组值」【「名」者『background-position-x』也，「文法」者『[ center | [ left | right | x-start | x-end ]? <length-percentage> | left | right | x-start | x-end ]#』也】
+　，「组值」【「名」者『background-position-y』也，「文法」者『[ center | [ top | bottom | y-start | y-end ]? <length-percentage> | top | bottom | y-start | y-end ]#』也】
+　，「组值」【「名」者『background-repeat』也，「文法」者『<repeat-style>#』也】
+　，「组值」【「名」者『background-size』也，「文法」者『<bg-size>#』也】
+　，「组值」【「名」者『border-collapse』也，「文法」者『separate | collapse』也】
+　，「组值」【「名」者『border-top-color』也，「文法」者『<color>』也】
+　，「组值」【「名」者『border-right-color』也，「文法」者『<color>』也】
+　，「组值」【「名」者『border-bottom-color』也，「文法」者『<color>』也】
+　，「组值」【「名」者『border-left-color』也，「文法」者『<color>』也】
+　，「组值」【「名」者『border-top-style』也，「文法」者『<line-style>』也】
+　，「组值」【「名」者『border-right-style』也，「文法」者『<line-style>』也】
+　，「组值」【「名」者『border-bottom-style』也，「文法」者『<line-style>』也】
+　，「组值」【「名」者『border-left-style』也，「文法」者『<line-style>』也】
+　，「组值」【「名」者『border-top-width』也，「文法」者『<line-width>』也】
+　，「组值」【「名」者『border-right-width』也，「文法」者『<line-width>』也】
+　，「组值」【「名」者『border-bottom-width』也，「文法」者『<line-width>』也】
+　，「组值」【「名」者『border-left-width』也，「文法」者『<line-width>』也】
+　，「组值」【「名」者『border-image-outset』也，「文法」者『[ <number [0,∞]> | <length [0,∞]> ]{1,4}』也】
+　，「组值」【「名」者『border-image-repeat』也，「文法」者『[ stretch | repeat | round | space ]{1,2}』也】
+　，「组值」【「名」者『border-image-slice』也，「文法」者『[ <number [0,∞]> | <percentage [0,∞]> ]{1,4} && fill?』也】
+　，「组值」【「名」者『border-image-source』也，「文法」者『none | <image>』也】
+　，「组值」【「名」者『border-image-width』也，「文法」者『[ <number [0,∞]> | <length-percentage [0,∞]> | auto ]{1,4}』也】
+　，「组值」【「名」者『border-top-left-radius』也，「文法」者『<length-percentage [0,∞]>{1,2}』也】
+　，「组值」【「名」者『border-top-right-radius』也，「文法」者『<length-percentage [0,∞]>{1,2}』也】
+　，「组值」【「名」者『border-bottom-right-radius』也，「文法」者『<length-percentage [0,∞]>{1,2}』也】
+　，「组值」【「名」者『border-bottom-left-radius』也，「文法」者『<length-percentage [0,∞]>{1,2}』也】
+　，「组值」【「名」者『border-spacing』也，「文法」者『<length [0,∞]>{1,2}』也】
+　，「组值」【「名」者『box-shadow』也，「文法」者『none | <shadow>#』也】
+　，「组值」【「名」者『box-sizing』也，「文法」者『content-box | border-box』也】
+　，「组值」【「名」者『caption-side』也，「文法」者『top | bottom』也】
+　，「组值」【「名」者『caret-color』也，「文法」者『auto | <color>』也】
+　，「组值」【「名」者『clear』也，「文法」者『none | left | right | both | inline-start | inline-end | block-start | block-end』也】
+　，「组值」【「名」者『clip』也，「文法」者『auto | rect( <clip-edge> , <clip-edge> , <clip-edge> , <clip-edge> ) | rect( <clip-edge> <clip-edge> <clip-edge> <clip-edge> )』也】
+　，「组值」【「名」者『clip-path』也，「文法」者『none | <url> | [ <basic-shape> || <geometry-box> ]』也】
+　，「组值」【「名」者『color』也，「文法」者『<color>』也】
+　，「组值」【「名」者『color-scheme』也，「文法」者『normal | [ light | dark | <custom-ident!only,normal> ]+ && only?』也】
+　，「组值」【「名」者『column-count』也，「文法」者『auto | <integer [1,∞]>』也】
+　，「组值」【「名」者『column-fill』也，「文法」者『auto | balance | balance-all』也】
+　，「组值」【「名」者『column-gap』也，「文法」者『normal | <length-percentage [0,∞]>』也】
+　，「组值」【「名」者『column-rule-color』也，「文法」者『<color>』也】
+　，「组值」【「名」者『column-rule-style』也，「文法」者『<line-style>』也】
+　，「组值」【「名」者『column-rule-width』也，「文法」者『<line-width>』也】
+　，「组值」【「名」者『column-span』也，「文法」者『none | all』也】
+　，「组值」【「名」者『column-width』也，「文法」者『auto | <length [0,∞]>』也】
+　，「组值」【「名」者『contain』也，「文法」者『none | strict | content | [ size | inline-size ] || layout || style || paint』也】
+　，「组值」【「名」者『contain-intrinsic-width』也，「文法」者『auto? [ none | <length [0,∞]> ]』也】
+　，「组值」【「名」者『contain-intrinsic-height』也，「文法」者『auto? [ none | <length [0,∞]> ]』也】
+　，「组值」【「名」者『contain-intrinsic-inline-size』也，「文法」者『auto? [ none | <length [0,∞]> ]』也】
+　，「组值」【「名」者『contain-intrinsic-block-size』也，「文法」者『auto? [ none | <length [0,∞]> ]』也】
+　，「组值」【「名」者『container-name』也，「文法」者『none | <custom-ident!none,and,or,not>+』也】
+　，「组值」【「名」者『container-type』也，「文法」者『normal | [ size | inline-size ] || scroll-state』也】
+　，「组值」【「名」者『content』也，「文法」者『normal | none | [ <content-list> | <image> ] [ / [ <string> | <counter()> | <counters()> | <attr()> ]+ ]?』也】
+　，「组值」【「名」者『content-visibility』也，「文法」者『visible | auto | hidden』也】
+　，「组值」【「名」者『counter-increment』也，「文法」者『none | [ <custom-ident!none> <integer>? ]+』也】
+　，「组值」【「名」者『counter-reset』也，「文法」者『none | [ [ <custom-ident!none> | reversed( <custom-ident!none> ) ] <integer>? ]+』也】
+　，「组值」【「名」者『counter-set』也，「文法」者『none | [ <custom-ident!none> <integer>? ]+』也】
+　，「组值」【「名」者『cursor』也，「文法」者『[ [ <url> | <image-set()> | -webkit-image-set( <image-set-option># ) ] [ <number> <number> ]? , ]* [ auto | default | none | context-menu | help | pointer | progress | wait | cell | crosshair | text | vertical-text | alias | copy | move | no-drop | not-allowed | grab | grabbing | e-resize | n-resize | ne-resize | nw-resize | s-resize | se-resize | sw-resize | w-resize | ew-resize | ns-resize | nesw-resize | nwse-resize | col-resize | row-resize | all-scroll | zoom-in | zoom-out | -webkit-grab | -webkit-grabbing | -webkit-zoom-in | -webkit-zoom-out ]』也】
+　，「组值」【「名」者『direction』也，「文法」者『ltr | rtl』也】
+　，「组值」【「名」者『display』也，「文法」者『<display>』也】
+　，「组值」【「名」者『empty-cells』也，「文法」者『show | hide』也】
+　，「组值」【「名」者『filter』也，「文法」者『none | <filter-value-list>』也】
+　，「组值」【「名」者『backdrop-filter』也，「文法」者『none | <filter-value-list>』也】
+　，「组值」【「名」者『flex-basis』也，「文法」者『content | <size>』也】
+　，「组值」【「名」者『flex-direction』也，「文法」者『row | row-reverse | column | column-reverse』也】
+　，「组值」【「名」者『flex-grow』也，「文法」者『<number [0,∞]>』也】
+　，「组值」【「名」者『flex-shrink』也，「文法」者『<number [0,∞]>』也】
+　，「组值」【「名」者『flex-wrap』也，「文法」者『nowrap | wrap | wrap-reverse』也】
+　，「组值」【「名」者『float』也，「文法」者『none | left | right | inline-start | inline-end』也】
+　，「组值」【「名」者『font-family』也，「文法」者『[ <generic-family> | <family-name> ]#』也】
+　，「组值」【「名」者『font-feature-settings』也，「文法」者『normal | [ <opentype-tag> [ <integer [0,∞]> | on | off ]? ]#』也】
+　，「组值」【「名」者『font-kerning』也，「文法」者『auto | normal | none』也】
+　，「组值」【「名」者『font-language-override』也，「文法」者『normal | <string>』也】
+　，「组值」【「名」者『font-optical-sizing』也，「文法」者『auto | none』也】
+　，「组值」【「名」者『font-palette』也，「文法」者『normal | light | dark | <dashed-ident> | <palette-mix()>』也】
+　，「组值」【「名」者『font-size』也，「文法」者『<absolute-size> | larger | smaller | <length-percentage [0,∞]> | math』也】
+　，「组值」【「名」者『font-size-adjust』也，「文法」者『none | [ ex-height | cap-height | ch-width | ic-width | ic-height ]? [ from-font | <number [0,∞]> ]』也】
+　，「组值」【「名」者『font-stretch』也，「文法」者『<font-width>』也】
+　，「组值」【「名」者『font-width』也，「文法」者『<font-width>』也】
+　，「组值」【「名」者『font-style』也，「文法」者『normal | italic | oblique <angle [-90,90]>?』也】
+　，「组值」【「名」者『font-synthesis』也，「文法」者『none | [ weight || style || small-caps || position ]』也】
+　，「组值」【「名」者『font-synthesis-weight』也，「文法」者『auto | none』也】
+　，「组值」【「名」者『font-synthesis-style』也，「文法」者『auto | none | oblique-only』也】
+　，「组值」【「名」者『font-synthesis-small-caps』也，「文法」者『auto | none』也】
+　，「组值」【「名」者『font-synthesis-position』也，「文法」者『auto | none』也】
+　，「组值」【「名」者『font-variant-alternates』也，「文法」者『normal | [ stylistic( <custom-ident> ) || historical-forms || styleset( <custom-ident># ) || character-variant( <custom-ident># ) || swash( <custom-ident> ) || ornaments( <custom-ident> ) || annotation( <custom-ident> ) ]』也】
+　，「组值」【「名」者『font-variant-caps』也，「文法」者『normal | small-caps | all-small-caps | petite-caps | all-petite-caps | unicase | titling-caps』也】
+　，「组值」【「名」者『font-variant-east-asian』也，「文法」者『normal | [ <east-asian-variant> || <east-asian-width> || ruby ]』也】
+　，「组值」【「名」者『font-variant-emoji』也，「文法」者『normal | text | emoji | unicode』也】
+　，「组值」【「名」者『font-variant-ligatures』也，「文法」者『normal | none | [ [ common-ligatures | no-common-ligatures ] || [ discretionary-ligatures | no-discretionary-ligatures ] || [ historical-ligatures | no-historical-ligatures ] || [ contextual | no-contextual ] ]』也】
+　，「组值」【「名」者『font-variant-numeric』也，「文法」者『normal | [ [ lining-nums | oldstyle-nums ] || [ proportional-nums | tabular-nums ] || [ diagonal-fractions | stacked-fractions ] || ordinal || slashed-zero ]』也】
+　，「组值」【「名」者『font-variant-position』也，「文法」者『normal | sub | super』也】
+　，「组值」【「名」者『font-variation-settings』也，「文法」者『normal | [ <opentype-tag> <number> ]#』也】
+　，「组值」【「名」者『font-weight』也，「文法」者『normal | bold | bolder | lighter | <number [1,1000]>』也】
+　，「组值」【「名」者『forced-color-adjust』也，「文法」者『auto | none | preserve-parent-color』也】
+　，「组值」【「名」者『grid-auto-columns』也，「文法」者『<track-size>+』也】
+　，「组值」【「名」者『grid-auto-rows』也，「文法」者『<track-size>+』也】
+　，「组值」【「名」者『grid-auto-flow』也，「文法」者『[ row | column ] || dense』也】
+　，「组值」【「名」者『grid-column-start』也，「文法」者『<grid-line>』也】
+　，「组值」【「名」者『grid-column-end』也，「文法」者『<grid-line>』也】
+　，「组值」【「名」者『grid-row-start』也，「文法」者『<grid-line>』也】
+　，「组值」【「名」者『grid-row-end』也，「文法」者『<grid-line>』也】
+　，「组值」【「名」者『grid-template-areas』也，「文法」者『none | <grid-areas>』也】
+　，「组值」【「名」者『grid-template-columns』也，「文法」者『none | subgrid <line-name-list>? | <track-list>』也】
+　，「组值」【「名」者『grid-template-rows』也，「文法」者『none | subgrid <line-name-list>? | <track-list>』也】
+　，「组值」【「名」者『hanging-punctuation』也，「文法」者『none | [ first || [ force-end | allow-end ] || last ]』也】
+　，「组值」【「名」者『hyphenate-character』也，「文法」者『auto | <string>』也】
+　，「组值」【「名」者『hyphenate-limit-chars』也，「文法」者『[ auto | <integer> ]{1,3}』也】
+　，「组值」【「名」者『hyphens』也，「文法」者『none | manual | auto』也】
+　，「组值」【「名」者『image-orientation』也，「文法」者『from-image | none | [ <angle> || flip ]』也】
+　，「组值」【「名」者『image-rendering』也，「文法」者『auto | smooth | high-quality | pixelated | crisp-edges | optimizespeed | optimizequality | -webkit-optimize-contrast』也】
+　，「组值」【「名」者『initial-letter』也，「文法」者『normal | <number [1,∞]> [ <integer [1,∞]> | drop | raise ]?』也】
+　，「组值」【「名」者『inline-size』也，「文法」者『<size>』也】
+　，「组值」【「名」者『block-size』也，「文法」者『<size>』也】
+　，「组值」【「名」者『width』也，「文法」者『<size>』也】
+　，「组值」【「名」者『height』也，「文法」者『<size>』也】
+　，「组值」【「名」者『min-width』也，「文法」者『<size>』也】
+　，「组值」【「名」者『min-height』也，「文法」者『<size>』也】
+　，「组值」【「名」者『min-inline-size』也，「文法」者『<size>』也】
+　，「组值」【「名」者『min-block-size』也，「文法」者『<size>』也】
+　，「组值」【「名」者『max-width』也，「文法」者『<max-size>』也】
+　，「组值」【「名」者『max-height』也，「文法」者『<max-size>』也】
+　，「组值」【「名」者『max-inline-size』也，「文法」者『<max-size>』也】
+　，「组值」【「名」者『max-block-size』也，「文法」者『<max-size>』也】
+　，「组值」【「名」者『isolation』也，「文法」者『auto | isolate』也】
+　，「组值」【「名」者『letter-spacing』也，「文法」者『normal | <length-percentage>』也】
+　，「组值」【「名」者『line-break』也，「文法」者『auto | loose | normal | strict | anywhere』也】
+　，「组值」【「名」者『line-height』也，「文法」者『normal | <number [0,∞]> | <length-percentage [0,∞]>』也】
+　，「组值」【「名」者『line-clamp』也，「文法」者『none | [ <integer [1,∞]> || <block-ellipsis> ] -webkit-legacy?』也】
+　，「组值」【「名」者『block-ellipsis』也，「文法」者『<block-ellipsis>』也】
+　，「组值」【「名」者『max-lines』也，「文法」者『none | <integer [1,∞]>』也】
+　，「组值」【「名」者『continue』也，「文法」者『normal | discard | collapse | -webkit-legacy』也】
+　，「组值」【「名」者『-webkit-line-clamp』也，「文法」者『none | <integer [1,∞]>』也】
+　，「组值」【「名」者『list-style-image』也，「文法」者『none | <image>』也】
+　，「组值」【「名」者『list-style-position』也，「文法」者『inside | outside』也】
+　，「组值」【「名」者『list-style-type』也，「文法」者『none | <string> | <symbols()> | <counter-style-name>』也】
+　，「组值」【「名」者『margin-top』也，「文法」者『auto | <length-percentage>』也】
+　，「组值」【「名」者『margin-right』也，「文法」者『auto | <length-percentage>』也】
+　，「组值」【「名」者『margin-bottom』也，「文法」者『auto | <length-percentage>』也】
+　，「组值」【「名」者『margin-left』也，「文法」者『auto | <length-percentage>』也】
+　，「组值」【「名」者『margin-block-start』也，「文法」者『auto | <length-percentage>』也】
+　，「组值」【「名」者『margin-block-end』也，「文法」者『auto | <length-percentage>』也】
+　，「组值」【「名」者『margin-inline-start』也，「文法」者『auto | <length-percentage>』也】
+　，「组值」【「名」者『margin-inline-end』也，「文法」者『auto | <length-percentage>』也】
+　，「组值」【「名」者『margin-trim』也，「文法」者『none | [ block | inline ] | [ block-start || inline-start || block-end || inline-end ]』也】
+　，「组值」【「名」者『mask-clip』也，「文法」者『[ <coord-box> | no-clip ]#』也】
+　，「组值」【「名」者『mask-composite』也，「文法」者『[ add | subtract | intersect | exclude ]#』也】
+　，「组值」【「名」者『mask-image』也，「文法」者『[ none | <image> | <url> ]#』也】
+　，「组值」【「名」者『mask-mode』也，「文法」者『[ alpha | luminance | match-source ]#』也】
+　，「组值」【「名」者『mask-origin』也，「文法」者『<coord-box>#』也】
+　，「组值」【「名」者『mask-position』也，「文法」者『<position>#』也】
+　，「组值」【「名」者『mask-repeat』也，「文法」者『<repeat-style>#』也】
+　，「组值」【「名」者『mask-size』也，「文法」者『<bg-size>#』也】
+　，「组值」【「名」者『mask-type』也，「文法」者『luminance | alpha』也】
+　，「组值」【「名」者『math-depth』也，「文法」者『auto-add | add( <integer> ) | <integer>』也】
+　，「组值」【「名」者『math-shift』也，「文法」者『normal | compact』也】
+　，「组值」【「名」者『math-style』也，「文法」者『normal | compact』也】
+　，「组值」【「名」者『mix-blend-mode』也，「文法」者『<blend-mode> | plus-darker | plus-lighter』也】
+　，「组值」【「名」者『object-fit』也，「文法」者『fill | contain | cover | none | scale-down』也】
+　，「组值」【「名」者『object-position』也，「文法」者『<position>』也】
+　，「组值」【「名」者『object-view-box』也，「文法」者『none | <basic-shape-rect>』也】
+　，「组值」【「名」者『offset-anchor』也，「文法」者『auto | <position>』也】
+　，「组值」【「名」者『offset-distance』也，「文法」者『<length-percentage>』也】
+　，「组值」【「名」者『offset-path』也，「文法」者『none | <offset-path> || <coord-box>』也】
+　，「组值」【「名」者『offset-position』也，「文法」者『auto | normal | <position>』也】
+　，「组值」【「名」者『offset-rotate』也，「文法」者『[ auto | reverse ] || <angle>』也】
+　，「组值」【「名」者『opacity』也，「文法」者『<number> | <percentage>』也】
+　，「组值」【「名」者『order』也，「文法」者『<integer>』也】
+　，「组值」【「名」者『orphans』也，「文法」者『<integer [1,∞]>』也】
+　，「组值」【「名」者『widows』也，「文法」者『<integer [1,∞]>』也】
+　，「组值」【「名」者『outline-color』也，「文法」者『auto | <color> | invert』也】
+　，「组值」【「名」者『outline-offset』也，「文法」者『<length>』也】
+　，「组值」【「名」者『outline-style』也，「文法」者『auto | none | dotted | dashed | solid | double | groove | ridge | inset | outset』也】
+　，「组值」【「名」者『outline-width』也，「文法」者『<line-width>』也】
+　，「组值」【「名」者『overflow-x』也，「文法」者『visible | hidden | clip | scroll | auto | overlay』也】
+　，「组值」【「名」者『overflow-y』也，「文法」者『visible | hidden | clip | scroll | auto | overlay』也】
+　，「组值」【「名」者『overflow-block』也，「文法」者『visible | hidden | clip | scroll | auto』也】
+　，「组值」【「名」者『overflow-inline』也，「文法」者『visible | hidden | clip | scroll | auto』也】
+　，「组值」【「名」者『overflow-anchor』也，「文法」者『auto | none』也】
+　，「组值」【「名」者『overflow-clip-margin』也，「文法」者『<visual-box> || <length [0,∞]>』也】
+　，「组值」【「名」者『overflow-wrap』也，「文法」者『normal | break-word | anywhere』也】
+　，「组值」【「名」者『overscroll-behavior-x』也，「文法」者『contain | none | auto』也】
+　，「组值」【「名」者『overscroll-behavior-y』也，「文法」者『contain | none | auto』也】
+　，「组值」【「名」者『overscroll-behavior-inline』也，「文法」者『contain | none | auto』也】
+　，「组值」【「名」者『overscroll-behavior-block』也，「文法」者『contain | none | auto』也】
+　，「组值」【「名」者『padding-top』也，「文法」者『<length-percentage [0,∞]>』也】
+　，「组值」【「名」者『padding-right』也，「文法」者『<length-percentage [0,∞]>』也】
+　，「组值」【「名」者『padding-bottom』也，「文法」者『<length-percentage [0,∞]>』也】
+　，「组值」【「名」者『padding-left』也，「文法」者『<length-percentage [0,∞]>』也】
+　，「组值」【「名」者『padding-block-start』也，「文法」者『<length-percentage [0,∞]>』也】
+　，「组值」【「名」者『padding-block-end』也，「文法」者『<length-percentage [0,∞]>』也】
+　，「组值」【「名」者『padding-inline-start』也，「文法」者『<length-percentage [0,∞]>』也】
+　，「组值」【「名」者『padding-inline-end』也，「文法」者『<length-percentage [0,∞]>』也】
+　，「组值」【「名」者『paint-order』也，「文法」者『normal | [ fill || stroke || markers ]』也】
+　，「组值」【「名」者『perspective』也，「文法」者『none | <length [0,∞]>』也】
+　，「组值」【「名」者『perspective-origin』也，「文法」者『<position>』也】
+　，「组值」【「名」者『-webkit-perspective』也，「文法」者『none | <length [0,∞]> | <number [0,∞]>』也】
+　，「组值」【「名」者『pointer-events』也，「文法」者『auto | none | visiblepainted | visiblefill | visiblestroke | visible | painted | fill | stroke | all | bounding-box』也】
+　，「组值」【「名」者『position』也，「文法」者『static | relative | absolute | sticky | fixed | -webkit-sticky』也】
+　，「组值」【「名」者『print-color-adjust』也，「文法」者『economy | exact』也】
+　，「组值」【「名」者『quotes』也，「文法」者『auto | none | match-parent | [ <string> <string> ]+』也】
+　，「组值」【「名」者『resize』也，「文法」者『none | both | horizontal | vertical | block | inline』也】
+　，「组值」【「名」者『rotate』也，「文法」者『none | <angle> | [ x | y | z | <number>{3} ] && <angle>』也】
+　，「组值」【「名」者『row-gap』也，「文法」者『normal | <length-percentage [0,∞]>』也】
+　，「组值」【「名」者『ruby-align』也，「文法」者『start | center | space-between | space-around』也】
+　，「组值」【「名」者『ruby-merge』也，「文法」者『separate | merge | auto』也】
+　，「组值」【「名」者『ruby-overhang』也，「文法」者『auto | none | spaces』也】
+　，「组值」【「名」者『ruby-position』也，「文法」者『[ alternate || [ over | under ] ] | inter-character』也】
+　，「组值」【「名」者『scale』也，「文法」者『none | [ <number> | <percentage> ]{1,3}』也】
+　，「组值」【「名」者『scroll-behavior』也，「文法」者『auto | smooth』也】
+　，「组值」【「名」者『scroll-initial-target』也，「文法」者『none | nearest』也】
+　，「组值」【「名」者『scroll-margin-top』也，「文法」者『<length>』也】
+　，「组值」【「名」者『scroll-margin-right』也，「文法」者『<length>』也】
+　，「组值」【「名」者『scroll-margin-bottom』也，「文法」者『<length>』也】
+　，「组值」【「名」者『scroll-margin-left』也，「文法」者『<length>』也】
+　，「组值」【「名」者『scroll-margin-block-start』也，「文法」者『<length>』也】
+　，「组值」【「名」者『scroll-margin-block-end』也，「文法」者『<length>』也】
+　，「组值」【「名」者『scroll-margin-inline-start』也，「文法」者『<length>』也】
+　，「组值」【「名」者『scroll-margin-inline-end』也，「文法」者『<length>』也】
+　，「组值」【「名」者『scroll-padding-top』也，「文法」者『auto | <length-percentage [0,∞]>』也】
+　，「组值」【「名」者『scroll-padding-right』也，「文法」者『auto | <length-percentage [0,∞]>』也】
+　，「组值」【「名」者『scroll-padding-bottom』也，「文法」者『auto | <length-percentage [0,∞]>』也】
+　，「组值」【「名」者『scroll-padding-left』也，「文法」者『auto | <length-percentage [0,∞]>』也】
+　，「组值」【「名」者『scroll-padding-block-start』也，「文法」者『auto | <length-percentage [0,∞]>』也】
+　，「组值」【「名」者『scroll-padding-block-end』也，「文法」者『auto | <length-percentage [0,∞]>』也】
+　，「组值」【「名」者『scroll-padding-inline-start』也，「文法」者『auto | <length-percentage [0,∞]>』也】
+　，「组值」【「名」者『scroll-padding-inline-end』也，「文法」者『auto | <length-percentage [0,∞]>』也】
+　，「组值」【「名」者『scroll-snap-align』也，「文法」者『[ none | start | end | center ]{1,2}』也】
+　，「组值」【「名」者『scroll-snap-stop』也，「文法」者『normal | always | before』也】
+　，「组值」【「名」者『scroll-snap-type』也，「文法」者『none | [ x | y | block | inline | both ] [ mandatory | proximity ]?』也】
+　，「组值」【「名」者『scroll-marker-group』也，「文法」者『none | before | after』也】
+　，「组值」【「名」者『scroll-target-group』也，「文法」者『none | auto』也】
+　，「组值」【「名」者『scrollbar-color』也，「文法」者『auto | <color>{2}』也】
+　，「组值」【「名」者『scrollbar-gutter』也，「文法」者『auto | stable && both-edges?』也】
+　，「组值」【「名」者『scrollbar-width』也，「文法」者『auto | thin | none』也】
+　，「组值」【「名」者『shape-image-threshold』也，「文法」者『<number> | <percentage>』也】
+　，「组值」【「名」者『shape-margin』也，「文法」者『<length-percentage [0,∞]>』也】
+　，「组值」【「名」者『shape-outside』也，「文法」者『none | [ <basic-shape> || <shape-box> ] | <image>』也】
+　，「组值」【「名」者『speak』也，「文法」者『none | normal | spell-out』也】
+　，「组值」【「名」者『speak-as』也，「文法」者『normal | spell-out || digits || [ literal-punctuation | no-punctuation ]』也】
+　，「组值」【「名」者『tab-size』也，「文法」者『<number [0,∞]> | <length [0,∞]>』也】
+　，「组值」【「名」者『table-layout』也，「文法」者『auto | fixed』也】
+　，「组值」【「名」者『text-align』也，「文法」者『start | end | left | right | center | justify | match-parent | justify-all | -webkit-left | -webkit-right | -webkit-center | -webkit-match-parent | -internal-th-center』也】
+　，「组值」【「名」者『text-align-all』也，「文法」者『start | end | left | right | center | justify | match-parent』也】
+　，「组值」【「名」者『text-align-last』也，「文法」者『auto | start | end | left | right | center | justify | match-parent』也】
+　，「组值」【「名」者『text-autospace』也，「文法」者『normal | auto | no-autospace | [ ideograph-alpha || ideograph-numeric || punctuation ] || [ insert | replace ]』也】
+　，「组值」【「名」者『text-box-edge』也，「文法」者『auto | <text-edge>』也】
+　，「组值」【「名」者『text-box-trim』也，「文法」者『none | trim-start | trim-end | trim-both』也】
+　，「组值」【「名」者『text-combine-upright』也，「文法」者『none | all | digits <integer [2,4]>?』也】
+　，「组值」【「名」者『text-decoration-color』也，「文法」者『<color>』也】
+　，「组值」【「名」者『text-decoration-inset』也，「文法」者『auto | <length>{1,2}』也】
+　，「组值」【「名」者『text-decoration-line』也，「文法」者『none | [ underline || overline || line-through || blink ] | spelling-error | grammar-error』也】
+　，「组值」【「名」者『text-decoration-skip-ink』也，「文法」者『auto | none | all』也】
+　，「组值」【「名」者『text-decoration-skip-spaces』也，「文法」者『none | all | [ start || end ]』也】
+　，「组值」【「名」者『text-decoration-style』也，「文法」者『solid | double | dotted | dashed | wavy』也】
+　，「组值」【「名」者『text-decoration-thickness』也，「文法」者『auto | from-font | <length-percentage>』也】
+　，「组值」【「名」者『text-emphasis-color』也，「文法」者『<color>』也】
+　，「组值」【「名」者『text-emphasis-position』也，「文法」者『auto | [ [ over | under ] && [ right | left ]? ]』也】
+　，「组值」【「名」者『text-emphasis-style』也，「文法」者『none | [ [ filled | open ] || [ dot | circle | double-circle | triangle | sesame ] ] | <string>』也】
+　，「组值」【「名」者『text-indent』也，「文法」者『<length-percentage> && hanging? && each-line?』也】
+　，「组值」【「名」者『text-justify』也，「文法」者『auto | none | inter-word | inter-character | distribute』也】
+　，「组值」【「名」者『text-orientation』也，「文法」者『mixed | upright | sideways | sideways-right』也】
+　，「组值」【「名」者『text-overflow』也，「文法」者『[ clip | ellipsis | <string> ]{1,2}』也】
+　，「组值」【「名」者『text-rendering』也，「文法」者『auto | optimizespeed | optimizelegibility | geometricprecision』也】
+　，「组值」【「名」者『text-shadow』也，「文法」者『none | <text-shadow>#』也】
+　，「组值」【「名」者『text-size-adjust』也，「文法」者『auto | none | <percentage [0,∞]>』也】
+　，「组值」【「名」者『-webkit-text-size-adjust』也，「文法」者『auto | none | <percentage [0,∞]>』也】
+　，「组值」【「名」者『text-spacing-trim』也，「文法」者『normal | space-all | trim-both | trim-start | space-first | auto』也】
+　，「组值」【「名」者『text-transform』也，「文法」者『none | [ [ capitalize | uppercase | lowercase ] || full-width || full-size-kana ] | math-auto』也】
+　，「组值」【「名」者『text-underline-offset』也，「文法」者『auto | <length-percentage>』也】
+　，「组值」【「名」者『text-underline-position』也，「文法」者『auto | [ from-font | under ] || [ left | right ]』也】
+　，「组值」【「名」者『text-wrap-mode』也，「文法」者『wrap | nowrap』也】
+　，「组值」【「名」者『text-wrap-style』也，「文法」者『auto | balance | stable | pretty | avoid-orphans』也】
+　，「组值」【「名」者『top』也，「文法」者『<inset>』也】
+　，「组值」【「名」者『right』也，「文法」者『<inset>』也】
+　，「组值」【「名」者『bottom』也，「文法」者『<inset>』也】
+　，「组值」【「名」者『left』也，「文法」者『<inset>』也】
+　，「组值」【「名」者『inset-block-start』也，「文法」者『<inset>』也】
+　，「组值」【「名」者『inset-block-end』也，「文法」者『<inset>』也】
+　，「组值」【「名」者『inset-inline-start』也，「文法」者『<inset>』也】
+　，「组值」【「名」者『inset-inline-end』也，「文法」者『<inset>』也】
+　，「组值」【「名」者『touch-action』也，「文法」者『auto | none | [ [ pan-x | pan-left | pan-right ] || [ pan-y | pan-up | pan-down ] || pinch-zoom ] | manipulation』也】
+　，「组值」【「名」者『transform』也，「文法」者『none | <transform-function>+』也】
+　，「组值」【「名」者『transform-box』也，「文法」者『content-box | border-box | fill-box | stroke-box | view-box』也】
+　，「组值」【「名」者『transform-origin』也，「文法」者『<transform-origin>』也】
+　，「组值」【「名」者『transform-style』也，「文法」者『flat | preserve-3d』也】
+　，「组值」【「名」者『translate』也，「文法」者『none | <length-percentage> [ <length-percentage> <length>? ]?』也】
+　，「组值」【「名」者『unicode-bidi』也，「文法」者『normal | embed | isolate | bidi-override | isolate-override | plaintext | -webkit-isolate | -webkit-plaintext | -webkit-isolate-override』也】
+　，「组值」【「名」者『user-select』也，「文法」者『auto | text | none | contain | all』也】
+　，「组值」【「名」者『-webkit-user-select』也，「文法」者『auto | text | none | contain | all』也】
+　，「组值」【「名」者『vertical-align』也，「文法」者『baseline | sub | super | text-top | text-bottom | middle | top | bottom | -webkit-baseline-middle | <length-percentage>』也】
+　，「组值」【「名」者『view-transition-class』也，「文法」者『none | <custom-ident!none>+』也】
+　，「组值」【「名」者『view-transition-name』也，「文法」者『none | match-element | auto | <custom-ident!none,auto,match-element>』也】
+　，「组值」【「名」者『visibility』也，「文法」者『visible | hidden | collapse | force-hidden』也】
+　，「组值」【「名」者『white-space』也，「文法」者『normal | pre | nowrap | pre-wrap | break-spaces | pre-line | -webkit-nowrap | [ <white-space-collapse> || [ wrap | nowrap ] ]』也】
+　，「组值」【「名」者『white-space-collapse』也，「文法」者『<white-space-collapse>』也】
+　，「组值」【「名」者『will-change』也，「文法」者『auto | <custom-ident!will-change,none,all,auto>#』也】
+　，「组值」【「名」者『word-break』也，「文法」者『normal | break-all | keep-all | manual | auto-phrase | break-word』也】
+　，「组值」【「名」者『word-spacing』也，「文法」者『normal | <length-percentage>』也】
+　，「组值」【「名」者『writing-mode』也，「文法」者『horizontal-tb | vertical-rl | vertical-lr | sideways-rl | sideways-lr | lr | lr-tb | rl | tb | tb-rl | rl-tb | tb-lr』也】
+　，「组值」【「名」者『z-index』也，「文法」者『auto | <integer>』也】
+　，「组值」【「名」者『zoom』也，「文法」者『normal | reset | <number [0,∞]> | <percentage [0,∞]>』也】
+　，「组值」【「名」者『-webkit-text-fill-color』也，「文法」者『<color>』也】
+　，「组值」【「名」者『-webkit-text-stroke-color』也，「文法」者『<color>』也】
+　，「组值」【「名」者『-webkit-text-stroke-width』也，「文法」者『<line-width>』也】
+　，「组值」【「名」者『-webkit-box-orient』也，「文法」者『horizontal | vertical | inline-axis | block-axis』也】
+　，「组值」【「名」者『-webkit-box-align』也，「文法」者『stretch | start | end | center | baseline』也】
+　，「组值」【「名」者『-webkit-box-pack』也，「文法」者『start | end | center | justify』也】
+　，「组值」【「名」者『-webkit-box-direction』也，「文法」者『normal | reverse』也】
+　，「组值」【「名」者『-webkit-box-flex』也，「文法」者『<number>』也】
+　，「组值」【「名」者『-webkit-box-ordinal-group』也，「文法」者『<integer>』也】
+　，「组值」【「名」者『-webkit-box-lines』也，「文法」者『single | multiple』也】
+　，「组值」【「名」者『-webkit-font-smoothing』也，「文法」者『auto | none | antialiased | subpixel-antialiased』也】
+　，「组值」【「名」者『-webkit-tap-highlight-color』也，「文法」者『<color>』也】
+　，「组值」【「名」者『-webkit-overflow-scrolling』也，「文法」者『auto | touch』也】
+　，「组值」【「名」者『break-after』也，「文法」者『auto | avoid | always | all | avoid-page | page | left | right | recto | verso | avoid-column | column | avoid-region | region』也】
+　，「组值」【「名」者『break-before』也，「文法」者『auto | avoid | always | all | avoid-page | page | left | right | recto | verso | avoid-column | column | avoid-region | region』也】
+　，「组值」【「名」者『break-inside』也，「文法」者『auto | avoid | avoid-page | avoid-column | avoid-region』也】
+　，「组值」【「名」者『box-decoration-break』也，「文法」者『slice | clone』也】
+　，「组值」【「名」者『-webkit-box-decoration-break』也，「文法」者『slice | clone』也】
+　，「组值」【「名」者『page』也，「文法」者『auto | <custom-ident!auto>』也】
+　，「组值」【「名」者『baseline-source』也，「文法」者『auto | first | last』也】
+　，「组值」【「名」者『dominant-baseline』也，「文法」者『auto | text-bottom | alphabetic | ideographic | middle | central | mathematical | hanging | text-top』也】
+　，「组值」【「名」者『baseline-shift』也，「文法」者『<length-percentage> | sub | super | top | center | bottom』也】
+　，「组值」【「名」者『page-break-after』也，「文法」者『auto | always | avoid | left | right』也】
+　，「组值」【「名」者『page-break-before』也，「文法」者『auto | always | avoid | left | right』也】
+　，「组值」【「名」者『page-break-inside』也，「文法」者『auto | avoid』也】
+　，「组值」【「名」者『image-resolution』也，「文法」者『[ from-image || <resolution> ] && snap?』也】
+　，「组值」【「名」者『alignment-baseline』也，「文法」者『baseline | text-bottom | alphabetic | ideographic | middle | central | mathematical | text-top』也】
+　，「组值」【「名」者『fill』也，「文法」者『<paint>』也】
+　，「组值」【「名」者『fill-opacity』也，「文法」者『<number> | <percentage>』也】
+　，「组值」【「名」者『fill-rule』也，「文法」者『nonzero | evenodd』也】
+　，「组值」【「名」者『clip-rule』也，「文法」者『nonzero | evenodd』也】
+　，「组值」【「名」者『stroke』也，「文法」者『<paint>』也】
+　，「组值」【「名」者『stroke-width』也，「文法」者『<length-percentage [0,∞]> | <number [0,∞]>』也】
+　，「组值」【「名」者『stroke-opacity』也，「文法」者『<number> | <percentage>』也】
+　，「组值」【「名」者『stroke-linecap』也，「文法」者『butt | round | square』也】
+　，「组值」【「名」者『stroke-linejoin』也，「文法」者『miter | miter-clip | round | bevel | arcs』也】
+　，「组值」【「名」者『stroke-miterlimit』也，「文法」者『<number [0,∞]>』也】
+　，「组值」【「名」者『stroke-dasharray』也，「文法」者『none | [ [ <length-percentage [0,∞]> | <number [0,∞]> ]+ ]#』也】
+　，「组值」【「名」者『stroke-dashoffset』也，「文法」者『<length-percentage> | <number>』也】
+　，「组值」【「名」者『stop-color』也，「文法」者『<color>』也】
+　，「组值」【「名」者『stop-opacity』也，「文法」者『<number> | <percentage>』也】
+　，「组值」【「名」者『flood-color』也，「文法」者『<color>』也】
+　，「组值」【「名」者『flood-opacity』也，「文法」者『<number> | <percentage>』也】
+　，「组值」【「名」者『lighting-color』也，「文法」者『<color>』也】
+　，「组值」【「名」者『shape-rendering』也，「文法」者『auto | optimizespeed | crispedges | geometricprecision』也】
+　，「组值」【「名」者『text-anchor』也，「文法」者『start | middle | end』也】
+　，「组值」【「名」者『vector-effect』也，「文法」者『none | non-scaling-stroke | non-scaling-size | non-rotation | fixed-position』也】
+　，「组值」【「名」者『color-interpolation』也，「文法」者『auto | srgb | linearrgb』也】
+　，「组值」【「名」者『color-interpolation-filters』也，「文法」者『auto | srgb | linearrgb』也】
+　，「组值」【「名」者『interpolate-size』也，「文法」者『numeric-only | allow-keywords』也】
+　，「组值」【「名」者『position-anchor』也，「文法」者『auto | <dashed-ident>』也】
+　，「组值」【「名」者『anchor-name』也，「文法」者『none | <dashed-ident>#』也】
+　，「组值」【「名」者『anchor-scope』也，「文法」者『none | all | <dashed-ident>#』也】
+　，「组值」【「名」者『field-sizing』也，「文法」者『fixed | content』也】
+　，「组值」【「名」者『reading-flow』也，「文法」者『normal | source-order | flex-visual | flex-flow | grid-rows | grid-columns | grid-order』也】
+　，「组值」【「名」者『reading-order』也，「文法」者『<integer>』也】
+　，「组值」【「名」者『border-block-start-width』也，「文法」者『<line-width>』也】
+　，「组值」【「名」者『border-block-start-style』也，「文法」者『<line-style>』也】
+　，「组值」【「名」者『border-block-start-color』也，「文法」者『<color>』也】
+　，「组值」【「名」者『border-block-end-width』也，「文法」者『<line-width>』也】
+　，「组值」【「名」者『border-block-end-style』也，「文法」者『<line-style>』也】
+　，「组值」【「名」者『border-block-end-color』也，「文法」者『<color>』也】
+　，「组值」【「名」者『border-inline-start-width』也，「文法」者『<line-width>』也】
+　，「组值」【「名」者『border-inline-start-style』也，「文法」者『<line-style>』也】
+　，「组值」【「名」者『border-inline-start-color』也，「文法」者『<color>』也】
+　，「组值」【「名」者『border-inline-end-width』也，「文法」者『<line-width>』也】
+　，「组值」【「名」者『border-inline-end-style』也，「文法」者『<line-style>』也】
+　，「组值」【「名」者『border-inline-end-color』也，「文法」者『<color>』也】
+　，「组值」【「名」者『border-start-start-radius』也，「文法」者『<length-percentage [0,∞]>{1,2}』也】
+　，「组值」【「名」者『border-start-end-radius』也，「文法」者『<length-percentage [0,∞]>{1,2}』也】
+　，「组值」【「名」者『border-end-start-radius』也，「文法」者『<length-percentage [0,∞]>{1,2}』也】
+　，「组值」【「名」者『border-end-end-radius』也，「文法」者『<length-percentage [0,∞]>{1,2}』也】
+　】
+也。
+
+「：汉语：通称型文法表（type grammars）。
+　　文言：型文法之表。：」
+「型文法表」者
+　「列」
+　【「组值」【「名」者『baseline-position』也，「文法」者『[ first | last ]? && baseline』也】
+　，「组值」【「名」者『content-distribution』也，「文法」者『space-between | space-around | space-evenly | stretch』也】
+　，「组值」【「名」者『overflow-position』也，「文法」者『unsafe | safe』也】
+　，「组值」【「名」者『content-position』也，「文法」者『center | start | end | flex-start | flex-end』也】
+　，「组值」【「名」者『self-position』也，「文法」者『center | start | end | self-start | self-end | flex-start | flex-end』也】
+　，「组值」【「名」者『easing-function』也，「文法」者『linear | ease | ease-in | ease-out | ease-in-out | step-start | step-end | cubic-bezier( <number [0,1]> , <number> , <number [0,1]> , <number> ) | steps( <integer [1,∞]> [ , <step-position> ]? ) | linear( <linear-stop># )』也】
+　，「组值」【「名」者『step-position』也，「文法」者『jump-start | jump-end | jump-none | jump-both | start | end』也】
+　，「组值」【「名」者『linear-stop』也，「文法」者『<number> && <percentage>{0,2}』也】
+　，「组值」【「名」者『transition-ident』也，「文法」者『<custom-ident!none,all>』也】
+　，「组值」【「名」者『visual-box』也，「文法」者『content-box | padding-box | border-box』也】
+　，「组值」【「名」者『blend-mode』也，「文法」者『normal | multiply | screen | overlay | darken | lighten | color-dodge | color-burn | hard-light | soft-light | difference | exclusion | hue | saturation | color | luminosity』也】
+　，「组值」【「名」者『repeat-style』也，「文法」者『repeat-x | repeat-y | [ repeat | space | round | no-repeat ]{1,2}』也】
+　，「组值」【「名」者『bg-size』也，「文法」者『[ <length-percentage [0,∞]> | auto ]{1,2} | cover | contain』也】
+　，「组值」【「名」者『line-style』也，「文法」者『none | hidden | dotted | dashed | solid | double | groove | ridge | inset | outset』也】
+　，「组值」【「名」者『line-width』也，「文法」者『<length [0,∞]> | thin | medium | thick』也】
+　，「组值」【「名」者『ratio』也，「文法」者『<number [0,∞]> [ / <number [0,∞]> ]?』也】
+　，「组值」【「名」者『shadow』也，「文法」者『<color>? && [ <length>{2} <length [0,∞]>? <length>? ] && inset?』也】
+　，「组值」【「名」者『text-shadow』也，「文法」者『<color>? && [ <length>{2} <length [0,∞]>? ]』也】
+　，「组值」【「名」者『clip-edge』也，「文法」者『<length> | auto』也】
+　，「组值」【「名」者『shape-box』也，「文法」者『<visual-box> | margin-box』也】
+　，「组值」【「名」者『geometry-box』也，「文法」者『<shape-box> | fill-box | stroke-box | view-box』也】
+　，「组值」【「名」者『coord-box』也，「文法」者『content-box | padding-box | border-box | fill-box | stroke-box | view-box』也】
+　，「组值」【「名」者『border-radius』也，「文法」者『<length-percentage [0,∞]>{1,4} [ / <length-percentage [0,∞]>{1,4} ]?』也】
+　，「组值」【「名」者『fill-rule』也，「文法」者『nonzero | evenodd』也】
+　，「组值」【「名」者『radial-extent』也，「文法」者『closest-side | farthest-side | closest-corner | farthest-corner』也】
+　，「组值」【「名」者『shape-radius』也，「文法」者『<length-percentage [0,∞]> | <radial-extent>』也】
+　，「组值」【「名」者『basic-shape』也，「文法」者『inset( <length-percentage>{1,4} [ round <border-radius> ]? ) | circle( <shape-radius>? [ at <position> ]? ) | ellipse( <shape-radius>{2}? [ at <position> ]? ) | polygon( [ <fill-rule> , ]? [ <length-percentage> <length-percentage> ]# ) | path( [ <fill-rule> , ]? <string> ) | rect( [ <length-percentage> | auto ]{4} [ round <border-radius> ]? ) | xywh( <length-percentage>{2} <length-percentage [0,∞]>{2} [ round <border-radius> ]? ) | shape( <fill-rule>? from <coordinate-pair> , <shape-command># )』也】
+　，「组值」【「名」者『basic-shape-rect』也，「文法」者『inset( <length-percentage>{1,4} [ round <border-radius> ]? ) | rect( [ <length-percentage> | auto ]{4} [ round <border-radius> ]? ) | xywh( <length-percentage>{2} <length-percentage [0,∞]>{2} [ round <border-radius> ]? )』也】
+　，「组值」【「名」者『coordinate-pair』也，「文法」者『<length-percentage>{2}』也】
+　，「组值」【「名」者『shape-command』也，「文法」者『move [ by | to ] <coordinate-pair> | line [ by | to ] <coordinate-pair> | hline [ to [ <length-percentage> | left | center | right | x-start | x-end ] | by <length-percentage> ] | vline [ to [ <length-percentage> | top | center | bottom | y-start | y-end ] | by <length-percentage> ] | curve [ to <coordinate-pair> with <control-point> [ / <control-point> ]? | by <coordinate-pair> with <control-point> [ / <control-point> ]? ] | smooth [ to <coordinate-pair> [ with <control-point> ]? | by <coordinate-pair> [ with <control-point> ]? ] | arc [ by | to ] <coordinate-pair> [ of <length-percentage>{1,2} && [ cw | ccw ]? && [ large | small ]? && [ rotate <angle> ]? ] | close』也】
+　，「组值」【「名」者『control-point』也，「文法」者『<coordinate-pair> [ from [ start | end | origin ] ]?』也】
+　，「组值」【「名」者『content-list』也，「文法」者『[ <string> | <content-image> | contents | open-quote | close-quote | no-open-quote | no-close-quote | <counter()> | <counters()> | <attr()> | leader( [ dotted | solid | space | <string> ] ) | target-counter( <any> ) | target-counters( <any> ) | target-text( <any> ) | string( <any> ) | element( <any> ) ]+』也】
+　，「组值」【「名」者『content-image』也，「文法」者『<image>』也】
+　，「组值」【「名」者『counter()』也，「文法」者『counter( <custom-ident!none> [ , <counter-style> ]? )』也】
+　，「组值」【「名」者『counters()』也，「文法」者『counters( <custom-ident!none> , <string> [ , <counter-style> ]? )』也】
+　，「组值」【「名」者『counter-style』也，「文法」者『<counter-style-name> | <symbols()>』也】
+　，「组值」【「名」者『counter-style-name』也，「文法」者『<custom-ident!none>』也】
+　，「组值」【「名」者『symbols()』也，「文法」者『symbols( [ cyclic | numeric | alphabetic | symbolic | fixed ]? [ <string> | <image> ]+ )』也】
+　，「组值」【「名」者『attr()』也，「文法」者『attr( <any> )』也】
+　，「组值」【「名」者『image』也，「文法」者『<url> | <gradient> | <image-set()> | <cross-fade()> | element( <any> ) | paint( <any> ) | -webkit-canvas( <any> ) | image( <any> )』也】
+　，「组值」【「名」者『gradient』也，「文法」者『linear-gradient( <linear-gradient-args> ) | repeating-linear-gradient( <linear-gradient-args> ) | radial-gradient( <radial-gradient-args> ) | repeating-radial-gradient( <radial-gradient-args> ) | conic-gradient( <conic-gradient-args> ) | repeating-conic-gradient( <conic-gradient-args> ) | -webkit-linear-gradient( <any> ) | -webkit-repeating-linear-gradient( <any> ) | -webkit-radial-gradient( <any> ) | -webkit-repeating-radial-gradient( <any> ) | -webkit-gradient( <any> )』也】
+　，「组值」【「名」者『linear-gradient-args』也，「文法」者『[ [ [ <angle> | <zero> | to <side-or-corner> ] || <color-interpolation-method> ] , ]? <color-stop-list>』也】
+　，「组值」【「名」者『side-or-corner』也，「文法」者『[ left | right ] || [ top | bottom ]』也】
+　，「组值」【「名」者『color-interpolation-method』也，「文法」者『in [ <rectangular-color-space> | <polar-color-space> <hue-interpolation-method>? | <dashed-ident> ]』也】
+　，「组值」【「名」者『rectangular-color-space』也，「文法」者『srgb | srgb-linear | display-p3 | display-p3-linear | a98-rgb | prophoto-rgb | rec2020 | lab | oklab | xyz | xyz-d50 | xyz-d65』也】
+　，「组值」【「名」者『polar-color-space』也，「文法」者『hsl | hwb | lch | oklch』也】
+　，「组值」【「名」者『hue-interpolation-method』也，「文法」者『[ shorter | longer | increasing | decreasing ] hue』也】
+　，「组值」【「名」者『color-stop-list』也，「文法」者『<linear-color-stop> [ , [ <length-percentage> , ]? <linear-color-stop> ]*』也】
+　，「组值」【「名」者『linear-color-stop』也，「文法」者『<color> && <length-percentage>{0,2}』也】
+　，「组值」【「名」者『radial-gradient-args』也，「文法」者『[ [ [ <radial-shape-size>? [ at <position> ]? ]! || <color-interpolation-method> ] , ]? <color-stop-list>』也】
+　，「组值」【「名」者『radial-shape-size』也，「文法」者『circle || <radial-extent> | ellipse || <radial-extent> | circle || <length [0,∞]> | ellipse || <length-percentage [0,∞]>{2}』也】
+　，「组值」【「名」者『conic-gradient-args』也，「文法」者『[ [ [ [ from [ <angle> | <zero> ] ]? [ at <position> ]? ]! || <color-interpolation-method> ] , ]? <angular-color-stop-list>』也】
+　，「组值」【「名」者『angular-color-stop-list』也，「文法」者『<angular-color-stop> [ , [ [ <angle-percentage> | <zero> ] , ]? <angular-color-stop> ]*』也】
+　，「组值」【「名」者『angular-color-stop』也，「文法」者『<color> && [ <angle-percentage> | <zero> ]{0,2}』也】
+　，「组值」【「名」者『image-set()』也，「文法」者『image-set( <image-set-option># ) | -webkit-image-set( <image-set-option># )』也】
+　，「组值」【「名」者『image-set-option』也，「文法」者『[ <image> | <string> ] [ <resolution> || type( <string> ) ]』也】
+　，「组值」【「名」者『cross-fade()』也，「文法」者『cross-fade( [ <percentage [0,100]>? && [ <image> | <color> ] ]# ) | -webkit-cross-fade( [ <image> | none ] , [ <image> | none ] , [ <percentage> | <number> ] )』也】
+　，「组值」【「名」者『generic-family』也，「文法」者『serif | sans-serif | cursive | fantasy | monospace | system-ui | math | emoji | ui-serif | ui-sans-serif | ui-monospace | ui-rounded | fangsong | -webkit-body | -apple-system | generic( [ fangsong | kai | khmer-mul | nastaliq ] )』也】
+　，「组值」【「名」者『font-width』也，「文法」者『normal | ultra-condensed | extra-condensed | condensed | semi-condensed | semi-expanded | expanded | extra-expanded | ultra-expanded | <percentage [0,∞]>』也】
+　，「组值」【「名」者『absolute-size』也，「文法」者『xx-small | x-small | small | medium | large | x-large | xx-large | xxx-large』也】
+　，「组值」【「名」者『east-asian-variant』也，「文法」者『jis78 | jis83 | jis90 | jis04 | simplified | traditional』也】
+　，「组值」【「名」者『east-asian-width』也，「文法」者『full-width | proportional-width』也】
+　，「组值」【「名」者『palette-mix()』也，「文法」者『palette-mix( <color-interpolation-method> , [ [ normal | light | dark | <dashed-ident> | <palette-mix()> ] && <percentage [0,100]>? ]#{2} )』也】
+　，「组值」【「名」者『grid-line』也，「文法」者『auto | <integer-nonzero> && <grid-ident>? | span && [ <integer [1,∞]> || <grid-ident> ] | <grid-ident>』也】
+　，「组值」【「名」者『grid-ident』也，「文法」者『<custom-ident!span,auto>』也】
+　，「组值」【「名」者『track-size』也，「文法」者『<track-breadth> | minmax( <inflexible-breadth> , <track-breadth> ) | fit-content( <length-percentage [0,∞]> )』也】
+　，「组值」【「名」者『track-breadth』也，「文法」者『<length-percentage [0,∞]> | <flex [0,∞]> | min-content | max-content | auto』也】
+　，「组值」【「名」者『inflexible-breadth』也，「文法」者『<length-percentage [0,∞]> | min-content | max-content | auto』也】
+　，「组值」【「名」者『fixed-breadth』也，「文法」者『<length-percentage [0,∞]>』也】
+　，「组值」【「名」者『fixed-size』也，「文法」者『<fixed-breadth> | minmax( <fixed-breadth> , <track-breadth> ) | minmax( <inflexible-breadth> , <fixed-breadth> )』也】
+　，「组值」【「名」者『track-repeat』也，「文法」者『repeat( <integer [1,∞]> , [ <line-names>? <track-size> ]+ <line-names>? )』也】
+　，「组值」【「名」者『auto-repeat』也，「文法」者『repeat( [ auto-fill | auto-fit ] , [ <line-names>? <fixed-size> ]+ <line-names>? )』也】
+　，「组值」【「名」者『fixed-repeat』也，「文法」者『repeat( <integer [1,∞]> , [ <line-names>? <fixed-size> ]+ <line-names>? )』也】
+　，「组值」【「名」者『line-names』也，「文法」者『'[' <grid-ident>* ']'』也】
+　，「组值」【「名」者『line-name-list』也，「文法」者『[ <line-names> | <name-repeat> ]+』也】
+　，「组值」【「名」者『name-repeat』也，「文法」者『repeat( [ <integer [1,∞]> | auto-fill ] , <line-names>+ )』也】
+　，「组值」【「名」者『track-list』也，「文法」者『[ <line-names>? [ <fixed-size> | <fixed-repeat> ] ]* <line-names>? <auto-repeat> [ <line-names>? [ <fixed-size> | <fixed-repeat> ] ]* <line-names>? | [ <line-names>? [ <track-size> | <track-repeat> ] ]+ <line-names>?』也】
+　，「组值」【「名」者『size』也，「文法」者『auto | <max-size-core>』也】
+　，「组值」【「名」者『max-size』也，「文法」者『none | <max-size-core>』也】
+　，「组值」【「名」者『max-size-core』也，「文法」者『<length-percentage [0,∞]> | min-content | max-content | fit-content | stretch | contain | fit-content( <length-percentage [0,∞]> ) | calc-size( <any> ) | anchor-size( <any>? ) | -webkit-fill-available | -webkit-fit-content | -webkit-min-content | -webkit-max-content | -moz-available | -moz-fit-content | -moz-min-content | -moz-max-content | intrinsic | min-intrinsic』也】
+　，「组值」【「名」者『inset』也，「文法」者『auto | <length-percentage> | anchor( <any> ) | anchor-size( <any>? )』也】
+　，「组值」【「名」者『block-ellipsis』也，「文法」者『no-ellipsis | auto | <string>』也】
+　，「组值」【「名」者『filter-value-list』也，「文法」者『[ <filter-function> | <url> ]+』也】
+　，「组值」【「名」者『filter-amount』也，「文法」者『<number [0,∞]> | <percentage [0,∞]>』也】
+　，「组值」【「名」者『filter-function』也，「文法」者『blur( <length [0,∞]>? ) | brightness( <filter-amount>? ) | contrast( <filter-amount>? ) | drop-shadow( <text-shadow> ) | grayscale( <filter-amount>? ) | hue-rotate( [ <angle> | <zero> ]? ) | invert( <filter-amount>? ) | opacity( <filter-amount>? ) | saturate( <filter-amount>? ) | sepia( <filter-amount>? )』也】
+　，「组值」【「名」者『angle-or-zero』也，「文法」者『<angle> | <zero>』也】
+　，「组值」【「名」者『scale-amount』也，「文法」者『<number> | <percentage>』也】
+　，「组值」【「名」者『transform-function』也，「文法」者『matrix( <number>#{6} ) | translate( <length-percentage> [ , <length-percentage> ]? ) | translatex( <length-percentage> ) | translatey( <length-percentage> ) | scale( <scale-amount>#{1,2} ) | scalex( <scale-amount> ) | scaley( <scale-amount> ) | rotate( <angle-or-zero> ) | skew( <angle-or-zero> [ , <angle-or-zero> ]? ) | skewx( <angle-or-zero> ) | skewy( <angle-or-zero> ) | matrix3d( <number>#{16} ) | translate3d( <length-percentage> , <length-percentage> , <length> ) | translatez( <length> ) | scale3d( <scale-amount>#{3} ) | scalez( <scale-amount> ) | rotate3d( <number> , <number> , <number> , <angle-or-zero> ) | rotatex( <angle-or-zero> ) | rotatey( <angle-or-zero> ) | rotatez( <angle-or-zero> ) | perspective( [ <length [0,∞]> | none ] )』也】
+　，「组值」【「名」者『transform-origin』也，「文法」者『[ left | center | right | <length-percentage> ] [ top | center | bottom | <length-percentage> ] <length>? | [ [ center | left | right ] && [ center | top | bottom ] ] <length>? | [ left | center | right | top | bottom | <length-percentage> ]』也】
+　，「组值」【「名」者『position』也，「文法」者『[ [ left | right ] <length-percentage> ] && [ [ top | bottom ] <length-percentage> ] | [ left | center | right | <length-percentage> ] [ top | center | bottom | <length-percentage> ] | [ left | center | right ] && [ top | center | bottom ] | [ left | center | right | top | bottom | <length-percentage> ]』也】
+　，「组值」【「名」者『bg-position-one』也，「文法」者『[ center | [ left | right ] <length-percentage>? ] && [ center | [ top | bottom ] <length-percentage>? ] | [ left | center | right | <length-percentage> ] [ top | center | bottom | <length-percentage> ] | [ left | center | right | top | bottom | <length-percentage> ]』也】
+　，「组值」【「名」者『bg-position』也，「文法」者『<bg-position-one>#』也】
+　，「组值」【「名」者『paint』也，「文法」者『none | context-fill | context-stroke | <color> | <url> [ none | <color> ]?』也】
+　，「组值」【「名」者『white-space-collapse』也，「文法」者『collapse | preserve | preserve-breaks | preserve-spaces | break-spaces』也】
+　，「组值」【「名」者『text-edge』也，「文法」者『[ text | ideographic | ideographic-ink | cap | ex ] [ text | ideographic | ideographic-ink | alphabetic ] | text | ideographic | ideographic-ink』也】
+　，「组值」【「名」者『offset-path』也，「文法」者『ray( <angle> && <ray-size>? && contain? && [ at <position> ]? ) | <url> | <basic-shape>』也】
+　，「组值」【「名」者『ray-size』也，「文法」者『closest-side | closest-corner | farthest-side | farthest-corner | sides』也】
+　，「组值」【「名」者『font-variant-css2』也，「文法」者『normal | small-caps』也】
+　，「组值」【「名」者『font-width-css3』也，「文法」者『normal | ultra-condensed | extra-condensed | condensed | semi-condensed | semi-expanded | expanded | extra-expanded | ultra-expanded』也】
+　】
+也。
+
+「：汉语：通称简文法表（shorthand grammars）。每条是简写名、展法、文法与长写名单；文法里引号括的是长写的文法。
+　　文言：简文法之表：每条为简名、展之法、文法与长写之目；文法中引括者为长写之文法。：」
+「简文法表」者
+　「列」
+　【「组值」【「名」者『margin』也，「法」者『四』也，「文法」者『<'margin-top'>{1,4}』也，「长们」者「列」【『margin-top』，『margin-right』，『margin-bottom』，『margin-left』】也】
+　，「组值」【「名」者『padding』也，「法」者『四』也，「文法」者『<'padding-top'>{1,4}』也，「长们」者「列」【『padding-top』，『padding-right』，『padding-bottom』，『padding-left』】也】
+　，「组值」【「名」者『inset』也，「法」者『四』也，「文法」者『<'top'>{1,4}』也，「长们」者「列」【『top』，『right』，『bottom』，『left』】也】
+　，「组值」【「名」者『border-width』也，「法」者『四』也，「文法」者『<'border-top-width'>{1,4}』也，「长们」者「列」【『border-top-width』，『border-right-width』，『border-bottom-width』，『border-left-width』】也】
+　，「组值」【「名」者『border-style』也，「法」者『四』也，「文法」者『<'border-top-style'>{1,4}』也，「长们」者「列」【『border-top-style』，『border-right-style』，『border-bottom-style』，『border-left-style』】也】
+　，「组值」【「名」者『border-color』也，「法」者『四』也，「文法」者『<'border-top-color'>{1,4}』也，「长们」者「列」【『border-top-color』，『border-right-color』，『border-bottom-color』，『border-left-color』】也】
+　，「组值」【「名」者『scroll-margin』也，「法」者『四』也，「文法」者『<'scroll-margin-top'>{1,4}』也，「长们」者「列」【『scroll-margin-top』，『scroll-margin-right』，『scroll-margin-bottom』，『scroll-margin-left』】也】
+　，「组值」【「名」者『scroll-padding』也，「法」者『四』也，「文法」者『<'scroll-padding-top'>{1,4}』也，「长们」者「列」【『scroll-padding-top』，『scroll-padding-right』，『scroll-padding-bottom』，『scroll-padding-left』】也】
+　，「组值」【「名」者『overflow』也，「法」者『双』也，「文法」者『<'overflow-x'>{1,2}』也，「长们」者「列」【『overflow-x』，『overflow-y』】也】
+　，「组值」【「名」者『overscroll-behavior』也，「法」者『双』也，「文法」者『<'overscroll-behavior-x'>{1,2}』也，「长们」者「列」【『overscroll-behavior-x』，『overscroll-behavior-y』】也】
+　，「组值」【「名」者『gap』也，「法」者『双』也，「文法」者『<'row-gap'>{1,2}』也，「长们」者「列」【『row-gap』，『column-gap』】也】
+　，「组值」【「名」者『grid-gap』也，「法」者『双』也，「文法」者『<'row-gap'>{1,2}』也，「长们」者「列」【『row-gap』，『column-gap』】也】
+　，「组值」【「名」者『contain-intrinsic-size』也，「法」者『双』也，「文法」者『<'contain-intrinsic-width'>{1,2}』也，「长们」者「列」【『contain-intrinsic-width』，『contain-intrinsic-height』】也】
+　，「组值」【「名」者『margin-block』也，「法」者『双』也，「文法」者『<'margin-top'>{1,2}』也，「长们」者「列」【『margin-block-start』，『margin-block-end』】也】
+　，「组值」【「名」者『margin-inline』也，「法」者『双』也，「文法」者『<'margin-top'>{1,2}』也，「长们」者「列」【『margin-inline-start』，『margin-inline-end』】也】
+　，「组值」【「名」者『padding-block』也，「法」者『双』也，「文法」者『<'padding-top'>{1,2}』也，「长们」者「列」【『padding-block-start』，『padding-block-end』】也】
+　，「组值」【「名」者『padding-inline』也，「法」者『双』也，「文法」者『<'padding-top'>{1,2}』也，「长们」者「列」【『padding-inline-start』，『padding-inline-end』】也】
+　，「组值」【「名」者『inset-block』也，「法」者『双』也，「文法」者『<'top'>{1,2}』也，「长们」者「列」【『inset-block-start』，『inset-block-end』】也】
+　，「组值」【「名」者『inset-inline』也，「法」者『双』也，「文法」者『<'top'>{1,2}』也，「长们」者「列」【『inset-inline-start』，『inset-inline-end』】也】
+　，「组值」【「名」者『scroll-margin-block』也，「法」者『双』也，「文法」者『<'scroll-margin-top'>{1,2}』也，「长们」者「列」【『scroll-margin-block-start』，『scroll-margin-block-end』】也】
+　，「组值」【「名」者『scroll-margin-inline』也，「法」者『双』也，「文法」者『<'scroll-margin-top'>{1,2}』也，「长们」者「列」【『scroll-margin-inline-start』，『scroll-margin-inline-end』】也】
+　，「组值」【「名」者『scroll-padding-block』也，「法」者『双』也，「文法」者『<'scroll-padding-top'>{1,2}』也，「长们」者「列」【『scroll-padding-block-start』，『scroll-padding-block-end』】也】
+　，「组值」【「名」者『scroll-padding-inline』也，「法」者『双』也，「文法」者『<'scroll-padding-top'>{1,2}』也，「长们」者「列」【『scroll-padding-inline-start』，『scroll-padding-inline-end』】也】
+　，「组值」【「名」者『border-block-width』也，「法」者『双』也，「文法」者『<'border-top-width'>{1,2}』也，「长们」者「列」【『border-block-start-width』，『border-block-end-width』】也】
+　，「组值」【「名」者『border-block-style』也，「法」者『双』也，「文法」者『<'border-top-style'>{1,2}』也，「长们」者「列」【『border-block-start-style』，『border-block-end-style』】也】
+　，「组值」【「名」者『border-block-color』也，「法」者『双』也，「文法」者『<'border-top-color'>{1,2}』也，「长们」者「列」【『border-block-start-color』，『border-block-end-color』】也】
+　，「组值」【「名」者『border-inline-width』也，「法」者『双』也，「文法」者『<'border-top-width'>{1,2}』也，「长们」者「列」【『border-inline-start-width』，『border-inline-end-width』】也】
+　，「组值」【「名」者『border-inline-style』也，「法」者『双』也，「文法」者『<'border-top-style'>{1,2}』也，「长们」者「列」【『border-inline-start-style』，『border-inline-end-style』】也】
+　，「组值」【「名」者『border-inline-color』也，「法」者『双』也，「文法」者『<'border-top-color'>{1,2}』也，「长们」者「列」【『border-inline-start-color』，『border-inline-end-color』】也】
+　，「组值」【「名」者『place-content』也，「法」者『齐』也，「文法」者『<'align-content'> <'justify-content'>?』也，「长们」者「列」【『align-content』，『justify-content』】也】
+　，「组值」【「名」者『place-items』也，「法」者『齐』也，「文法」者『<'align-items'> <'justify-items'>?』也，「长们」者「列」【『align-items』，『justify-items』】也】
+　，「组值」【「名」者『place-self』也，「法」者『齐』也，「文法」者『<'align-self'> <'justify-self'>?』也，「长们」者「列」【『align-self』，『justify-self』】也】
+　，「组值」【「名」者『border-top』也，「法」者『平』也，「文法」者『<'border-top-width'> || <'border-top-style'> || <'border-top-color'>』也，「长们」者「列」【『border-top-width』，『border-top-style』，『border-top-color』】也】
+　，「组值」【「名」者『border-right』也，「法」者『平』也，「文法」者『<'border-right-width'> || <'border-right-style'> || <'border-right-color'>』也，「长们」者「列」【『border-right-width』，『border-right-style』，『border-right-color』】也】
+　，「组值」【「名」者『border-bottom』也，「法」者『平』也，「文法」者『<'border-bottom-width'> || <'border-bottom-style'> || <'border-bottom-color'>』也，「长们」者「列」【『border-bottom-width』，『border-bottom-style』，『border-bottom-color』】也】
+　，「组值」【「名」者『border-left』也，「法」者『平』也，「文法」者『<'border-left-width'> || <'border-left-style'> || <'border-left-color'>』也，「长们」者「列」【『border-left-width』，『border-left-style』，『border-left-color』】也】
+　，「组值」【「名」者『border-block-start』也，「法」者『平』也，「文法」者『<'border-block-start-width'> || <'border-block-start-style'> || <'border-block-start-color'>』也，「长们」者「列」【『border-block-start-width』，『border-block-start-style』，『border-block-start-color』】也】
+　，「组值」【「名」者『border-block-end』也，「法」者『平』也，「文法」者『<'border-block-end-width'> || <'border-block-end-style'> || <'border-block-end-color'>』也，「长们」者「列」【『border-block-end-width』，『border-block-end-style』，『border-block-end-color』】也】
+　，「组值」【「名」者『border-inline-start』也，「法」者『平』也，「文法」者『<'border-inline-start-width'> || <'border-inline-start-style'> || <'border-inline-start-color'>』也，「长们」者「列」【『border-inline-start-width』，『border-inline-start-style』，『border-inline-start-color』】也】
+　，「组值」【「名」者『border-inline-end』也，「法」者『平』也，「文法」者『<'border-inline-end-width'> || <'border-inline-end-style'> || <'border-inline-end-color'>』也，「长们」者「列」【『border-inline-end-width』，『border-inline-end-style』，『border-inline-end-color』】也】
+　，「组值」【「名」者『border-block』也，「法」者『二边』也，「文法」者『<'border-top-width'> || <'border-top-style'> || <'border-top-color'>』也，「长们」者「列」【『border-block-start-width』，『border-block-end-width』，『border-block-start-style』，『border-block-end-style』，『border-block-start-color』，『border-block-end-color』】也】
+　，「组值」【「名」者『border-inline』也，「法」者『二边』也，「文法」者『<'border-top-width'> || <'border-top-style'> || <'border-top-color'>』也，「长们」者「列」【『border-inline-start-width』，『border-inline-end-width』，『border-inline-start-style』，『border-inline-end-style』，『border-inline-start-color』，『border-inline-end-color』】也】
+　，「组值」【「名」者『border』也，「法」者『边』也，「文法」者『<'border-top-width'> || <'border-top-style'> || <'border-top-color'>』也，「长们」者「列」【『border-top-width』，『border-right-width』，『border-bottom-width』，『border-left-width』，『border-top-style』，『border-right-style』，『border-bottom-style』，『border-left-style』，『border-top-color』，『border-right-color』，『border-bottom-color』，『border-left-color』，『border-image-source』，『border-image-slice』，『border-image-width』，『border-image-outset』，『border-image-repeat』】也】
+　，「组值」【「名」者『outline』也，「法」者『平』也，「文法」者『<'outline-color'> || <'outline-style'> || <'outline-width'>』也，「长们」者「列」【『outline-color』，『outline-style』，『outline-width』】也】
+　，「组值」【「名」者『column-rule』也，「法」者『平』也，「文法」者『<'column-rule-width'> || <'column-rule-style'> || <'column-rule-color'>』也，「长们」者「列」【『column-rule-width』，『column-rule-style』，『column-rule-color』】也】
+　，「组值」【「名」者『columns』也，「法」者『平』也，「文法」者『<'column-width'> || <'column-count'>』也，「长们」者「列」【『column-width』，『column-count』】也】
+　，「组值」【「名」者『flex-flow』也，「法」者『平』也，「文法」者『<'flex-direction'> || <'flex-wrap'>』也，「长们」者「列」【『flex-direction』，『flex-wrap』】也】
+　，「组值」【「名」者『list-style』也，「法」者『列样』也，「文法」者『<'list-style-position'> || <'list-style-image'> || <'list-style-type'>』也，「长们」者「列」【『list-style-position』，『list-style-image』，『list-style-type』】也】
+　，「组值」【「名」者『text-decoration』也，「法」者『平』也，「文法」者『<'text-decoration-line'> || <'text-decoration-thickness'> || <'text-decoration-style'> || <'text-decoration-color'>』也，「长们」者「列」【『text-decoration-line』，『text-decoration-thickness』，『text-decoration-style』，『text-decoration-color』】也】
+　，「组值」【「名」者『text-emphasis』也，「法」者『平』也，「文法」者『<'text-emphasis-style'> || <'text-emphasis-color'>』也，「长们」者「列」【『text-emphasis-style』，『text-emphasis-color』】也】
+　，「组值」【「名」者『-webkit-text-stroke』也，「法」者『平』也，「文法」者『<'-webkit-text-stroke-width'> || <'-webkit-text-stroke-color'>』也，「长们」者「列」【『-webkit-text-stroke-width』，『-webkit-text-stroke-color』】也】
+　，「组值」【「名」者『text-wrap』也，「法」者『平』也，「文法」者『<'text-wrap-mode'> || <'text-wrap-style'>』也，「长们」者「列」【『text-wrap-mode』，『text-wrap-style』】也】
+　，「组值」【「名」者『container』也，「法」者『容』也，「文法」者『<'container-name'> [ / <'container-type'> ]?』也，「长们」者「列」【『container-name』，『container-type』】也】
+　，「组值」【「名」者『flex』也，「法」者『弹』也，「文法」者『none | [ <'flex-grow'> <'flex-shrink'>? || <'flex-basis'> ]』也，「长们」者「列」【『flex-grow』，『flex-shrink』，『flex-basis』】也】
+　，「组值」【「名」者『border-radius』也，「法」者『圆』也，「文法」者『<border-radius>』也，「长们」者「列」【『border-top-left-radius』，『border-top-right-radius』，『border-bottom-right-radius』，『border-bottom-left-radius』】也】
+　，「组值」【「名」者『border-image』也，「法」者『平』也，「文法」者『<'border-image-source'> || <'border-image-slice'> [ / <'border-image-width'> | / <'border-image-width'>? / <'border-image-outset'> ]? || <'border-image-repeat'>』也，「长们」者「列」【『border-image-source』，『border-image-slice』，『border-image-width』，『border-image-outset』，『border-image-repeat』】也】
+　，「组值」【「名」者『font』也，「法」者『字』也，「文法」者『[ [ <'font-style'> || <font-variant-css2> || <'font-weight'> || <font-width-css3> ]? <'font-size'> [ / <'line-height'> ]? <'font-family'> ] | [ caption | icon | menu | message-box | small-caption | status-bar ]』也，「长们」者「列」【『font-style』，『font-variant-ligatures』，『font-variant-caps』，『font-variant-alternates』，『font-variant-numeric』，『font-variant-east-asian』，『font-variant-position』，『font-variant-emoji』，『font-weight』，『font-stretch』，『font-size』，『line-height』，『font-family』，『font-optical-sizing』，『font-size-adjust』，『font-kerning』，『font-feature-settings』，『font-variation-settings』，『font-language-override』】也】
+　，「组值」【「名」者『transition』也，「法」者『层』也，「文法」者『<'transition-property'> || <'transition-duration'> || <'transition-timing-function'> || <'transition-delay'> || <'transition-behavior'>』也，「长们」者「列」【『transition-property』，『transition-duration』，『transition-timing-function』，『transition-delay』，『transition-behavior』】也】
+　，「组值」【「名」者『animation』也，「法」者『层』也，「文法」者『<'animation-duration'> || <'animation-timing-function'> || <'animation-delay'> || <'animation-iteration-count'> || <'animation-direction'> || <'animation-fill-mode'> || <'animation-play-state'> || <'animation-name'>』也，「长们」者「列」【『animation-duration』，『animation-timing-function』，『animation-delay』，『animation-iteration-count』，『animation-direction』，『animation-fill-mode』，『animation-play-state』，『animation-name』】也】
+　，「组值」【「名」者『background』也，「法」者『地』也，「文法」者『<'background-image'> || <'background-position'> [ / <'background-size'> ]? || <'background-repeat'> || <'background-attachment'> || <'background-origin'> || <'background-clip'>』也，「长们」者「列」【『background-image』，『background-position』，『background-size』，『background-repeat』，『background-attachment』，『background-origin』，『background-clip』，『background-color』】也】
+　】
+也。
