@@ -16,6 +16,7 @@
 寻观「林兼容」之「状态」之书。
 寻观「林兼容」之「线程」之书。
 寻观「林兼容」之「用户域」之书。
+寻观「林兼容」之「监视」之书。
 
 「：汉语：路径（兼容层内存 址、长 长）是否以静态串 串 为整段前缀（相等，或其后紧接斜杠）。
 　　文言：径之首段是否为某静串。：」
@@ -205,6 +206,9 @@
 /sys/vm/overcommit_memory
 /sys/vm/max_map_count
 /sys/fs/nr_open
+/sys/fs/inotify/max_user_watches
+/sys/fs/inotify/max_user_instances
+/sys/fs/inotify/max_queued_events
 /sysfs/devices/system/cpu/online
 /sysfs/devices/system/cpu/possible
 /sysfs/devices/system/cpu/present
@@ -221,6 +225,7 @@
 /sys/kernel/random
 /sys/vm
 /sys/fs
+/sys/fs/inotify
 /sysfs
 /sysfs/devices
 /sysfs/devices/system
@@ -984,6 +989,17 @@ tmpfs /dev/shm tmpfs rw 0 0
 　　　「生串」于（「静态文」于『core「：换行：」』）
 　　否则若「相是」于「相」于「长」曰「长」于「串」曰（「静态文」于『/sys/vm/max_map_count』）则
 　　　「生串」于（「静态文」于『65530「：换行：」』）
+　　否则若「相是」于「相」于「长」曰「长」于「串」曰（「静态文」于『/sys/fs/inotify/max_user_watches』）则
+　　　「：汉语：inotify 的三个上限照监视篇的表答（2026-11-30，#2074）：监视表的项数、实例数与一个实例的队容得下的最短事件条数（谷歌浏览器起来时读 max_user_watches 定能加多少监视）。
+　　　　　文言：inotify 之三限依监视之表答之：表项之数、实例之数、一队所容最短事之数。：」
+　　　（（「生十整」于「监视项数」）而后
+　　　　「生字」于「一零」）
+　　否则若「相是」于「相」于「长」曰「长」于「串」曰（「静态文」于『/sys/fs/inotify/max_user_instances』）则
+　　　（（「生十整」于「监视实数」）而后
+　　　　「生字」于「一零」）
+　　否则若「相是」于「相」于「长」曰「长」于「串」曰（「静态文」于『/sys/fs/inotify/max_queued_events』）则
+　　　（（「生十整」于（「无号除」于「监视队容」于「一六」））而后
+　　　　「生字」于「一零」）
 　　否则若「相是」于「相」于「长」曰「长」于「串」曰（「静态文」于『/sys/fs/nr_open』）则
 　　　「生串」于（「静态文」于『1048576「：换行：」』）
 　　否则若「前缀是」于「相」于「长」曰「长」于「串」曰（「静态文」于『/sysfs』）则
@@ -1172,7 +1188,13 @@ tmpfs /dev/shm tmpfs rw 0 0
 　　否则若「相是」于「相」于「长」曰「长」于「串」曰（「静态文」于『/sys/vm』）则
 　　　「缓按表」于「表」曰（「静态文」于『overcommit_memory「：换行：」max_map_count「：换行：」』）于「种」曰「一」于「节起」曰「一一零零」
 　　否则若「相是」于「相」于「长」曰「长」于「串」曰（「静态文」于『/sys/fs』）则
-　　　「缓按表」于「表」曰（「静态文」于『nr_open「：换行：」』）于「种」曰「一」于「节起」曰「一二零零」
+　　　（「缓按表」于「表」曰（「静态文」于『nr_open「：换行：」』）于「种」曰「一」于「节起」曰「一二零零」）
+　　　加（「缓按表」于「表」曰（「静态文」于『inotify「：换行：」』）于「种」曰「二」于「节起」曰「一二五零」）
+　　否则若「相是」于「相」于「长」曰「长」于「串」曰（「静态文」于『/sys/fs/inotify』）则
+　　　「缓按表」
+　　　　于「表」曰（「静态文」于『max_user_watches「：换行：」max_user_instances「：换行：」max_queued_events「：换行：」』）
+　　　　于「种」曰「一」
+　　　　于「节起」曰「一二六零」
 　　否则若「相是」于「相」于「长」曰「长」于「串」曰（「静态文」于『/sysfs』）则
 　　　「缓按表」于「表」曰（「静态文」于『devices「：换行：」』）于「种」曰「二」于「节起」曰「一三零零」
 　　否则若「相是」于「相」于「长」曰「长」于「串」曰（「静态文」于『/sysfs/devices』）则
