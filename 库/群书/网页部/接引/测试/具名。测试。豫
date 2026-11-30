@@ -1,5 +1,5 @@
-「：汉语：通称窗口具名访问测试（named access test）。载一页父文档，里面有一个带 id 的 iframe 与一个带 name 属性的 div；页脚本、iframe 的 load 处理器与页面定时器三处都按名字直接取元素，父页与子页各查自己的一份。旧时具名访问在装篇末尾一次装到窗口全局，且全局回退只记最后装的那个文档，子页一装，父页的名字就取不到（#885）。
-　　文言：窗之具名访问之试：载一父篇，中置一带 id 之 iframe 与一带 name 之 div；页脚本、iframe 之 load 处理器与页面漏刻三处皆依名径取节，父篇与子篇各查其份。旧时具名访问于装篇之末一次装于窗之全局，且全局回退惟记末装之篇，子篇既装则父篇之名不可取（#885）。
+「：汉语：通称窗口具名访问测试（named access test）。载一页父文档，里面有一个带 id 的 iframe 与一个带 name 属性的 img；页脚本、iframe 的 load 处理器与页面定时器三处都按名字直接取元素，父页与子页各查自己的一份。旧时具名访问在装篇末尾一次装到窗口全局，且全局回退只记最后装的那个文档，子页一装，父页的名字就取不到（#885）。
+　　文言：窗之具名访问之试：载一父篇，中置一带 id 之 iframe 与一带 name 之 img；页脚本、iframe 之 load 处理器与页面漏刻三处皆依名径取节，父篇与子篇各查其份。旧时具名访问于装篇之末一次装于窗之全局，且全局回退惟记末装之篇，子篇既装则父篇之名不可取（#885）。
 　　赋曰：一名一物挂窗前，脚本呼名应手传。子户别开犹自认，父门旧榜不曾迁。：」
 寻观「豫章」之书。
 寻观「豫章」之「形制」之「帛书」之书。
@@ -26,11 +26,11 @@
 　　于「媒体」曰（「无媒体宿主」于「元」）
 也。
 
-「：汉语：通称父页正文。父文档：一个带 name 属性的 div、一个带 id 的 iframe 与一个 id 撞上原型属性的 div；页脚本、iframe 的 load 处理器与页面定时器既按裸名取元素，也经全局对象 window 与 self 取同名属性（#1292：两种写法要一致），并核对原型链上的属性仍先于具名查找。
-　　文言：父篇之文：一带 name 之 div、一带 id 之 iframe 与一 id 犯原链之性之 div；页脚本、iframe 之 load 处理器与页面漏刻既依裸名取节，亦经全局之物 window 与 self 取同名之性（#1292：二法宜一），并核原链之性仍先于具名之求。：」
+「：汉语：通称父页正文。父文档：一个带 name 属性的 img、一个带 id 的 iframe 与一个 id 撞上原型属性的 div；页脚本、iframe 的 load 处理器与页面定时器既按裸名取元素，也经全局对象 window 与 self 取同名属性（#1292：两种写法要一致），并核对原型链上的属性仍先于具名查找。
+　　文言：父篇之文：一带 name 之 img、一带 id 之 iframe 与一 id 犯原链之性之 div；页脚本、iframe 之 load 处理器与页面漏刻既依裸名取节，亦经全局之物 window 与 self 取同名之性（#1292：二法宜一），并核原链之性仍先于具名之求。：」
 「父页正文」乃化「有」为「文」者也。
 「父页正文」者得「无」而
-　『<!doctype html><html><head><title>具名</title></head><body><div id="名段" name="名节"></div><div id="toString"></div><iframe id="框" src="child" onload="window.__框名=(框===document.getElementById('框'));window.__载窗框=(window.框===document.getElementById('框'))"></iframe><script>window.__名节=(名节===document.getElementById("名段"));window.__窗名=(window.名节===document.getElementById("名段"));window.__窗框=(window.框===document.getElementById("框"));window.__自名=(self.名节===document.getElementById("名段"));window.__原型先=(typeof window.toString==="function");setTimeout(function(){window.__后名=(名节===document.getElementById("名段"));window.__后框=(框===document.getElementById("框"));window.__后窗名=(window.名节===名节);},0);</script></body></html>』
+　『<!doctype html><html><head><title>具名</title></head><body><img id="名段" name="名节"><div id="toString"></div><iframe id="框" src="child" onload="window.__框名=(框===document.getElementById('框'));window.__载窗框=(window.框===document.getElementById('框'))"></iframe><script>window.__名节=(名节===document.getElementById("名段"));window.__窗名=(window.名节===document.getElementById("名段"));window.__窗框=(window.框===document.getElementById("框"));window.__自名=(self.名节===document.getElementById("名段"));window.__原型先=(typeof window.toString==="function");setTimeout(function(){window.__后名=(名节===document.getElementById("名段"));window.__后框=(框===document.getElementById("框"));window.__后窗名=(window.名节===名节);},0);</script></body></html>』
 也。
 
 「：汉语：通称子页正文。子文档：一个带 id 的 div 与脚本；脚本按 id 取它自己文档里的 div，也经子页的 window 取同名属性，证明子页的具名访问查的是子页自己的文档。
@@ -112,10 +112,10 @@
 　　　令「父窗」为「急就取全局物」于（「篇境」中「境」）而
 　　　令「」为「核真」于「父窗」于「名」曰『__名节』于「败由」曰『页脚本里按 name 属性取不到全局名「名节」』而
 　　　令「」为「核真」于「父窗」于「名」曰『__框名』于「败由」曰『iframe 的 load 处理器里按 id 取不到全局名「框」』而
-　　　令「」为「核真」于「父窗」于「名」曰『__窗名』于「败由」曰『页脚本里 window.名节 取不到带 name 属性的 div』而
+　　　令「」为「核真」于「父窗」于「名」曰『__窗名』于「败由」曰『页脚本里 window.名节 取不到带 name 属性的 img』而
 　　　令「」为「核真」于「父窗」于「名」曰『__窗框』于「败由」曰『页脚本里 window.框 取不到带 id 的 iframe』而
 　　　令「」为「核真」于「父窗」于「名」曰『__载窗框』于「败由」曰『iframe 的 load 处理器里 window.框 取不到带 id 的 iframe』而
-　　　令「」为「核真」于「父窗」于「名」曰『__自名』于「败由」曰『页脚本里 self.名节 取不到带 name 属性的 div』而
+　　　令「」为「核真」于「父窗」于「名」曰『__自名』于「败由」曰『页脚本里 self.名节 取不到带 name 属性的 img』而
 　　　令「」为「核真」于「父窗」于「名」曰『__原型先』于「败由」曰『window.toString 被具名 div 遮住了原型链上的方法』而
 　　　令「」为「核真」于「父窗」于「名」曰『__后名』于「败由」曰『子框载入后父页定时器里按裸名取不到 div』而
 　　　令「」为「核真」于「父窗」于「名」曰『__后框』于「败由」曰『子框载入后父页定时器里按裸名取不到框』而

@@ -38,6 +38,18 @@
 　属「抓取响应」
 也。
 
+「：汉语：把零毫秒到期的页面任务与微任务跑若干轮（重连计时在五毫秒后，不会触发）。
+　　文言：行零毫秒到期之页务与微役若干轮（复连之签在五毫秒后，不及）。：」
+「泵零」乃化「数」为「有」者也。
+「泵零」者得「余」而
+　若「余」等于「零」则
+　　「元」
+　否则
+　　令「」为「网页微役察点」于「元」而
+　　令「」为「行到期网页定时器」于「现在」曰「零」而
+　　「泵零」于（「余」减「一」）
+也。
+
 「入口」乃化「有」为「有」者也。
 「入口」者得「无」而
 　令「文档」为「析篇」于『<div id="a"></div>』而
@@ -53,9 +65,7 @@
 　　「急就在境行脚本」
 　　　于「境」
 　　　于『var es=new EventSource("https://example.test/events");var log=[];es.addEventListener("open",function(){log.push("open:"+es.readyState);});es.addEventListener("custom",function(e){log.push("custom:"+e.data+":"+e.lastEventId);});es.addEventListener("message",function(e){log.push("message:"+e.data+":"+e.lastEventId);});es.addEventListener("error",function(){log.push("error:"+es.readyState);});』而
-　令「」为「急就行作业序」于「元」而
-　令「」为「急就行作业序」于「元」而
-　令「」为「急就行作业序」于「元」而
+　令「」为「泵零」于「二零」而
 　令「结果一」为「急就在境行脚本」于「境」于『log.join("|")+"#"+es.readyState+"#"+[EventSource.CONNECTING,EventSource.OPEN,EventSource.CLOSED].join("/");』而
 　令「文一」为「急就文字作串」于（「急就取键」于「结果一」）而
 　「检查」于「名」曰『三类事件与开头结尾』于「真」曰（「文同」于「文一」于『open:1|custom:甲:|message:乙「：换行：」丙:|message:丁:7|error:0#0#0/1/2』）而后
