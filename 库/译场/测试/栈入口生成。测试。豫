@@ -96,9 +96,9 @@
 　　　　【「回收单项」于「四参型」
 　　　　，（「线性栈基」于「元」）
 　　　　，「必有」于（「生栈数体」于「查」于「名」于「签」于「四」于「函」）
-　　　　，「必有」于（「生栈入口」于「查」于『$public』于『$old』于『$private』于「签」于「函」）
+　　　　，「必有」于（「生栈入口」于「查」于「公名」曰『$public』于「后备名」曰『$old』于「私名」曰『$private』于「签」于「函」）
 　　　　，「必有」于（「生栈数体」于「查」于「元名」于「元签」于「四」于「元函」）
-　　　　，「必有」于（「生栈入口」于「查」于『$public_unit』于『$old_unit』于『$private_unit』于「元签」于「元函」）
+　　　　，「必有」于（「生栈入口」于「查」于「公名」曰『$public_unit』于「后备名」曰『$old_unit』于「私名」曰『$private_unit』于「元签」于「元函」）
 　　　　】））
 　　，『(func (export "unit") (param $n i64) (param $v i64) (result i32)
  ref.null eq local.get $n call $box local.get $v call $box ref.null eq call $public_unit ref.is_null)

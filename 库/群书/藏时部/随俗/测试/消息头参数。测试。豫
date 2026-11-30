@@ -15,14 +15,60 @@
 　　】）
 也。
 
-「断文同」于『fruits』于（「寻数量复数信」于（「头参数目录」于『nplurals=1 0; plural=0;』）于『en』于『』于『apple』于『apples』于「二」）。
-「断文同」于『fruits』于（「寻数量复数信」于（「头参数目录」于『nplurals=2; plural=0 0;』）于『en』于『』于『apple』于『apples』于「二」）。
-「断文同」于『fruit』于（「寻数量复数信」于（「头参数目录」于『nplurals=2; plural=n < = 2;』）于『en』于『』于『apple』于『apples』于「一」）。
 「断文同」
 　于『fruits』
-　于（「寻数量复数信」于（「头参数目录」于『xnplurals=1; nplurals=2; xplural=0; plural=1;』）于『en』于『』于『apple』于『apples』于「二」）。
-「断文同」于『fruit』于（「寻数量复数信」于（「头参数目录」于『n plurals=2; plural=1;』）于『en』于『』于『apple』于『apples』于「一」）。
-「断文同」于『fruits』于（「寻数量复数信」于（「头参数目录」于『 nplurals = 2 ; plural = n != 1 ; 』）于『en』于『』于『apple』于『apples』于「二」）。
+　于（「寻数量复数信」
+　　于（「头参数目录」于『nplurals=1 0; plural=0;』）
+　　于「地区」曰『en』
+　　于「上下文」曰『』
+　　于「单数」曰『apple』
+　　于「复数」曰『apples』
+　　于「二」）。
+「断文同」
+　于『fruits』
+　于（「寻数量复数信」
+　　于（「头参数目录」于『nplurals=2; plural=0 0;』）
+　　于「地区」曰『en』
+　　于「上下文」曰『』
+　　于「单数」曰『apple』
+　　于「复数」曰『apples』
+　　于「二」）。
+「断文同」
+　于『fruit』
+　于（「寻数量复数信」
+　　于（「头参数目录」于『nplurals=2; plural=n < = 2;』）
+　　于「地区」曰『en』
+　　于「上下文」曰『』
+　　于「单数」曰『apple』
+　　于「复数」曰『apples』
+　　于「一」）。
+「断文同」
+　于『fruits』
+　于（「寻数量复数信」
+　　于（「头参数目录」于『xnplurals=1; nplurals=2; xplural=0; plural=1;』）
+　　于「地区」曰『en』
+　　于「上下文」曰『』
+　　于「单数」曰『apple』
+　　于「复数」曰『apples』
+　　于「二」）。
+「断文同」
+　于『fruit』
+　于（「寻数量复数信」
+　　于（「头参数目录」于『n plurals=2; plural=1;』）
+　　于「地区」曰『en』
+　　于「上下文」曰『』
+　　于「单数」曰『apple』
+　　于「复数」曰『apples』
+　　于「一」）。
+「断文同」
+　于『fruits』
+　于（「寻数量复数信」
+　　于（「头参数目录」于『 nplurals = 2 ; plural = n != 1 ; 』）
+　　于「地区」曰『en』
+　　于「上下文」曰『』
+　　于「单数」曰『apple』
+　　于「复数」曰『apples』
+　　于「二」）。
 「空白头」者
 　「头参数目录」于（「缀文」于「列」
 　　【『nplurals=2; plural=n』
@@ -35,7 +81,7 @@
 　　】）
 也。
 
-「断文同」于『fruits』于（「寻数量复数信」于「空白头」于『en』于『』于『apple』于『apples』于「二」）。
+「断文同」于『fruits』于（「寻数量复数信」于「空白头」于「地区」曰『en』于「上下文」曰『』于「单数」曰『apple』于「复数」曰『apples』于「二」）。
 「编码子串头」者
 　「读便携信」于『msgid ""「：换行：」msgstr "Content-Type: text/plain; xcharset=unknown; charset=UTF-8\n"「：换行：」msgid "apple" msgstr "fruit"「：换行：」』
 也。

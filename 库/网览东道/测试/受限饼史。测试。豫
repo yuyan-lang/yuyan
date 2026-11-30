@@ -10,7 +10,7 @@
 
 令「饼」为「网览读腰牌安全」于「元」而
 令「可写」为「网览写腰牌安全」于『yuyan_lang=wen; Path=/』而
-令「可改史」为「网览史改态安全」于『replaceState』于『null』于『/?lang=wen』而
+令「可改史」为「网览史改态安全」于「方法」曰『replaceState』于「状态文」曰『null』于「网址」曰『/?lang=wen』而
 令「旧读」为「网览读腰牌」于「元」而
 令「」为「网览写腰牌」于『yuyan_lang=wen; Path=/』而
 令「」为「网览史易」于『null』于『/?lang=wen』而

@@ -17,12 +17,12 @@
 「断文同」于『fruit』于（「寻信」于「注释声明」于『apple』）。
 「上下文声明」者「读便携信」于『msgctxt「：换行：」"menu"「：换行：」msgid「：换行：」"apple"「：换行：」msgstr「：换行：」"fruit"「：换行：」』也。
 
-「断文同」于『fruit』于（「寻境信」于「上下文声明」于『menu』于『apple』）。
+「断文同」于『fruit』于（「寻境信」于「上下文声明」于「上下文」曰『menu』于「标识」曰『apple』）。
 「复数声明」者
 　「读便携信」于『msgid「：换行：」"apple"「：换行：」msgid_plural # plural「：换行：」"apples"「：换行：」msgstr[0]「：换行：」"fruit"「：换行：」msgstr [ 1 ] # form「：换行：」"fruits"「：换行：」』
 也。
 
-「断文同」于『fruits』于（「寻复数形信」于「复数声明」于『』于『apple』于『apples』于「一」）。
+「断文同」于『fruits』于（「寻复数形信」于「复数声明」于「上下文」曰『』于「单数」曰『apple』于「复数」曰『apples』于「一」）。
 「西文头」者
 　「作帛」于『msgid # header「：换行：」""「：换行：」msgstr「：换行：」"Content-Type: text/plain; charset=ISO-8859-1\n"「：换行：」msgid「：换行：」"apple"「：换行：」msgstr # real Latin1 byte「：换行：」"caf』
 也。
@@ -36,7 +36,7 @@
 　「读便携信」于『msgid "apple"「：换行：」msgid_plural "apples"「：换行：」msgstr[1 0]「：换行：」"wrong"「：换行：」msgid "next" msgstr "good"「：换行：」』
 也。
 
-「断文同」于『apples』于（「寻复数形信」于「拆序」于『』于『apple』于『apples』于「一零」）。
+「断文同」于『apples』于（「寻复数形信」于「拆序」于「上下文」曰『』于「单数」曰『apple』于「复数」曰『apples』于「一零」）。
 「断文同」于『good』于（「寻信」于「拆序」于『next』）。
 「缺引文」者「读便携信」于『msgid「：换行：」msgstr "wrong"「：换行：」msgid "next" msgstr "good"「：换行：」』也。
 
@@ -46,13 +46,13 @@
 　「读便携信」于『msgid "apple"「：换行：」msgid_plural "apples"「：换行：」msgstr [ # shell「：换行：」0 # index「：换行：」] # closing「：换行：」"fruit"「：换行：」msgstr[「：换行：」1「：换行：」]「：换行：」"fruits"「：换行：」』
 也。
 
-「断文同」于『fruit』于（「寻复数形信」于「跨行壳」于『』于『apple』于『apples』于「零」）。
-「断文同」于『fruits』于（「寻复数形信」于「跨行壳」于『』于『apple』于『apples』于「一」）。
+「断文同」于『fruit』于（「寻复数形信」于「跨行壳」于「上下文」曰『』于「单数」曰『apple』于「复数」曰『apples』于「零」）。
+「断文同」于『fruits』于（「寻复数形信」于「跨行壳」于「上下文」曰『』于「单数」曰『apple』于「复数」曰『apples』于「一」）。
 「跨行拆数」者
 　「读便携信」于『msgid "apple"「：换行：」msgid_plural "apples"「：换行：」msgstr[「：换行：」1「：换行：」0]「：换行：」"wrong"「：换行：」msgid "next" msgstr "good"「：换行：」』
 也。
 
-「断文同」于『apples』于（「寻复数形信」于「跨行拆数」于『』于『apple』于『apples』于「一零」）。
+「断文同」于『apples』于（「寻复数形信」于「跨行拆数」于「上下文」曰『』于「单数」曰『apple』于「复数」曰『apples』于「一零」）。
 「断文同」于『good』于（「寻信」于「跨行拆数」于『next』）。
 「空跨行壳」者
 　「读便携信」于『msgid "apple"「：换行：」msgid_plural "apples"「：换行：」msgstr[「：换行：」]「：换行：」"wrong"「：换行：」msgid "next" msgstr "good"「：换行：」』

@@ -21,87 +21,177 @@
 　　或有（「约束文本正则区间判定」于得「前缀验」于得「完整验」于得「区间验」）则「完整验」于「其文」
 也。
 
-「核对官方模式」乃化「文」又化「文」又化「文」又化「文」又化「爻」为「有」者也。
-「核对官方模式」者得「名」又得「定位」又得「模式文」又得「数据文」又得「期望」而
-　令「实得」为「验结绳模式」于（「结绳析」于「模式文」）于（「结绳析」于「数据文」）于「官方正则验」而
+「核对官方模式」乃化「名」曰「文」又化「定位」曰「文」又化「模式文」曰「文」又化「数据文」曰「文」又化「爻」为「有」者也。
+「核对官方模式」者得「名」曰「名」又得「定位」曰「定位」又得「模式文」曰「模式文」又得「数据文」曰「数据文」又得「期望」而
+　令「实得」为「验结绳模式」于「模式」曰（「结绳析」于「模式文」）于「值」曰（「结绳析」于「数据文」）于「官方正则验」而
 　「断言」于（「爻同」于「实得」于「期望」）于（『官方模式：』接「名」接『；出处：』接「定位」）
 也。
 
-「核对官方模式」于『整数值』于『type.json#/0/tests/0』于『{"type":"integer"}』于『1』于「阳」。
-「核对官方模式」于『整数浮值』于『type.json#/0/tests/1』于『{"type":"integer"}』于『1.0』于「阳」。
-「核对官方模式」于『非整数浮值』于『type.json#/0/tests/2』于『{"type":"integer"}』于『1.1』于「阴」。
-「核对官方模式」于『真假与零区分』于『type.json#/5/tests/1』于『{"type":"boolean"}』于『0』于「阴」。
-「核对官方模式」于『真值类型』于『type.json#/5/tests/7』于『{"type":"boolean"}』于『true』于「阳」。
-「核对官方模式」于『假值类型』于『type.json#/5/tests/8』于『{"type":"boolean"}』于『false』于「阳」。
+「核对官方模式」于「名」曰『整数值』于「定位」曰『type.json#/0/tests/0』于「模式文」曰『{"type":"integer"}』于「数据文」曰『1』于「阳」。
+「核对官方模式」于「名」曰『整数浮值』于「定位」曰『type.json#/0/tests/1』于「模式文」曰『{"type":"integer"}』于「数据文」曰『1.0』于「阳」。
+「核对官方模式」于「名」曰『非整数浮值』于「定位」曰『type.json#/0/tests/2』于「模式文」曰『{"type":"integer"}』于「数据文」曰『1.1』于「阴」。
+「核对官方模式」于「名」曰『真假与零区分』于「定位」曰『type.json#/5/tests/1』于「模式文」曰『{"type":"boolean"}』于「数据文」曰『0』于「阴」。
+「核对官方模式」于「名」曰『真值类型』于「定位」曰『type.json#/5/tests/7』于「模式文」曰『{"type":"boolean"}』于「数据文」曰『true』于「阳」。
+「核对官方模式」于「名」曰『假值类型』于「定位」曰『type.json#/5/tests/8』于「模式文」曰『{"type":"boolean"}』于「数据文」曰『false』于「阳」。
 「核对官方模式」
-　于『属性皆合』
-　于『properties.json#/0/tests/0』
-　于『{"properties":{"foo":{"type":"integer"},"bar":{"type":"string"}}}』
-　于『{"foo":1,"bar":"baz"}』
+　于「名」曰『属性皆合』
+　于「定位」曰『properties.json#/0/tests/0』
+　于「模式文」曰『{"properties":{"foo":{"type":"integer"},"bar":{"type":"string"}}}』
+　于「数据文」曰『{"foo":1,"bar":"baz"}』
 　于「阳」。
 「核对官方模式」
-　于『一属性失配』
-　于『properties.json#/0/tests/1』
-　于『{"properties":{"foo":{"type":"integer"},"bar":{"type":"string"}}}』
-　于『{"foo":1,"bar":{}}』
+　于「名」曰『一属性失配』
+　于「定位」曰『properties.json#/0/tests/1』
+　于「模式文」曰『{"properties":{"foo":{"type":"integer"},"bar":{"type":"string"}}}』
+　于「数据文」曰『{"foo":1,"bar":{}}』
 　于「阴」。
 「核对官方模式」
-　于『两属性失配』
-　于『properties.json#/0/tests/2』
-　于『{"properties":{"foo":{"type":"integer"},"bar":{"type":"string"}}}』
-　于『{"foo":[],"bar":{}}』
+　于「名」曰『两属性失配』
+　于「定位」曰『properties.json#/0/tests/2』
+　于「模式文」曰『{"properties":{"foo":{"type":"integer"},"bar":{"type":"string"}}}』
+　于「数据文」曰『{"foo":[],"bar":{}}』
 　于「阴」。
-「核对官方模式」于『额外属性』于『properties.json#/0/tests/3』于『{"properties":{"foo":{"type":"integer"},"bar":{"type":"string"}}}』于『{"quux":[]}』于「阳」。
-「核对官方模式」于『属性规则用于数组』于『properties.json#/0/tests/4』于『{"properties":{"foo":{"type":"integer"},"bar":{"type":"string"}}}』于『[]』于「阳」。
-「核对官方模式」于『属性规则用于标量』于『properties.json#/0/tests/5』于『{"properties":{"foo":{"type":"integer"},"bar":{"type":"string"}}}』于『12』于「阳」。
-「核对官方模式」于『必填存在』于『required.json#/0/tests/0』于『{"properties":{"foo":{},"bar":{}},"required":["foo"]}』于『{"foo":1}』于「阳」。
-「核对官方模式」于『必填缺失』于『required.json#/0/tests/1』于『{"properties":{"foo":{},"bar":{}},"required":["foo"]}』于『{"bar":1}』于「阴」。
-「核对官方模式」于『必填规则用于数组』于『required.json#/0/tests/2』于『{"properties":{"foo":{},"bar":{}},"required":["foo"]}』于『[]』于「阳」。
-「核对官方模式」于『必填规则用于字符串』于『required.json#/0/tests/3』于『{"properties":{"foo":{},"bar":{}},"required":["foo"]}』于『""』于「阳」。
-「核对官方模式」于『数组项皆整数』于『items.json#/0/tests/0』于『{"items":{"type":"integer"}}』于『[1,2,3]』于「阳」。
-「核对官方模式」于『数组项类型失配』于『items.json#/0/tests/1』于『{"items":{"type":"integer"}}』于『[1,"x"]』于「阴」。
-「核对官方模式」于『假项模式约束非空数组』于『items.json#/2/tests/0』于『{"items":false}』于『[1,"foo",true]』于「阴」。
-「核对官方模式」于『假项模式接受空数组』于『items.json#/2/tests/1』于『{"items":false}』于『[]』于「阳」。
-「核对官方模式」于『枚举成员』于『enum.json#/0/tests/0』于『{"enum":[1,2,3]}』于『1』于「阳」。
-「核对官方模式」于『枚举外值』于『enum.json#/0/tests/1』于『{"enum":[1,2,3]}』于『4』于「阴」。
-「核对官方模式」于『假枚举与零区分』于『enum.json#/5/tests/1』于『{"enum":[false]}』于『0』于「阴」。
-「核对官方模式」于『整数枚举接受相等浮值』于『enum.json#/9/tests/2』于『{"enum":[0]}』于『0.0』于「阳」。
-「核对官方模式」于『相同常量』于『const.json#/0/tests/0』于『{"const":2}』于『2』于「阳」。
-「核对官方模式」于『不同常量』于『const.json#/0/tests/1』于『{"const":2}』于『5』于「阴」。
-「核对官方模式」于『对象常量独立字段次序』于『const.json#/1/tests/1』于『{"const":{"foo":"bar","baz":"bax"}}』于『{"baz":"bax","foo":"bar"}』于「阳」。
-「核对官方模式」于『假常量与零区分』于『const.json#/4/tests/1』于『{"const":false}』于『0』于「阴」。
-「核对官方模式」于『任择首支』于『anyOf.json#/0/tests/0』于『{"anyOf":[{"type":"integer"},{"minimum":2}]}』于『1』于「阳」。
-「核对官方模式」于『任择次支』于『anyOf.json#/0/tests/1』于『{"anyOf":[{"type":"integer"},{"minimum":2}]}』于『2.5』于「阳」。
-「核对官方模式」于『任择重叠』于『anyOf.json#/0/tests/2』于『{"anyOf":[{"type":"integer"},{"minimum":2}]}』于『3』于「阳」。
-「核对官方模式」于『任择皆失配』于『anyOf.json#/0/tests/3』于『{"anyOf":[{"type":"integer"},{"minimum":2}]}』于『1.5』于「阴」。
-「核对官方模式」于『独择首支』于『oneOf.json#/0/tests/0』于『{"oneOf":[{"type":"integer"},{"minimum":2}]}』于『1』于「阳」。
-「核对官方模式」于『独择次支』于『oneOf.json#/0/tests/1』于『{"oneOf":[{"type":"integer"},{"minimum":2}]}』于『2.5』于「阳」。
-「核对官方模式」于『独择重叠』于『oneOf.json#/0/tests/2』于『{"oneOf":[{"type":"integer"},{"minimum":2}]}』于『3』于「阴」。
-「核对官方模式」于『独择皆失配』于『oneOf.json#/0/tests/3』于『{"oneOf":[{"type":"integer"},{"minimum":2}]}』于『1.5』于「阴」。
 「核对官方模式」
-　于『必填独择唯一分支』
-　于『oneOf.json#/8/tests/1』
-　于『{"type":"object","oneOf":[{"required":["foo","bar"]},{"required":["foo","baz"]}]}』
-　于『{"foo":1,"bar":2}』
+　于「名」曰『额外属性』
+　于「定位」曰『properties.json#/0/tests/3』
+　于「模式文」曰『{"properties":{"foo":{"type":"integer"},"bar":{"type":"string"}}}』
+　于「数据文」曰『{"quux":[]}』
 　于「阳」。
 「核对官方模式」
-　于『必填独择重叠分支』
-　于『oneOf.json#/8/tests/3』
-　于『{"type":"object","oneOf":[{"required":["foo","bar"]},{"required":["foo","baz"]}]}』
-　于『{"foo":1,"bar":2,"baz":3}』
+　于「名」曰『属性规则用于数组』
+　于「定位」曰『properties.json#/0/tests/4』
+　于「模式文」曰『{"properties":{"foo":{"type":"integer"},"bar":{"type":"string"}}}』
+　于「数据文」曰『[]』
+　于「阳」。
+「核对官方模式」
+　于「名」曰『属性规则用于标量』
+　于「定位」曰『properties.json#/0/tests/5』
+　于「模式文」曰『{"properties":{"foo":{"type":"integer"},"bar":{"type":"string"}}}』
+　于「数据文」曰『12』
+　于「阳」。
+「核对官方模式」
+　于「名」曰『必填存在』
+　于「定位」曰『required.json#/0/tests/0』
+　于「模式文」曰『{"properties":{"foo":{},"bar":{}},"required":["foo"]}』
+　于「数据文」曰『{"foo":1}』
+　于「阳」。
+「核对官方模式」
+　于「名」曰『必填缺失』
+　于「定位」曰『required.json#/0/tests/1』
+　于「模式文」曰『{"properties":{"foo":{},"bar":{}},"required":["foo"]}』
+　于「数据文」曰『{"bar":1}』
 　于「阴」。
-「核对官方模式」于『简单锚定正则』于『pattern.json#/0/tests/0』于『{"pattern":"^a*$"}』于『"aaa"』于「阳」。
-「核对官方模式」于『简单锚定失配』于『pattern.json#/0/tests/1』于『{"pattern":"^a*$"}』于『"abc"』于「阴」。
-「核对官方模式」于『正则搜索语义』于『pattern.json#/1/tests/0』于『{"pattern":"a+"}』于『"xxaayy"』于「阳」。
-「核对官方模式」于『下界以上』于『minimum.json#/0/tests/0』于『{"minimum":1.1}』于『2.6』于「阳」。
-「核对官方模式」于『下界本值』于『minimum.json#/0/tests/1』于『{"minimum":1.1}』于『1.1』于「阳」。
-「核对官方模式」于『下界以下』于『minimum.json#/0/tests/2』于『{"minimum":1.1}』于『0.6』于「阴」。
-「核对官方模式」于『上界以下』于『maximum.json#/0/tests/0』于『{"maximum":3.0}』于『2.6』于「阳」。
-「核对官方模式」于『上界本值』于『maximum.json#/0/tests/1』于『{"maximum":3.0}』于『3.0』于「阳」。
-「核对官方模式」于『上界以上』于『maximum.json#/0/tests/2』于『{"maximum":3.0}』于『3.5』于「阴」。
-「核对官方模式」于『真模式接受数值』于『boolean_schema.json#/0/tests/0』于『true』于『1』于「阳」。
-「核对官方模式」于『假模式拒绝数值』于『boolean_schema.json#/1/tests/0』于『false』于『1』于「阴」。
-「核对官方模式」于『假模式拒绝空值』于『boolean_schema.json#/1/tests/4』于『false』于『null』于「阴」。
+「核对官方模式」
+　于「名」曰『必填规则用于数组』
+　于「定位」曰『required.json#/0/tests/2』
+　于「模式文」曰『{"properties":{"foo":{},"bar":{}},"required":["foo"]}』
+　于「数据文」曰『[]』
+　于「阳」。
+「核对官方模式」
+　于「名」曰『必填规则用于字符串』
+　于「定位」曰『required.json#/0/tests/3』
+　于「模式文」曰『{"properties":{"foo":{},"bar":{}},"required":["foo"]}』
+　于「数据文」曰『""』
+　于「阳」。
+「核对官方模式」于「名」曰『数组项皆整数』于「定位」曰『items.json#/0/tests/0』于「模式文」曰『{"items":{"type":"integer"}}』于「数据文」曰『[1,2,3]』于「阳」。
+「核对官方模式」
+　于「名」曰『数组项类型失配』
+　于「定位」曰『items.json#/0/tests/1』
+　于「模式文」曰『{"items":{"type":"integer"}}』
+　于「数据文」曰『[1,"x"]』
+　于「阴」。
+「核对官方模式」
+　于「名」曰『假项模式约束非空数组』
+　于「定位」曰『items.json#/2/tests/0』
+　于「模式文」曰『{"items":false}』
+　于「数据文」曰『[1,"foo",true]』
+　于「阴」。
+「核对官方模式」于「名」曰『假项模式接受空数组』于「定位」曰『items.json#/2/tests/1』于「模式文」曰『{"items":false}』于「数据文」曰『[]』于「阳」。
+「核对官方模式」于「名」曰『枚举成员』于「定位」曰『enum.json#/0/tests/0』于「模式文」曰『{"enum":[1,2,3]}』于「数据文」曰『1』于「阳」。
+「核对官方模式」于「名」曰『枚举外值』于「定位」曰『enum.json#/0/tests/1』于「模式文」曰『{"enum":[1,2,3]}』于「数据文」曰『4』于「阴」。
+「核对官方模式」于「名」曰『假枚举与零区分』于「定位」曰『enum.json#/5/tests/1』于「模式文」曰『{"enum":[false]}』于「数据文」曰『0』于「阴」。
+「核对官方模式」于「名」曰『整数枚举接受相等浮值』于「定位」曰『enum.json#/9/tests/2』于「模式文」曰『{"enum":[0]}』于「数据文」曰『0.0』于「阳」。
+「核对官方模式」于「名」曰『相同常量』于「定位」曰『const.json#/0/tests/0』于「模式文」曰『{"const":2}』于「数据文」曰『2』于「阳」。
+「核对官方模式」于「名」曰『不同常量』于「定位」曰『const.json#/0/tests/1』于「模式文」曰『{"const":2}』于「数据文」曰『5』于「阴」。
+「核对官方模式」
+　于「名」曰『对象常量独立字段次序』
+　于「定位」曰『const.json#/1/tests/1』
+　于「模式文」曰『{"const":{"foo":"bar","baz":"bax"}}』
+　于「数据文」曰『{"baz":"bax","foo":"bar"}』
+　于「阳」。
+「核对官方模式」于「名」曰『假常量与零区分』于「定位」曰『const.json#/4/tests/1』于「模式文」曰『{"const":false}』于「数据文」曰『0』于「阴」。
+「核对官方模式」
+　于「名」曰『任择首支』
+　于「定位」曰『anyOf.json#/0/tests/0』
+　于「模式文」曰『{"anyOf":[{"type":"integer"},{"minimum":2}]}』
+　于「数据文」曰『1』
+　于「阳」。
+「核对官方模式」
+　于「名」曰『任择次支』
+　于「定位」曰『anyOf.json#/0/tests/1』
+　于「模式文」曰『{"anyOf":[{"type":"integer"},{"minimum":2}]}』
+　于「数据文」曰『2.5』
+　于「阳」。
+「核对官方模式」
+　于「名」曰『任择重叠』
+　于「定位」曰『anyOf.json#/0/tests/2』
+　于「模式文」曰『{"anyOf":[{"type":"integer"},{"minimum":2}]}』
+　于「数据文」曰『3』
+　于「阳」。
+「核对官方模式」
+　于「名」曰『任择皆失配』
+　于「定位」曰『anyOf.json#/0/tests/3』
+　于「模式文」曰『{"anyOf":[{"type":"integer"},{"minimum":2}]}』
+　于「数据文」曰『1.5』
+　于「阴」。
+「核对官方模式」
+　于「名」曰『独择首支』
+　于「定位」曰『oneOf.json#/0/tests/0』
+　于「模式文」曰『{"oneOf":[{"type":"integer"},{"minimum":2}]}』
+　于「数据文」曰『1』
+　于「阳」。
+「核对官方模式」
+　于「名」曰『独择次支』
+　于「定位」曰『oneOf.json#/0/tests/1』
+　于「模式文」曰『{"oneOf":[{"type":"integer"},{"minimum":2}]}』
+　于「数据文」曰『2.5』
+　于「阳」。
+「核对官方模式」
+　于「名」曰『独择重叠』
+　于「定位」曰『oneOf.json#/0/tests/2』
+　于「模式文」曰『{"oneOf":[{"type":"integer"},{"minimum":2}]}』
+　于「数据文」曰『3』
+　于「阴」。
+「核对官方模式」
+　于「名」曰『独择皆失配』
+　于「定位」曰『oneOf.json#/0/tests/3』
+　于「模式文」曰『{"oneOf":[{"type":"integer"},{"minimum":2}]}』
+　于「数据文」曰『1.5』
+　于「阴」。
+「核对官方模式」
+　于「名」曰『必填独择唯一分支』
+　于「定位」曰『oneOf.json#/8/tests/1』
+　于「模式文」曰『{"type":"object","oneOf":[{"required":["foo","bar"]},{"required":["foo","baz"]}]}』
+　于「数据文」曰『{"foo":1,"bar":2}』
+　于「阳」。
+「核对官方模式」
+　于「名」曰『必填独择重叠分支』
+　于「定位」曰『oneOf.json#/8/tests/3』
+　于「模式文」曰『{"type":"object","oneOf":[{"required":["foo","bar"]},{"required":["foo","baz"]}]}』
+　于「数据文」曰『{"foo":1,"bar":2,"baz":3}』
+　于「阴」。
+「核对官方模式」于「名」曰『简单锚定正则』于「定位」曰『pattern.json#/0/tests/0』于「模式文」曰『{"pattern":"^a*$"}』于「数据文」曰『"aaa"』于「阳」。
+「核对官方模式」于「名」曰『简单锚定失配』于「定位」曰『pattern.json#/0/tests/1』于「模式文」曰『{"pattern":"^a*$"}』于「数据文」曰『"abc"』于「阴」。
+「核对官方模式」于「名」曰『正则搜索语义』于「定位」曰『pattern.json#/1/tests/0』于「模式文」曰『{"pattern":"a+"}』于「数据文」曰『"xxaayy"』于「阳」。
+「核对官方模式」于「名」曰『下界以上』于「定位」曰『minimum.json#/0/tests/0』于「模式文」曰『{"minimum":1.1}』于「数据文」曰『2.6』于「阳」。
+「核对官方模式」于「名」曰『下界本值』于「定位」曰『minimum.json#/0/tests/1』于「模式文」曰『{"minimum":1.1}』于「数据文」曰『1.1』于「阳」。
+「核对官方模式」于「名」曰『下界以下』于「定位」曰『minimum.json#/0/tests/2』于「模式文」曰『{"minimum":1.1}』于「数据文」曰『0.6』于「阴」。
+「核对官方模式」于「名」曰『上界以下』于「定位」曰『maximum.json#/0/tests/0』于「模式文」曰『{"maximum":3.0}』于「数据文」曰『2.6』于「阳」。
+「核对官方模式」于「名」曰『上界本值』于「定位」曰『maximum.json#/0/tests/1』于「模式文」曰『{"maximum":3.0}』于「数据文」曰『3.0』于「阳」。
+「核对官方模式」于「名」曰『上界以上』于「定位」曰『maximum.json#/0/tests/2』于「模式文」曰『{"maximum":3.0}』于「数据文」曰『3.5』于「阴」。
+「核对官方模式」于「名」曰『真模式接受数值』于「定位」曰『boolean_schema.json#/0/tests/0』于「模式文」曰『true』于「数据文」曰『1』于「阳」。
+「核对官方模式」于「名」曰『假模式拒绝数值』于「定位」曰『boolean_schema.json#/1/tests/0』于「模式文」曰『false』于「数据文」曰『1』于「阴」。
+「核对官方模式」于「名」曰『假模式拒绝空值』于「定位」曰『boolean_schema.json#/1/tests/4』于「模式文」曰『false』于「数据文」曰『null』于「阴」。
 「有限候选」乃「列」于「文」也。
 「有限候选」者「列」【『1』，『2』，『3』】也。
 
@@ -132,7 +222,9 @@
 　　　　　　　令「」为「断言」于（「爻同」于「码」于「期望」）于『有限规范文本掩码精确对照』而
 　　　　　　　令「」为
 　　　　　　　　若「俱且」于「码」于（「约束可终」于（「约束步进」于「态」于（「作帛」于「词」）））则
-　　　　　　　　　「断言」于（「验结绳模式」于（「结绳析」于『{"enum":[1,2,3]}』）于（「结绳析」于「候选文」）于「官方正则验」）于『生成完成值符合官方枚举模式』
+　　　　　　　　　「断言」
+　　　　　　　　　　于（「验结绳模式」于「模式」曰（「结绳析」于『{"enum":[1,2,3]}』）于「值」曰（「结绳析」于「候选文」）于「官方正则验」）
+　　　　　　　　　　于『生成完成值符合官方枚举模式』
 　　　　　　　　否则
 　　　　　　　　　「元」而
 　　　　　　　「对照」于「后词」于「后码」
