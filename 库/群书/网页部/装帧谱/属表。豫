@@ -260,6 +260,9 @@
 　，『isolation』与『auto』与「阴」
 　，『will-change』与『auto』与「阴」
 　，『accent-color』与『auto』与「阳」
+　，『grid-lanes-direction』与『normal』与「阴」
+　，『grid-lanes-pack』与『normal』与「阴」
+　，『flow-tolerance』与『normal』与「阴」
 　】
 也。
 

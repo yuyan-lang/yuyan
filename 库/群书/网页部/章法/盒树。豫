@@ -2052,10 +2052,19 @@
 　　）
 也。
 
-「：汉语：块化显示值：绝对定位、固定定位与浮动的盒，display 的计算值改成块级的对应值（显示模块三级 2.7 节）：inline 与表格内部类型（table-row-group、table-row、table-cell、table-caption 等）变 block，inline-block 变 flow-root，inline-table 变 table，inline-flex 变 flex，inline-grid 变 grid，其余不变。
-　　文言：块化显示值：绝对定位、固定定位及浮动之盒，display 之计算值易为块级之对应值（显示模块三级 2.7 节）：inline 及表格内部之类（table-row-group、table-row、table-cell、table-caption 等）为 block，inline-block 为 flow-root，inline-table 为 table，inline-flex 为 flex，inline-grid 为 grid，余不变。：」
+「：汉语：块化显示值：绝对定位、固定定位与浮动的盒，display 的计算值改成块级的对应值（显示模块三级 2.7 节）：inline 与表格内部类型（table-row-group、table-row、table-cell、table-caption 等）变 block，inline-block 变 flow-root，inline-table 变 table，inline-flex 变 flex，inline-grid 变 grid，其余不变。先经「道格归格」把道格归作网格。
+　　文言：块化显示值：绝对定位、固定定位及浮动之盒，display 之计算值易为块级之对应值（显示模块三级 2.7 节）：inline 及表格内部之类（table-row-group、table-row、table-cell、table-caption 等）为 block，inline-block 为 flow-root，inline-table 为 table，inline-flex 为 flex，inline-grid 为 grid，余不变。先经「道格归格」归道格为网格。：」
+「：汉语：通称道格归格（grid lanes are grid containers，2026-11-30）。建盒时 display 的 grid-lanes、inline-grid-lanes 归作 grid、inline-grid：道格就是网格容器（网格三级），按道排是界格里的事（见界格道「界格道式」，从计算样式里原样的 display 解析）。
+　　文言：道格归格：建盒时 display 之 grid-lanes、inline-grid-lanes 归为 grid、inline-grid：道格即网格之器，依道而排乃界格之事（见界格道「界格道式」，自计算样式原有之 display 析之）。：」
+「道格归格」乃化「文」为「文」者也。
+「道格归格」者得「显示」而
+　令「小」为「样式小写」于「显示」而
+　若「文同」于「小」于『grid-lanes』则『grid』否则若「文同」于「小」于『inline-grid-lanes』则『inline-grid』否则「显示」
+也。
+
 「网页块化映」乃化「计算样式」又化「文」为「文」者也。
-「网页块化映」者得「样」又得「显示」而
+「网页块化映」者得「样」又得「原显」而
+　令「显示」为「道格归格」于「原显」而
 　令「位」为「样式小写」于（「样式取值属」于「样」于「性位」）而
 　令「浮」为「样式小写」于（「样式取值属」于「样」于「性浮」）而
 　令「脱流」为「俱或」于（「文同」于「位」于『absolute』）于（「文同」于「位」于『fixed』）而
@@ -3112,7 +3121,13 @@
 也。
 
 「：汉语：书向传播：取 body 的 writing-mode 与 direction 写进视口样式，并盖进根盒样式；根盒若是顶层盒就换在盒列里，否则换在父盒的子盒匣里。：」
-「网页书向于身」乃化「计算样式」又化（「列」于「网页盒」）又化「顶盒」曰「网页盒」又化「根盒」曰「网页盒」又化「身盒」曰「网页盒」为（（「计算样式」合（「列」于「网页盒」）））者也。
+「网页书向于身」乃
+　化「计算样式」
+　又化（「列」于「网页盒」）
+　又化「顶盒」曰「网页盒」
+　又化「根盒」曰「网页盒」
+　又化「身盒」曰「网页盒」
+　为（（「计算样式」合（「列」于「网页盒」）））者也。
 「网页书向于身」者得「视口样」又得「盒们」又得「顶盒」曰「顶盒」又得「根盒」曰「根盒」又得「身盒」曰「身盒」而
 　令「身样」为（「取网页盒资料」于「身盒」）中「样式」而
 　令「根样」为（（「取网页盒资料」于「根盒」）中「样式」）而
