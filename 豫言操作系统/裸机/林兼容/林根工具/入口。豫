@@ -516,8 +516,8 @@
 　　若（「藏书」之「实有」于（「输出」接『/etc』））且（「藏书」之「实有」于（「输出」接『/ETC』））则
 　　　「书」于（『警告：林根目录 』接「输出」
 　　　　接『 在不分大小写的卷上（林檎的 APFS 缺省如此，#2060）：林纳的文件系统分大小写，只差大小写的文件已互相覆盖，林程序看到的文件系统也不分大小写。』
-　　　　接『请把林根放进分大小写的卷再解包，例如林檎上先 hdiutil create -size 64g -type SPARSE -fs "Case-sensitive APFS" -volname 林根 林根卷，』
-　　　　接『再 hdiutil attach 林根卷.sparseimage -mountpoint 林根目录。』）
+　　　　接『请把林根放进分大小写的卷再解包，例如林檎上先 hdiutil create -size 64g -type SPARSE -fs "Case-sensitive APFS" -volname linroot ~/linroot（映像文件名与卷名用 ASCII，放在汉字路径下挂不上），』
+　　　　接『再 hdiutil attach ~/linroot.sparseimage -mountpoint 林根目录（挂载点可以是汉字路径）。』）
 　　否则
 　　　「元」而
 　「书」于（『已解林根：』接「输出」接『，』接（「述数」于（「计」以「林根项」于「项们」））接『 项，』接（「述数」于（「果」中「一」））
