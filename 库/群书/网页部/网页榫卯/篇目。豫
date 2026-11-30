@@ -170,6 +170,53 @@
 　　　】）
 也。
 
+「：汉语：通称元素反射属性名列（reflected attribute names by element）。按元素名给出要装反射访问器的属性：id、className、title、lang、dir 各元素都有；其余只装在规范写明的元素上（如 target 只在 a、area、base、form、link），别的元素上这些名字是普通的扩展属性，脚本可以随意存取。
+　　文言：元素反射属名之列：依元素之名而给：id、className、title、lang、dir 诸元素皆有；余者惟规所书之元素有之（如 target 惟于 a、area、base、form、link），他元素则常扩之属，脚本任其存取。
+　　赋曰：五名共有处处同，余名各归其所容；属非所载皆扩展，存取随人不相从。：」
+「元素反射名列」乃化「文」为（「列」于「文」）者也。
+「元素反射名列」者得「名」而
+　令「按名」为
+　　（（得「诸名」又得「属名」而若（「有一」以「文」于（得「候」而「文同」于「候」于「名」）于「诸名」）则「列」【「属名」】否则（「罄」以「文」））
+　　　属（化（「列」于「文」）又化「文」为（「列」于「文」））
+　　）而
+　「并」以「文」于（「列」
+　　【「列」【『id』，『className』，『title』，『lang』，『dir』】
+　　，「按名」于（「列」【『a』，『area』，『base』，『form』，『link』】）于『target』
+　　，「按名」于（「列」【『a』，『area』，『link』，『form』】）于『rel』
+　　，「按名」于（「列」【『a』，『area』，『link』，『base』】）于『href』
+　　，「按名」于（「列」【『img』，『script』，『iframe』，『embed』，『audio』，『video』，『source』，『track』，『input』】）于『src』
+　　，「按名」于（「列」【『iframe』】）于『srcdoc』
+　　，「按名」于（「列」【『img』，『area』，『input』】）于『alt』
+　　，「按名」
+　　　　于（「列」【『a』，『button』，『embed』，『input』，『link』，『object』，『ol』，『script』，『source』，『style』，『menu』，『li』】）
+　　　　于『type』
+　　，「按名」于（「列」【『button』，『data』，『input』，『li』，『meter』，『option』，『param』，『progress』】）于『value』
+　　，「按名」
+　　　　于（「列」
+　　　　　【『button』
+　　　　　，『fieldset』
+　　　　　，『form』
+　　　　　，『iframe』
+　　　　　，『input』
+　　　　　，『map』
+　　　　　，『meta』
+　　　　　，『object』
+　　　　　，『output』
+　　　　　，『param』
+　　　　　，『select』
+　　　　　，『slot』
+　　　　　，『textarea』
+　　　　　，『img』
+　　　　　，『a』
+　　　　　】）
+　　　　于『name』
+　　，「按名」于（「列」【『label』，『output』】）于『htmlFor』
+　　，「按名」于（「列」【『form』】）于『action』
+　　，「按名」于（「列」【『form』】）于『method』
+　　，「按名」于（「列」【『input』，『textarea』】）于『placeholder』
+　　】）
+也。
+
 「：汉语：安装元素字符串属性反射。标识、类名、标题、语言、方向以及常用表单与链接属性读写同一节点属性。
 　　文言：映元素之名属，读其所藏，写其所本，俾客与树同辞。
 　　赋曰：属名逐个列成行，读向原枝索旧章。客语一来归本树，名同其值亦同藏。：」
@@ -200,24 +247,5 @@
 　　　　）
 　　）
 　　于「元」
-　　于（「列」
-　　　【『id』
-　　　，『className』
-　　　，『title』
-　　　，『lang』
-　　　，『dir』
-　　　，『name』
-　　　，『value』
-　　　，『type』
-　　　，『href』
-　　　，『src』
-　　　，『srcdoc』
-　　　，『alt』
-　　　，『target』
-　　　，『rel』
-　　　，『htmlFor』
-　　　，『action』
-　　　，『method』
-　　　，『placeholder』
-　　　】）
+　　于（「元素反射名列」于（「节名」于「原节」））
 也。
