@@ -302,7 +302,6 @@
 　　，『HTMLInputElement』与『HTMLElement』与（「列」
 　　　【「文条」于『accept』
 　　　，「文条」于『alt』
-　　　，「文条」于『autocomplete』
 　　　，『defaultChecked』与『checked』与『爻』与『』
 　　　，『dirName』与『dirname』与『文』与『』
 　　　，「爻条」于『disabled』
@@ -341,8 +340,7 @@
 　　　，「文条」于『value』
 　　　】）
 　　，『HTMLSelectElement』与『HTMLElement』与（「列」
-　　　【「文条」于『autocomplete』
-　　　，「爻条」于『disabled』
+　　　【「爻条」于『disabled』
 　　　，「爻条」于『multiple』
 　　　，「文条」于『name』
 　　　，「爻条」于『required』
@@ -352,8 +350,7 @@
 　　，『HTMLOptGroupElement』与『HTMLElement』与（「列」【「爻条」于『disabled』，「文条」于『label』】）
 　　，『HTMLOptionElement』与『HTMLElement』与（「列」【「爻条」于『disabled』，『defaultSelected』与『selected』与『爻』与『』】）
 　　，『HTMLTextAreaElement』与『HTMLElement』与（「列」
-　　　【「文条」于『autocomplete』
-　　　，『cols』与『cols』与『无符退』与『20』
+　　　【『cols』与『cols』与『无符退』与『20』
 　　　，『dirName』与『dirname』与『文』与『』
 　　　，「爻条」于『disabled』
 　　　，『maxLength』与『maxlength』与『整非负』与『-1』
