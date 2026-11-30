@@ -78,7 +78,7 @@
 　　　　　属「正则函数」
 　　　　）而
 　　　若（「栈根拨号」于「拒函」）小于「零」则（
-　　　　鉴（「生栈入口」于「查」于『$bad』于『$old』于『$private』于「签」于「拒函」）而
+　　　　鉴（「生栈入口」于「查」于「公名」曰『$bad』于「后备名」曰『$old』于「私名」曰『$private』于「签」于「拒函」）而
 　　　　　或有「可无」则「元」
 　　　　　或有（「可有」于得「其文」）则「告祸」以「有」于『前导入口未拒绝效果操作』
 　　　）否则
@@ -122,7 +122,7 @@
 　　　　【「回收单项」于「四参型」
 　　　　，（「线性栈基」于「元」）
 　　　　，「必有」于（「生栈数体」于「查」于「名」于「签」于「一二」于「函」）
-　　　　，「必有」于（「生栈入口」于「查」于『$public』于『$old』于『$private』于「签」于「函」）
+　　　　，「必有」于（「生栈入口」于「查」于「公名」曰『$public』于「后备名」曰『$old』于「私名」曰『$private』于「签」于「函」）
 　　　　】））
 　　，『(func (export "run") (param $n i64) (param $v i64) (param $i i64) (result i64)
  ref.null eq local.get $n call $box local.get $v call $box local.get $i call $box call $public call $unbox)
