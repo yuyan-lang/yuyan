@@ -10,6 +10,7 @@
 寻观「林兼容」之「进程域」之书。
 寻观「林兼容」之「文件域」之书。
 寻观「林兼容」之「基础」之书。
+寻观「林兼容」之「钟」之书。
 寻观「林兼容」之「状态」之书。
 寻观「林兼容」之「线程」之书。
 寻观「林兼容」之「用户域」之书。
@@ -404,7 +405,7 @@
 　　文言：开机以来之秒与百分秒。：」
 「生开机秒」乃化「有」为「有」者也。
 「生开机秒」者得「无」而
-　令「滴」为「平台」之「时钟滴答」于「元」而
+　令「滴」为「长数作数」于（「长数无号除」于（「单调纳」于「元」）于（「滴纳」于「元」））而
 　令「无」为「生十整」于（「无号除」于「滴」于「一零零」）而
 　令「无」为「生字」于「四六」而
 　令「余」为「无号余」于「滴」于「一零零」而
@@ -484,7 +485,7 @@
 　　于「名」曰（「静态文」于『[stack]』）
 也。
 
-「：汉语：/self/stat：52 个字段；进程号、名字、状态 R、父进程号、进程组与会话（取进程号）、线程数、开机后的滴答作起始时间，其余多为 0（exit_signal 17）。
+「：汉语：/self/stat：52 个字段；进程号、名字、状态 R、父进程号、进程组与会话（取进程号）、线程数、起始时间是本进程起来时的单调钟（百分秒），其余多为 0（exit_signal 17）。
 　　文言：self/stat：五十二字段，余多为零。：」
 「生进程状」乃化「有」为「有」者也。
 「生进程状」者得「无」而
@@ -501,7 +502,7 @@
 　令「无」为「生串」于（「静态文」于『 0 -1 4194304 0 0 0 0 1 0 0 0 20 0 』）而
 　令「无」为「生十整」于（「格取四」于「格线程计」）而
 　令「无」为「生串」于（「静态文」于『 0 』）而
-　令「无」为「生十整」于（「平台」之「时钟滴答」于「元」）而
+　令「无」为「生十整」于（「长数作数」于（「长数无号除」于（「格取八」于「格程起」）于（「滴纳」于「元」）））而
 　令「无」为「生串」于（「静态文」于『 104857600 2560 18446744073709551615 0 0 140737488289792 0 0 0 0 0 0 0 0 0 17 0 0 0 0 0 0 0 0 0 0 0 0 0 0』）而
 　「生字」于「一零」
 也。
@@ -574,7 +575,7 @@ siblings	: 1
 core id	: 0
 cpu cores	: 1
 fpu		: yes
-flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx lm rep_good nopl cpuid pni ssse3 cx16 sse4_1 sse4_2 popcnt
+flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx lm rep_good nopl cpuid pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c lahf_lm abm bmi1 avx2 bmi2
 bogomips	: 4000.00
 address sizes	: 48 bits physical, 48 bits virtual
 
