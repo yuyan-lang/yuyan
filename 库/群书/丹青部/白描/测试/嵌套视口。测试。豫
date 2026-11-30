@@ -6,7 +6,7 @@
 寻观「白描」之「文档」之书。
 寻「画谱」之书。
 
-「图」者「渲染白描」于『<svg><svg x="2" y="1" width="2" height="2" viewBox="0 0 1 1"><rect width="2" height="1" fill="red"/></svg></svg>』于「八」于「四」也。
+「图」者「渲染白描」于『<svg><svg x="2" y="1" width="2" height="2" viewBox="0 0 1 1"><rect width="2" height="1" fill="red"/></svg></svg>』于「宽」曰「八」于「高」曰「四」也。
 
 「像素」者「画谱」之「图像像素」于「图」也。
 
@@ -19,8 +19,8 @@
 「用图」者
 　「渲染白描」
 　　于『<svg><defs><symbol id="形" viewBox="0 0 1 1"><rect width="1" height="1" fill="green"/></symbol></defs><use href="#形" x="2" y="1" width="2" height="2"/></svg>』
-　　于「八」
-　　于「四」
+　　于「宽」曰「八」
+　　于「高」曰「四」
 也。
 
 「用像素」者「画谱」之「图像像素」于「用图」也。
@@ -29,7 +29,7 @@
 　「元」
 否则
 　「告祸」于『use宽高须传至symbol实例视口』。
-「百分图」者「渲染白描」于『<svg><svg x="2" width="2" height="2"><rect width="50%" height="100%" fill="red"/></svg></svg>』于「八」于「四」也。
+「百分图」者「渲染白描」于『<svg><svg x="2" width="2" height="2"><rect width="50%" height="100%" fill="red"/></svg></svg>』于「宽」曰「八」于「高」曰「四」也。
 
 「百分像素」者「画谱」之「图像像素」于「百分图」也。
 
@@ -41,8 +41,8 @@
 「空间图」者
 　「渲染白描」
 　　于『<svg xmlns="http://www.w3.org/2000/svg" xmlns:f="urn:外来" xmlns:s="http://www.w3.org/2000/svg"><f:rect width="4" height="1" fill="red"/><g xmlns=""><rect width="4" height="1" fill="red"/></g><s:rect x="1" width="1" height="1" fill="green"/></svg>』
-　　于「四」
-　　于「一」
+　　于「宽」曰「四」
+　　于「高」曰「一」
 也。
 
 「空间像素」者「画谱」之「图像像素」于「空间图」也。
@@ -56,8 +56,8 @@
 「链接空间图」者
 　「渲染白描」
 　　于『<svg xmlns="http://www.w3.org/2000/svg" xmlns:h="http://www.w3.org/1999/xlink"><defs><rect id="原" width="1" height="1" fill="green"/></defs><use h:href="#原" x="1"/></svg>』
-　　于「四」
-　　于「一」
+　　于「宽」曰「四」
+　　于「高」曰「一」
 也。
 
 「链接空间像素」者「画谱」之「图像像素」于「链接空间图」也。

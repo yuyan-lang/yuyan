@@ -12,7 +12,7 @@
 寻「画谱」之书。
 寻「装潢」之书。
 
-「源图」者「渲染白描」于『<svg><rect width="1" height="1" fill="red"/></svg>』于「二」于「一」也。
+「源图」者「渲染白描」于『<svg><rect width="1" height="1" fill="red"/></svg>』于「宽」曰「二」于「高」曰「一」也。
 
 「定义」者
 　「析」于『<filter color-interpolation-filters="sRGB"><feOffset dx="1" result="偏"/><feColorMatrix in="SourceGraphic" result="改" values="0 0 1 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 1 0"/><feComposite in="SourceAlpha" in2="偏" operator="over"/></filter>』
@@ -54,7 +54,7 @@
 否则
 　「告祸」于『滤镜两轴高斯参数绑定错误』。
 「书」于『独立滤镜输入结果高斯链测试通过』。
-「灰源」者「渲染白描」于『<svg><rect width="1" height="1" fill="#808080"/></svg>』于「一」于「一」也。
+「灰源」者「渲染白描」于『<svg><rect width="1" height="1" fill="#808080"/></svg>』于「宽」曰「一」于「高」曰「一」也。
 
 「原语色定义」者
 　「析」于『<filter><feColorMatrix color-interpolation-filters="sRGB" values="0.5 0 0 0 0 0 0.5 0 0 0 0 0 0.5 0 0 0 0 0 1 0" result="半"/><feOffset in="半"/></filter>』
@@ -81,7 +81,7 @@
 　「元」
 否则
 　「告祸」于『feFlood泛色原语错误』。
-「青图」者「渲染白描」于『<svg><rect width="2" height="1" fill="#00ffff"/></svg>』于「二」于「一」也。
+「青图」者「渲染白描」于『<svg><rect width="2" height="1" fill="#00ffff"/></svg>』于「宽」曰「二」于「高」曰「一」也。
 
 「引图图」者
 　「行滤镜定义」于（「析」于『<filter color-interpolation-filters="sRGB"><feImage href="#甲"/></filter>』）于「源图」于（得「请求」又得「域」而「青图」）
@@ -121,8 +121,8 @@
 　「行变换区域滤镜」
 　　于（「析」于『<filter color-interpolation-filters="sRGB"><feImage href="#甲"/></filter>』）
 　　于「源图」
-　　于（「零点零」与「零点零」与「二点零」与「一点零」）
-　　于（「零点零」与「零点零」与「二点零」与「一点零」）
+　　于「界」曰（「零点零」与「零点零」与「二点零」与「一点零」）
+　　于「视口」曰（「零点零」与「零点零」与「二点零」与「一点零」）
 　　于「恒等矩阵」
 　　于（得「请求」又得「域」而「青图」）
 也。
@@ -133,8 +133,8 @@
 「页图」者
 　「渲染白描」
 　　于『<svg><defs><rect id="甲" width="1" height="1" fill="#00ffff"/><filter id="滤" filterUnits="userSpaceOnUse" x="0" y="0" width="2" height="1" color-interpolation-filters="sRGB"><feImage xlink:href="#甲"/></filter></defs><rect width="2" height="1" fill="red" filter="url(#滤)"/></svg>』
-　　于「二」
-　　于「一」
+　　于「宽」曰「二」
+　　于「高」曰「一」
 也。
 
 「页像素」者「画谱」之「图像像素」于「页图」也。
@@ -165,8 +165,8 @@
 「负域页」者
 　「渲染白描」
 　　于『<svg width="200" height="200"><defs><linearGradient id="渐" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="white"/><stop offset="1" stop-color="blue"/></linearGradient><filter primitiveUnits="objectBoundingBox" filterUnits="objectBoundingBox" id="滤"><feTile/></filter></defs><rect x="10" y="10" width="200" height="200" style="fill:url(#渐); filter:url(#滤)"/></svg>』
-　　于「二零零」
-　　于「二零零」
+　　于「宽」曰「二零零」
+　　于「高」曰「二零零」
 也。
 
 「负域像素」者「画谱」之「图像像素」于「负域页」也。

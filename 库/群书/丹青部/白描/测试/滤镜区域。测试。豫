@@ -8,7 +8,7 @@
 寻观「白描」之「滤镜区域」之书。
 寻「画谱」之书。
 
-「源」者「渲染白描」于『<svg><rect width="4" height="1" fill="red"/></svg>』于「四」于「一」也。
+「源」者「渲染白描」于『<svg><rect width="4" height="1" fill="red"/></svg>』于「宽」曰「四」于「高」曰「一」也。
 
 「定义」者
 　「析」于『<filter x="0" y="0" width="0.5" height="1" primitiveUnits="objectBoundingBox" color-interpolation-filters="sRGB"><feOffset dx="0.25"/></filter>』
@@ -18,8 +18,8 @@
 　「行区域滤镜」
 　　于「定义」
 　　于「源」
-　　于（「零点零」与「零点零」与「四点零」与「一点零」）
-　　于（「零点零」与「零点零」与「四点零」与「一点零」）
+　　于「界」曰（「零点零」与「零点零」与「四点零」与「一点零」）
+　　于「视口」曰（「零点零」与「零点零」与「四点零」与「一点零」）
 　　于（得「请求」又得「域」而「空白描」于「四」于「一」）
 也。
 
@@ -35,8 +35,8 @@
 「主图」者
 　「渲染白描」
 　　于『<svg><defs><filter id="滤" filterUnits="userSpaceOnUse" x="0" y="0" width="4" height="1" color-interpolation-filters="sRGB"><feOffset dx="1"/></filter></defs><rect width="1" height="1" fill="red" filter="url(#滤)"/></svg>』
-　　于「四」
-　　于「一」
+　　于「宽」曰「四」
+　　于「高」曰「一」
 也。
 
 「主像素」者「画谱」之「图像像素」于「主图」也。
@@ -50,8 +50,8 @@
 　「行区域滤镜」
 　　于「子域定义」
 　　于「源」
-　　于（「零点零」与「零点零」与「四点零」与「一点零」）
-　　于（「零点零」与「零点零」与「四点零」与「一点零」）
+　　于「界」曰（「零点零」与「零点零」与「四点零」与「一点零」）
+　　于「视口」曰（「零点零」与「零点零」与「四点零」与「一点零」）
 　　于（得「请求」又得「域」而「空白描」于「四」于「一」）
 也。
 
@@ -64,8 +64,8 @@
 「缩图」者
 　「渲染白描」
 　　于『<svg><defs><filter id="滤" filterUnits="userSpaceOnUse" x="0" y="0" width="2" height="1" color-interpolation-filters="sRGB"><feOffset dx="1"/></filter></defs><g transform="scale(2)"><rect width="1" height="1" fill="red" filter="url(#滤)"/></g></svg>』
-　　于「四」
-　　于「二」
+　　于「宽」曰「四」
+　　于「高」曰「二」
 也。
 
 「缩像素」者「画谱」之「图像像素」于「缩图」也。
@@ -77,8 +77,8 @@
 「旋图」者
 　「渲染白描」
 　　于『<svg><defs><filter id="滤" filterUnits="userSpaceOnUse" x="0" y="0" width="2" height="1" color-interpolation-filters="sRGB"><feOffset dx="1"/></filter></defs><g transform="translate(3 0) rotate(90)"><rect width="1" height="1" fill="red" filter="url(#滤)"/></g></svg>』
-　　于「四」
-　　于「四」
+　　于「宽」曰「四」
+　　于「高」曰「四」
 也。
 
 「旋像素」者「画谱」之「图像像素」于「旋图」也。
