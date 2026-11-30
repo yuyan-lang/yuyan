@@ -31,25 +31,25 @@
 「乙」乃「列」于「数」也。
 「乙」者「列」【「七」，「八」，「九」，「一零」，「一一」，「一二」，「一三」，「一四」】也。
 
-「右果」者「设截正文」于「最长」于「甲」于「乙」于「阳」于「零」也。
+「右果」者「设截正文」于「最长」于「甲」曰「甲」于「乙」曰「乙」于「阳」于「零」也。
 
 「核验」于『3,4,5』于（「右果」中「零」）。
 「核验」于『7,8,9,10』于（「右果」中「一」）。
-「左果」者「设截正文」于（「结绳析」于『{"max_length":7,"strategy":"LongestFirst","direction":"Left"}』）于「甲」于「乙」于「阳」于「零」也。
+「左果」者「设截正文」于（「结绳析」于『{"max_length":7,"strategy":"LongestFirst","direction":"Left"}』）于「甲」曰「甲」于「乙」曰「乙」于「阳」于「零」也。
 
 「核验」于『4,5,6』于（「左果」中「零」）。
 「核验」于『11,12,13,14』于（「左果」中「一」）。
-「首果」者「设截正文」于（「结绳析」于『{"max_length":10,"strategy":"OnlyFirst"}』）于「甲」于「乙」于「阳」于「零」也。
+「首果」者「设截正文」于（「结绳析」于『{"max_length":10,"strategy":"OnlyFirst"}』）于「甲」曰「甲」于「乙」曰「乙」于「阳」于「零」也。
 
 「核验」于『3,4』于（「首果」中「零」）。
-「后果」者「设截正文」于（「结绳析」于『{"max_length":10,"strategy":"OnlySecond"}』）于「甲」于「乙」于「阳」于「零」也。
+「后果」者「设截正文」于（「结绳析」于『{"max_length":10,"strategy":"OnlySecond"}』）于「甲」曰「甲」于「乙」曰「乙」于「阳」于「零」也。
 
 「核验」于『7,8,9,10,11,12』于（「后果」中「一」）。
 「配置」者
 　「读配置」于『{"model":{"type":"WordLevel","unk_token":"<unk>","vocab":{"a":0,"b":1,"c":2,"d":3,"e":4,"<unk>":5,"[CLS]":6,"[SEP]":7}},"pre_tokenizer":{"type":"WhitespaceSplit"},"post_processor":{"type":"BertProcessing","cls":["[CLS]",6],"sep":["[SEP]",7]},"truncation":{"max_length":6,"strategy":"LongestFirst","stride":0},"padding":{"strategy":{"Fixed":7},"direction":"Left","pad_to_multiple_of":8,"pad_id":9,"pad_type_id":9,"pad_token":"[PAD]"}}』
 也。
 
-「成对」者「依设成对分词」于「配置」于『a b c』于『d e』于「阳」也。
+「成对」者「依设成对分词」于「配置」于「甲」曰『a b c』于「乙」曰『d e』于「阳」也。
 
 「核验」于『9,9,6,0,1,7,3,7』于（「成对」中「零」）。
 「核验」于『9,9,0,0,0,0,1,1』于（「成对」中「一」）。
