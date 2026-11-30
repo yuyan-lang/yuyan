@@ -9,8 +9,8 @@
 「图」者
 　「渲染白描」
 　　于『<svg><defs><pattern id="纹" width="0.5" height="1"><rect width="1" height="2" fill="green"/></pattern></defs><rect width="4" height="2" fill="url(#纹)"/></svg>』
-　　于「四」
-　　于「二」
+　　于「宽」曰「四」
+　　于「高」曰「二」
 也。
 
 「像素」者「画谱」之「图像像素」于「图」也。
@@ -26,8 +26,8 @@
 「变图」者
 　「渲染白描」
 　　于『<svg><defs><pattern id="纹" patternUnits="userSpaceOnUse" width="2" height="2" patternTransform="translate(1 0)"><rect width="1" height="2" fill="green"/></pattern></defs><rect width="4" height="2" fill="url(#纹)"/></svg>』
-　　于「四」
-　　于「二」
+　　于「宽」曰「四」
+　　于「高」曰「二」
 也。
 
 「变像素」者「画谱」之「图像像素」于「变图」也。
@@ -40,8 +40,8 @@
 「承图」者
 　「渲染白描」
 　　于『<svg><defs><pattern id="原" patternUnits="userSpaceOnUse" width="2" height="2" viewBox="0 0 4 4"><rect width="2" height="4" fill="green"/></pattern><pattern id="承" href="#原" patternTransform="translate(1 0)"/></defs><rect width="4" height="2" fill="url(#承)"/></svg>』
-　　于「四」
-　　于「二」
+　　于「宽」曰「四」
+　　于「高」曰「二」
 也。
 
 「承像素」者「画谱」之「图像像素」于「承图」也。
@@ -53,8 +53,8 @@
 「环图」者
 　「渲染白描」
 　　于『<svg><defs><pattern id="纹" patternUnits="userSpaceOnUse" width="2" height="2"><rect width="2" height="2" fill="url(#纹)"/></pattern></defs><rect width="4" height="2" fill="url(#纹)"/></svg>』
-　　于「四」
-　　于「二」
+　　于「宽」曰「四」
+　　于「高」曰「二」
 也。
 
 「环像素」者「画谱」之「图像像素」于「环图」也。
