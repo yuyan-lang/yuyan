@@ -262,13 +262,13 @@
 　　「零」
 也。
 
-「：汉语：通称描状旗（file status flags，2026-11-30）：F_GETFL 与 /proc/self/fdinfo 的 flags：eventfd、timerfd、epoll（种类十至十二）同林纳的匿名节点，是 O_RDWR 加 O_NONBLOCK（描述符项 +4 里 eventfd 另记着信号量式的内部位，不外露）；别的取 +4 记的打开标志，去掉只在打开时起作用的 O_CREAT、O_EXCL、O_NOCTTY、O_TRUNC 与 O_CLOEXEC（执行时关闭是描述符旗，归 F_GETFD），再并上 O_LARGEFILE（「描大文件旗」）。原先 F_GETFL 把 O_CLOEXEC 也答出来，eventfd 答 0 而林纳答 2。
+「：汉语：通称描状旗（file status flags，2026-11-30）：F_GETFL 与 /proc/self/fdinfo 的 flags：eventfd、timerfd、epoll（种类十至十二）与 signalfd（二十二）同林纳的匿名节点，是 O_RDWR 加 O_NONBLOCK（描述符项 +4 里 eventfd 另记着信号量式的内部位，不外露）；别的取 +4 记的打开标志，去掉只在打开时起作用的 O_CREAT、O_EXCL、O_NOCTTY、O_TRUNC 与 O_CLOEXEC（执行时关闭是描述符旗，归 F_GETFD），再并上 O_LARGEFILE（「描大文件旗」）。原先 F_GETFL 把 O_CLOEXEC 也答出来，eventfd 答 0 而林纳答 2。
 　　文言：描状旗：事件诸描为读书并非阻；余取所记之开旗，去惟开时有用者与执关，并大文件旗。：」
 「描状旗」乃化「整数」为「整数」者也。
 「描状旗」者得「描」而
 　令「种」为「表描种」于「描」而
 　令「记」为「取四」于（「长立」于（（「描述符表址」加（「描」乘「描述符项长」））加「四」））而
-　若（「种」大于「九」）且（「种」小于「一三」）则
+　若（（「种」大于「九」）且（「种」小于「一三」））或（「种」等于「种信号描」）则
 　　「兼爻」于「二」于（「交爻」于「记」于「二零四八」）
 　否则
 　　「兼爻」于（「交爻」于「记」于（「错卦」于「五二五二四八」））于（「描大文件旗」于「描」）
@@ -1233,6 +1233,11 @@ tmpfs /dev/shm tmpfs rw 0 0
 　　　　　或有「六」则「静态文」于『/dev/null』
 　　　　　或有「七」则「静态文」于『/dev/zero』
 　　　　　或有「八」则「静态文」于『/dev/urandom』
+　　　　　或有「一零」则「静态文」于『anon_inode:[eventfd]』
+　　　　　或有「一一」则「静态文」于『anon_inode:[timerfd]』
+　　　　　或有「一二」则「静态文」于『anon_inode:[eventpoll]』
+　　　　　或有「二二」则「静态文」于『anon_inode:[signalfd]』
+　　　　　或有「二三」则「静态文」于『anon_inode:inotify』
 　　　　　或有得「其他」则「零」而
 　　　若「串」不等于「零」则
 　　　　令「串长」为「串长」于（「长立」于「串」）于「六四」而
