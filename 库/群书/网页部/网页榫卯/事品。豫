@@ -25,13 +25,7 @@
 也。
 
 「修饰项」乃（「列」于（「文」合「文」合「文」））也。
-「修饰项」者「列」
-　【『ctrlKey』与『爻』与『』
-　，『shiftKey』与『爻』与『』
-　，『altKey』与『爻』与『』
-　，『metaKey』与『爻』与『』
-　】
-也。
+「修饰项」者「列」【『ctrlKey』与『爻』与『』，『shiftKey』与『爻』与『』，『altKey』与『爻』与『』，『metaKey』与『爻』与『』】也。
 
 「事接口籍」乃化「有」为（「列」于「事接口」）者也。
 「事接口籍」者得「无」而
@@ -40,118 +34,130 @@
 　　　属（化「文」又化「文」又化（「列」于（「文」合「文」合「文」））为「事接口」）
 　　）而
 　「列」
-　　【「立」于『CustomEvent』于『Event』于（「列」【『detail』与『值』与『null』】）
-　　，「立」于『UIEvent』于『Event』于（「列」【『view』与『窗』与『null』，『detail』与『长』与『0』】）
-　　，「立」于『FocusEvent』于『UIEvent』于（「列」【『relatedTarget』与『鹄』与『null』】）
-　　，「立」于『MouseEvent』于『UIEvent』于（「接列」以（「文」合「文」合「文」）
-　　　于（「列」【『screenX』与『实』与『0』，『screenY』与『实』与『0』，『clientX』与『实』与『0』，『clientY』与『实』与『0』】）
+　【「立」于『CustomEvent』于『Event』于（「列」【『detail』与『值』与『null』】）
+　，「立」于『UIEvent』于『Event』于（「列」【『view』与『窗』与『null』，『detail』与『长』与『0』】）
+　，「立」于『FocusEvent』于『UIEvent』于（「列」【『relatedTarget』与『鹄』与『null』】）
+　，「立」
+　　　于『MouseEvent』
+　　　于『UIEvent』
 　　　于（「接列」以（「文」合「文」合「文」）
-　　　　于「修饰项」
-　　　　于（「列」
-　　　　　【『button』与『短』与『0』
-　　　　　，『buttons』与『无短』与『0』
-　　　　　，『relatedTarget』与『鹄』与『null』
-　　　　　，『movementX』与『实』与『0』
-　　　　　，『movementY』与『实』与『0』
-　　　　　】）））
-　　，「立」于『WheelEvent』于『MouseEvent』于（「列」
-　　　【『deltaX』与『实』与『0』
-　　　，『deltaY』与『实』与『0』
-　　　，『deltaZ』与『实』与『0』
-　　　，『deltaMode』与『无长』与『0』
-　　　】）
-　　，「立」于『DragEvent』于『MouseEvent』于（「列」【『dataTransfer』与『值』与『null』】）
-　　，「立」于『PointerEvent』于『MouseEvent』于（「列」
-　　　【『pointerId』与『长』与『0』
-　　　，『width』与『实』与『1』
-　　　，『height』与『实』与『1』
-　　　，『pressure』与『实』与『0』
-　　　，『tangentialPressure』与『实』与『0』
-　　　，『tiltX』与『长』与『0』
-　　　，『tiltY』与『长』与『0』
-　　　，『twist』与『长』与『0』
-　　　，『altitudeAngle』与『实』与『1.5707963267948966』
-　　　，『azimuthAngle』与『实』与『0』
-　　　，『pointerType』与『文』与『』
-　　　，『isPrimary』与『爻』与『』
-　　　，『persistentDeviceId』与『长』与『0』
-　　　】）
-　　，「立」于『InputEvent』于『UIEvent』于（「列」
-　　　【『data』与『文空』与『null』
-　　　，『isComposing』与『爻』与『』
-　　　，『inputType』与『文』与『』
-　　　，『dataTransfer』与『值』与『null』
-　　　】）
-　　，「立」于『KeyboardEvent』于『UIEvent』于（「接列」以（「文」合「文」合「文」）
-　　　于（「列」【『key』与『文』与『』，『code』与『文』与『』，『location』与『无长』与『0』】）
+　　　　于（「列」【『screenX』与『实』与『0』，『screenY』与『实』与『0』，『clientX』与『实』与『0』，『clientY』与『实』与『0』】）
+　　　　于（「接列」以（「文」合「文」合「文」）
+　　　　　于「修饰项」
+　　　　　于（「列」
+　　　　　　【『button』与『短』与『0』
+　　　　　　，『buttons』与『无短』与『0』
+　　　　　　，『relatedTarget』与『鹄』与『null』
+　　　　　　，『movementX』与『实』与『0』
+　　　　　　，『movementY』与『实』与『0』
+　　　　　　】）））
+　，「立」
+　　　于『WheelEvent』
+　　　于『MouseEvent』
+　　　于（「列」【『deltaX』与『实』与『0』，『deltaY』与『实』与『0』，『deltaZ』与『实』与『0』，『deltaMode』与『无长』与『0』】）
+　，「立」于『DragEvent』于『MouseEvent』于（「列」【『dataTransfer』与『值』与『null』】）
+　，「立」
+　　　于『PointerEvent』
+　　　于『MouseEvent』
+　　　于（「列」
+　　　　【『pointerId』与『长』与『0』
+　　　　，『width』与『实』与『1』
+　　　　，『height』与『实』与『1』
+　　　　，『pressure』与『实』与『0』
+　　　　，『tangentialPressure』与『实』与『0』
+　　　　，『tiltX』与『长』与『0』
+　　　　，『tiltY』与『长』与『0』
+　　　　，『twist』与『长』与『0』
+　　　　，『altitudeAngle』与『实』与『1.5707963267948966』
+　　　　，『azimuthAngle』与『实』与『0』
+　　　　，『pointerType』与『文』与『』
+　　　　，『isPrimary』与『爻』与『』
+　　　　，『persistentDeviceId』与『长』与『0』
+　　　　】）
+　，「立」
+　　　于『InputEvent』
+　　　于『UIEvent』
+　　　于（「列」【『data』与『文空』与『null』，『isComposing』与『爻』与『』，『inputType』与『文』与『』，『dataTransfer』与『值』与『null』】）
+　，「立」
+　　　于『KeyboardEvent』
+　　　于『UIEvent』
 　　　于（「接列」以（「文」合「文」合「文」）
-　　　　于「修饰项」
-　　　　于（「列」
-　　　　　【『repeat』与『爻』与『』
-　　　　　，『isComposing』与『爻』与『』
-　　　　　，『charCode』与『无长』与『0』
-　　　　　，『keyCode』与『无长』与『0』
-　　　　　】）））
-　　，「立」于『CompositionEvent』于『UIEvent』于（「列」【『data』与『文』与『』】）
-　　，「立」于『TextEvent』于『UIEvent』于（「列」【『data』与『文』与『』】）
-　　，「立」于『TouchEvent』于『UIEvent』于（「接列」以（「文」合「文」合「文」）
-　　　于（「列」【『touches』与『列』与『』，『targetTouches』与『列』与『』，『changedTouches』与『列』与『』】）
-　　　于「修饰项」）
-　　，「立」于『MessageEvent』于『Event』于（「列」
-　　　【『data』与『值』与『null』
-　　　，『origin』与『文』与『』
-　　　，『lastEventId』与『文』与『』
-　　　，『source』与『值』与『null』
-　　　，『ports』与『列』与『』
-　　　】）
-　　，「立」于『ErrorEvent』于『Event』于（「列」
-　　　【『message』与『文』与『』
-　　　，『filename』与『文』与『』
-　　　，『lineno』与『无长』与『0』
-　　　，『colno』与『无长』与『0』
-　　　，『error』与『值』与『undefined』
-　　　】）
-　　，「立」于『PromiseRejectionEvent』于『Event』于（「列」【『promise』与『值』与『undefined』，『reason』与『值』与『undefined』】）
-　　，「立」于『HashChangeEvent』于『Event』于（「列」【『oldURL』与『文』与『』，『newURL』与『文』与『』】）
-　　，「立」于『PopStateEvent』于『Event』于（「列」【『state』与『值』与『null』，『hasUAVisualTransition』与『爻』与『』】）
-　　，「立」于『PageTransitionEvent』于『Event』于（「列」【『persisted』与『爻』与『』】）
-　　，「立」于『StorageEvent』于『Event』于（「列」
-　　　【『key』与『文空』与『null』
-　　　，『oldValue』与『文空』与『null』
-　　　，『newValue』与『文空』与『null』
-　　　，『url』与『文』与『』
-　　　，『storageArea』与『值』与『null』
-　　　】）
-　　，「立」于『ProgressEvent』于『Event』于（「列」【『lengthComputable』与『爻』与『』，『loaded』与『实』与『0』，『total』与『实』与『0』】）
-　　，「立」于『BeforeUnloadEvent』于『Event』于（「罄」以（「文」合「文」合「文」））
-　　，「立」于『AnimationEvent』于『Event』于（「列」【『animationName』与『文』与『』，『elapsedTime』与『实』与『0』，『pseudoElement』与『文』与『』】）
-　　，「立」于『TransitionEvent』于『Event』于（「列」【『propertyName』与『文』与『』，『elapsedTime』与『实』与『0』，『pseudoElement』与『文』与『』】）
-　　，「立」于『ClipboardEvent』于『Event』于（「列」【『clipboardData』与『值』与『null』】）
-　　，「立」于『SubmitEvent』于『Event』于（「列」【『submitter』与『值』与『null』】）
-　　，「立」于『FormDataEvent』于『Event』于（「列」【『formData』与『值』与『null』】）
-　　，「立」于『ToggleEvent』于『Event』于（「列」【『oldState』与『文』与『』，『newState』与『文』与『』，『source』与『值』与『null』】）
-　　，「立」于『CommandEvent』于『Event』于（「列」【『source』与『值』与『null』，『command』与『文』与『』】）
-　　，「立」于『CloseEvent』于『Event』于（「列」【『wasClean』与『爻』与『』，『code』与『无短』与『0』，『reason』与『文』与『』】）
-　　，「立」于『TrackEvent』于『Event』于（「列」【『track』与『值』与『null』】）
-　　，「立」于『MediaQueryListEvent』于『Event』于（「列」【『media』与『文』与『』，『matches』与『爻』与『』】）
-　　，「立」于『ContentVisibilityAutoStateChangeEvent』于『Event』于（「列」【『skipped』与『爻』与『』】）
-　　，「立」于『DeviceMotionEvent』于『Event』于（「罄」以（「文」合「文」合「文」））
-　　，「立」于『DeviceOrientationEvent』于『Event』于（「列」【『alpha』与『值』与『null』，『beta』与『值』与『null』，『gamma』与『值』与『null』，『absolute』与『爻』与『』】）
-　　，「立」于『SecurityPolicyViolationEvent』于『Event』于（「列」
-　　　【『documentURI』与『文』与『』
-　　　，『referrer』与『文』与『』
-　　　，『blockedURI』与『文』与『』
-　　　，『violatedDirective』与『文』与『』
-　　　，『effectiveDirective』与『文』与『』
-　　　，『originalPolicy』与『文』与『』
-　　　，『sourceFile』与『文』与『』
-　　　，『sample』与『文』与『』
-　　　，『disposition』与『文』与『enforce』
-　　　，『statusCode』与『无短』与『0』
-　　　，『lineNumber』与『无长』与『0』
-　　　，『columnNumber』与『无长』与『0』
-　　　】）
-　　】
+　　　　于（「列」【『key』与『文』与『』，『code』与『文』与『』，『location』与『无长』与『0』】）
+　　　　于（「接列」以（「文」合「文」合「文」）
+　　　　　于「修饰项」
+　　　　　于（「列」【『repeat』与『爻』与『』，『isComposing』与『爻』与『』，『charCode』与『无长』与『0』，『keyCode』与『无长』与『0』】）））
+　，「立」于『CompositionEvent』于『UIEvent』于（「列」【『data』与『文』与『』】）
+　，「立」于『TextEvent』于『UIEvent』于（「列」【『data』与『文』与『』】）
+　，「立」
+　　　于『TouchEvent』
+　　　于『UIEvent』
+　　　于（「接列」以（「文」合「文」合「文」）
+　　　　于（「列」【『touches』与『列』与『』，『targetTouches』与『列』与『』，『changedTouches』与『列』与『』】）
+　　　　于「修饰项」）
+　，「立」
+　　　于『MessageEvent』
+　　　于『Event』
+　　　于（「列」【『data』与『值』与『null』，『origin』与『文』与『』，『lastEventId』与『文』与『』，『source』与『值』与『null』，『ports』与『列』与『』】）
+　，「立」
+　　　于『ErrorEvent』
+　　　于『Event』
+　　　于（「列」
+　　　　【『message』与『文』与『』
+　　　　，『filename』与『文』与『』
+　　　　，『lineno』与『无长』与『0』
+　　　　，『colno』与『无长』与『0』
+　　　　，『error』与『值』与『undefined』
+　　　　】）
+　，「立」于『PromiseRejectionEvent』于『Event』于（「列」【『promise』与『值』与『undefined』，『reason』与『值』与『undefined』】）
+　，「立」于『HashChangeEvent』于『Event』于（「列」【『oldURL』与『文』与『』，『newURL』与『文』与『』】）
+　，「立」于『PopStateEvent』于『Event』于（「列」【『state』与『值』与『null』，『hasUAVisualTransition』与『爻』与『』】）
+　，「立」于『PageTransitionEvent』于『Event』于（「列」【『persisted』与『爻』与『』】）
+　，「立」
+　　　于『StorageEvent』
+　　　于『Event』
+　　　于（「列」
+　　　　【『key』与『文空』与『null』
+　　　　，『oldValue』与『文空』与『null』
+　　　　，『newValue』与『文空』与『null』
+　　　　，『url』与『文』与『』
+　　　　，『storageArea』与『值』与『null』
+　　　　】）
+　，「立」于『ProgressEvent』于『Event』于（「列」【『lengthComputable』与『爻』与『』，『loaded』与『实』与『0』，『total』与『实』与『0』】）
+　，「立」于『BeforeUnloadEvent』于『Event』于（「罄」以（「文」合「文」合「文」））
+　，「立」于『AnimationEvent』于『Event』于（「列」【『animationName』与『文』与『』，『elapsedTime』与『实』与『0』，『pseudoElement』与『文』与『』】）
+　，「立」于『TransitionEvent』于『Event』于（「列」【『propertyName』与『文』与『』，『elapsedTime』与『实』与『0』，『pseudoElement』与『文』与『』】）
+　，「立」于『ClipboardEvent』于『Event』于（「列」【『clipboardData』与『值』与『null』】）
+　，「立」于『SubmitEvent』于『Event』于（「列」【『submitter』与『值』与『null』】）
+　，「立」于『FormDataEvent』于『Event』于（「列」【『formData』与『值』与『null』】）
+　，「立」于『ToggleEvent』于『Event』于（「列」【『oldState』与『文』与『』，『newState』与『文』与『』，『source』与『值』与『null』】）
+　，「立」于『CommandEvent』于『Event』于（「列」【『source』与『值』与『null』，『command』与『文』与『』】）
+　，「立」于『CloseEvent』于『Event』于（「列」【『wasClean』与『爻』与『』，『code』与『无短』与『0』，『reason』与『文』与『』】）
+　，「立」于『TrackEvent』于『Event』于（「列」【『track』与『值』与『null』】）
+　，「立」于『MediaQueryListEvent』于『Event』于（「列」【『media』与『文』与『』，『matches』与『爻』与『』】）
+　，「立」于『ContentVisibilityAutoStateChangeEvent』于『Event』于（「列」【『skipped』与『爻』与『』】）
+　，「立」于『DeviceMotionEvent』于『Event』于（「罄」以（「文」合「文」合「文」））
+　，「立」
+　　　于『DeviceOrientationEvent』
+　　　于『Event』
+　　　于（「列」【『alpha』与『值』与『null』，『beta』与『值』与『null』，『gamma』与『值』与『null』，『absolute』与『爻』与『』】）
+　，「立」
+　　　于『SecurityPolicyViolationEvent』
+　　　于『Event』
+　　　于（「列」
+　　　　【『documentURI』与『文』与『』
+　　　　，『referrer』与『文』与『』
+　　　　，『blockedURI』与『文』与『』
+　　　　，『violatedDirective』与『文』与『』
+　　　　，『effectiveDirective』与『文』与『』
+　　　　，『originalPolicy』与『文』与『』
+　　　　，『sourceFile』与『文』与『』
+　　　　，『sample』与『文』与『』
+　　　　，『disposition』与『文』与『enforce』
+　　　　，『statusCode』与『无短』与『0』
+　　　　，『lineNumber』与『无长』与『0』
+　　　　，『columnNumber』与『无长』与『0』
+　　　　】）
+　】
 也。
 
 「寻事接口」乃化「文」为（「或可有」于「事接口」）者也。
@@ -173,7 +179,9 @@
 「：汉语：物号 → 事件记录匣；物号 → 初始化得的属性值；未初始化的事件（createEvent 造而未 init 的）。
 　　文言：物号至事之匣；物号至初典所授之值；未初之事（createEvent 所造而未 init 者）。：」
 「事格籍」者「置匣」以（「或可有」于（「号表」于（「匣」于「事件对象」）））于「可无」也。
+
 「事值籍」者「置匣」以（「或可有」于（「号表」于（「匣」于（「簿」于「急就值」））））于「可无」也。
+
 「事未初籍」者「置匣」以（「或可有」于（「号表」于「爻」））于「可无」也。
 
 「事格表」乃化「有」为（「号表」于（「匣」于「事件对象」））者也。
@@ -192,7 +200,10 @@
 　　或有（「可有」于得「表」）则「表」
 　　或有「可无」则
 　　　令「表」为（「号表新」以（「匣」于（「簿」于「急就值」））于「元」）而
-　　　令「」为「写匣」以（「或可有」于（「号表」于（「匣」于（「簿」于「急就值」））））于「事值籍」于（「可有」以（「号表」于（「匣」于（「簿」于「急就值」）））于「表」）而
+　　　令「」为
+　　　　「写匣」以（「或可有」于（「号表」于（「匣」于（「簿」于「急就值」））））
+　　　　　于「事值籍」
+　　　　　于（「可有」以（「号表」于（「匣」于（「簿」于「急就值」）））于「表」）而
 　　　「表」
 也。
 
@@ -243,9 +254,7 @@
 　令「」为「写匣」以（「或可有」于「急就值」）于（「事」中「物」）于（「可有」以「急就值」于「物」）而
 　令「」为「号表入」以（「匣」于「事件对象」）于（「事格表」于「元」）于（「物号」于「物」）于（「置匣」以「事件对象」于「事」）而
 　令「」为
-　　「急就定义属」
-　　　于「物」
-　　　于（（「急就文字自串」于『isTrusted』）与（「急就布尔」于（「读匣」以「爻」于（「事」中「可信」）））与「阴」与「阳」与「阴」）而
+　　「急就定义属」于「物」于（（「急就文字自串」于『isTrusted』）与（「急就布尔」于（「读匣」以「爻」于（「事」中「可信」）））与「阴」与「阳」与「阴」）而
 　「元」
 也。
 
@@ -384,20 +393,8 @@
 　　或有『无短』则「品回数」于（「品无符短」于「值」）
 　　或有『无长』则「品回数」于（「品无符」于「值」）
 　　或有『实』则「急就数值」于（「品实」于「值」）
-　　或有『窗』则
-　　　若「品空否」于「值」则
-　　　　「急就空值」
-　　　否则若「急就值为物」于「值」则
-　　　　「值」
-　　　否则
-　　　　「告祸」以「急就值」于『TypeError：view 须是 Window。』
-　　或有『鹄』则
-　　　若「品空否」于「值」则
-　　　　「急就空值」
-　　　否则若「急就值为物」于「值」则
-　　　　「值」
-　　　否则
-　　　　「告祸」以「急就值」于『TypeError：须是 EventTarget。』
+　　或有『窗』则若「品空否」于「值」则「急就空值」否则若「急就值为物」于「值」则「值」否则「告祸」以「急就值」于『TypeError：view 须是 Window。』
+　　或有『鹄』则若「品空否」于「值」则「急就空值」否则若「急就值为物」于「值」则「值」否则「告祸」以「急就值」于『TypeError：须是 EventTarget。』
 　　或有『列』则「急就列自值列」于（「急就迭代值列」于「值」）
 　　或有得「其他」则「值」
 也。
@@ -434,13 +431,17 @@
 
 「：汉语：给事件物记一个属性值（浏览器侧给对象类的值也用它：dataTransfer、relatedTarget、state 等）。
 　　文言：于事物录一属之值（浏览器侧与物类之值亦用之）。：」
-「事值置」乃化「急就值」又化「名」曰「文」又化「值」曰「急就值」为「有」者也。
-「事值置」者得「物」又得「名」曰「名」又得「值」曰「值」而
+「事值置」乃化「物」曰「急就值」又化「名」曰「文」又化「值」曰「急就值」为「有」者也。
+「事值置」者得「物」曰「物」又得「名」曰「名」又得「值」曰「值」而
 　令「表」为「事值表」于「元」而
 　令「号」为「物号」于「物」而
 　鉴「号表寻」以（「匣」于（「簿」于「急就值」））于「表」于「号」而
 　　或有（「可有」于得「格」）则「写匣」以（「簿」于「急就值」）于「格」于（「簿入」以「急就值」于（「读匣」以（「簿」于「急就值」）于「格」）于「名」于「值」）
-　　或有「可无」则「号表入」以（「匣」于（「簿」于「急就值」））于「表」于「号」于（「置匣」以（「簿」于「急就值」）于（「簿入」以「急就值」于（「空簿」以「急就值」）于「名」于「值」））
+　　或有「可无」则
+　　　「号表入」以（「匣」于（「簿」于「急就值」））
+　　　　于「表」
+　　　　于「号」
+　　　　于（「置匣」以（「簿」于「急就值」）于（「簿入」以「急就值」于（「空簿」以「急就值」）于「名」于「值」））
 也。
 
 「：汉语：对象类属性的补取（浏览器造的事件）：relatedTarget、view、state、error 等，由榫卯各篇登记。
@@ -462,9 +463,12 @@
 　　　　　　鉴（「读匣」于「事补取」）于「事」于「名」而
 　　　　　　　或有（「可有」于得「值」）则「值」
 　　　　　　　或有「可无」则
-　　　　　　　　若（「文同」于「名」于『view』）且（「读匣」以「爻」于（「事」中「可信」））则（（「今系」于「元」）中「全局」）否则「事缺值」于「类」曰「类」于「缺」曰「缺」
+　　　　　　　　若（「文同」于「名」于『view』）且（「读匣」以「爻」于（「事」中「可信」））则
+　　　　　　　　　（（「今系」于「元」）中「全局」）
+　　　　　　　　否则
+　　　　　　　　　「事缺值」于「类」曰「类」于「缺」曰「缺」
 　　　　　）
-　　　　）
+　　　）
 也。
 
 「：汉语：初始化：把字典里有的项换算好记下；relatedTarget 另记进事件记录。
@@ -476,7 +480,7 @@
 　　　令「名」为「项」中「零」而
 　　　令「原值」为「品典」于「典」于「名」而
 　　　若「品缺否」于「原值」则
-　　　　若「文同」于（「项」中「一」）于『列』则「事值置」于「物」于「名」曰「名」于「值」曰（「急就列自值列」于（「罄」以「急就值」））否则「元」
+　　　　若「文同」于（「项」中「一」）于『列』则「事值置」于「物」曰「物」于「名」曰「名」于「值」曰（「急就列自值列」于（「罄」以「急就值」））否则「元」
 　　　否则
 　　　　令「值」为「事换值」于「类」曰（「项」中「一」）于「原值」而
 　　　　若「文同」于「名」于『relatedTarget』则
@@ -484,7 +488,7 @@
 　　　　　令「」为「写匣」以（「或可有」于「事件目标」）于（「事」中「原相关」）于「目或」而
 　　　　　「写匣」以（「或可有」于「事件目标」）于（「事」中「相关目标」）于「目或」
 　　　　否则
-　　　　　「事值置」于「物」于「名」曰「名」于「值」曰「值」
+　　　　　「事值置」于「物」曰「物」于「名」曰「名」于「值」曰「值」
 　　）
 　　于「元」
 　　于「诸项」
@@ -495,9 +499,7 @@
 「修饰初」乃化「物」曰「急就值」又化「典」曰「急就值」为「有」者也。
 「修饰初」者得「物」曰「物」又得「典」曰「典」而
 　「叠」以「文」又以「有」
-　　于（得「名」又得「无」而
-　　　若「品爻」于（「品典」于「典」于「名」）则「事值置」于「物」于「名」曰「名」于「值」曰（「急就布尔」于「阳」）否则「元」
-　　）
+　　于（得「名」又得「无」而若「品爻」于（「品典」于「典」于「名」）则「事值置」于「物」曰「物」于「名」曰「名」于「值」曰（「急就布尔」于「阳」）否则「元」）
 　　于「元」
 　　于（「列」
 　　　【『modifierAltGraph』
@@ -529,8 +531,10 @@
 　令「」为「写匣」以「爻」于（「事」中「可信」）于「阴」而
 　令「」为「记事物」于「事」于「物」而
 　令「」为「事初项」于「物」曰「物」于「事」曰「事」于「典」曰「典」于（「事项链」于「口」）而
-　若「有一」以「文」于（得「名」而「文同」于「名」于「口」）于（「列」【『MouseEvent』，『WheelEvent』，『DragEvent』，『PointerEvent』，『KeyboardEvent』，『TouchEvent』】）则
-　　「修饰初」于「物」曰「物」于「典」曰「典」
+　若「有一」以「文」
+　　于（得「名」而「文同」于「名」于「口」）
+　　于（「列」【『MouseEvent』，『WheelEvent』，『DragEvent』，『PointerEvent』，『KeyboardEvent』，『TouchEvent』】）则
+　　　「修饰初」于「物」曰「物」于「典」曰「典」
 　否则
 　　「元」
 也。
@@ -628,7 +632,10 @@
 　　　　　　　鉴「原或」而
 　　　　　　　　或有「可无」则「阴」
 　　　　　　　　或有（「可有」于得「原」）则
-　　　　　　　　　若「有一」以「急就值」于（得「某」而「急就严格等」于「某」于「原」）于（「读匣」以（「列」于「急就值」）于「事鹄诸原」）则「阳」否则「寻」于（「急就取原型」于「原」）于（「深」加「一」）而
+　　　　　　　　　若「有一」以「急就值」于（得「某」而「急就严格等」于「某」于「原」）于（「读匣」以（「列」于「急就值」）于「事鹄诸原」）则
+　　　　　　　　　　「阳」
+　　　　　　　　　否则
+　　　　　　　　　　「寻」于（「急就取原型」于「原」）于（「深」加「一」）而
 　　　　「寻」于（「急就取原型」于「值」）于「零」
 也。
 
@@ -757,7 +764,10 @@
 　　或有（「可有」于得「表」）则「表」
 　　或有「可无」则
 　　　令「表」为（「号表新」以（「列」于（「文」合（「匣」于「急就值」）））于「元」）而
-　　　令「」为「写匣」以（「或可有」于（「号表」于（「列」于（「文」合（「匣」于「急就值」）））））于「处理器籍」于（「可有」以（「号表」于（「列」于（「文」合（「匣」于「急就值」））））于「表」）而
+　　　令「」为
+　　　　「写匣」以（「或可有」于（「号表」于（「列」于（「文」合（「匣」于「急就值」）））））
+　　　　　于「处理器籍」
+　　　　　于（「可有」以（「号表」于（「列」于（「文」合（「匣」于「急就值」））））于「表」）而
 　　　「表」
 也。
 
@@ -794,7 +804,18 @@
 　　　「急就东道召术」
 　　　　于「函数」曰「处理器」
 　　　　于「接收者」曰「今鹄」
-　　　　于（若「误事」则「列」【「取」于『message』，「取」于『filename』，「取」于『lineno』，「取」于『colno』，「取」于『error』】否则「列」【「物」】）而
+　　　　于（
+　　　　　若「误事」则
+　　　　　　「列」
+　　　　　　【「取」于『message』
+　　　　　　，「取」于『filename』
+　　　　　　，「取」于『lineno』
+　　　　　　，「取」于『colno』
+　　　　　　，「取」于『error』
+　　　　　　】
+　　　　　否则
+　　　　　　「列」【「物」】
+　　　　）而
 　　若「误事」则
 　　　若「急就严格等」于「果」于（「急就布尔」于「阳」）则「阻止常动作」于「事」否则「元」
 　　否则若（「文同」于（「事」中「类型」）于『beforeunload』）且（「文同」于（「事接口名」于「事」）于『BeforeUnloadEvent』）则
@@ -802,7 +823,10 @@
 　　　　「元」
 　　　否则
 　　　　令「」为「阻止常动作」于「事」而
-　　　　若「文同」于（「品文」于（「取」于『returnValue』））于『』则「事值置」于「物」于「名」曰『returnValue』于「值」曰（「品回文」于（「品文」于「果」））否则「元」
+　　　　若「文同」于（「品文」于（「取」于『returnValue』））于『』则
+　　　　　「事值置」于「物」曰「物」于「名」曰『returnValue』于「值」曰（「品回文」于（「品文」于「果」））
+　　　　否则
+　　　　　「元」
 　　否则若「急就严格等」于「果」于（「急就布尔」于「阴」）则
 　　　「阻止常动作」于「事」
 　　否则
@@ -873,13 +897,131 @@
 「：汉语：全局处理器（GlobalEventHandlers）的类型名。
 　　文言：全局处理器之诸类。：」
 「全局处理器类」乃（「列」于「文」）也。
-「全局处理器类」者「列」
-　【『abort』，『auxclick』，『beforeinput』，『beforematch』，『beforetoggle』，『blur』，『cancel』，『canplay』，『canplaythrough』，『change』，『click』，『close』，『command』，『contextlost』，『contextmenu』，『contextrestored』，『copy』，『cuechange』，『cut』，『dblclick』，『drag』，『dragend』，『dragenter』，『dragleave』，『dragover』，『dragstart』，『drop』，『durationchange』，『emptied』，『ended』，『error』，『focus』，『formdata』，『input』，『invalid』，『keydown』，『keypress』，『keyup』，『load』，『loadeddata』，『loadedmetadata』，『loadstart』，『mousedown』，『mouseenter』，『mouseleave』，『mousemove』，『mouseout』，『mouseover』，『mouseup』，『paste』，『pause』，『play』，『playing』，『progress』，『ratechange』，『reset』，『resize』，『scroll』，『scrollend』，『securitypolicyviolation』，『seeked』，『seeking』，『select』，『slotchange』，『stalled』，『submit』，『suspend』，『timeupdate』，『toggle』，『volumechange』，『waiting』，『webkitanimationend』，『webkitanimationiteration』，『webkitanimationstart』，『webkittransitionend』，『wheel』，『animationstart』，『animationiteration』，『animationend』，『animationcancel』，『transitionrun』，『transitionstart』，『transitionend』，『transitioncancel』，『pointerover』，『pointerenter』，『pointerdown』，『pointermove』，『pointerup』，『pointercancel』，『pointerout』，『pointerleave』，『gotpointercapture』，『lostpointercapture』，『selectstart』，『selectionchange』，『fullscreenchange』，『fullscreenerror』】
+「全局处理器类」者
+　「列」
+　【『abort』
+　，『auxclick』
+　，『beforeinput』
+　，『beforematch』
+　，『beforetoggle』
+　，『blur』
+　，『cancel』
+　，『canplay』
+　，『canplaythrough』
+　，『change』
+　，『click』
+　，『close』
+　，『command』
+　，『contextlost』
+　，『contextmenu』
+　，『contextrestored』
+　，『copy』
+　，『cuechange』
+　，『cut』
+　，『dblclick』
+　，『drag』
+　，『dragend』
+　，『dragenter』
+　，『dragleave』
+　，『dragover』
+　，『dragstart』
+　，『drop』
+　，『durationchange』
+　，『emptied』
+　，『ended』
+　，『error』
+　，『focus』
+　，『formdata』
+　，『input』
+　，『invalid』
+　，『keydown』
+　，『keypress』
+　，『keyup』
+　，『load』
+　，『loadeddata』
+　，『loadedmetadata』
+　，『loadstart』
+　，『mousedown』
+　，『mouseenter』
+　，『mouseleave』
+　，『mousemove』
+　，『mouseout』
+　，『mouseover』
+　，『mouseup』
+　，『paste』
+　，『pause』
+　，『play』
+　，『playing』
+　，『progress』
+　，『ratechange』
+　，『reset』
+　，『resize』
+　，『scroll』
+　，『scrollend』
+　，『securitypolicyviolation』
+　，『seeked』
+　，『seeking』
+　，『select』
+　，『slotchange』
+　，『stalled』
+　，『submit』
+　，『suspend』
+　，『timeupdate』
+　，『toggle』
+　，『volumechange』
+　，『waiting』
+　，『webkitanimationend』
+　，『webkitanimationiteration』
+　，『webkitanimationstart』
+　，『webkittransitionend』
+　，『wheel』
+　，『animationstart』
+　，『animationiteration』
+　，『animationend』
+　，『animationcancel』
+　，『transitionrun』
+　，『transitionstart』
+　，『transitionend』
+　，『transitioncancel』
+　，『pointerover』
+　，『pointerenter』
+　，『pointerdown』
+　，『pointermove』
+　，『pointerup』
+　，『pointercancel』
+　，『pointerout』
+　，『pointerleave』
+　，『gotpointercapture』
+　，『lostpointercapture』
+　，『selectstart』
+　，『selectionchange』
+　，『fullscreenchange』
+　，『fullscreenerror』
+　】
 也。
 
 「窗处理器类」乃（「列」于「文」）也。
-「窗处理器类」者「列」
-　【『afterprint』，『beforeprint』，『beforeunload』，『hashchange』，『languagechange』，『message』，『messageerror』，『offline』，『online』，『pagehide』，『pagereveal』，『pageshow』，『pageswap』，『popstate』，『rejectionhandled』，『storage』，『unhandledrejection』，『unload』】
+「窗处理器类」者
+　「列」
+　【『afterprint』
+　，『beforeprint』
+　，『beforeunload』
+　，『hashchange』
+　，『languagechange』
+　，『message』
+　，『messageerror』
+　，『offline』
+　，『online』
+　，『pagehide』
+　，『pagereveal』
+　，『pageshow』
+　，『pageswap』
+　，『popstate』
+　，『rejectionhandled』
+　，『storage』
+　，『unhandledrejection』
+　，『unload』
+　】
 也。
 
 「装事鹄」乃化「品系」为「急就值」者也。
@@ -892,9 +1034,24 @@
 　　　于「参数」曰「零点零」
 　　　于（「可有」以「急就宿主回调」于（（得「接者」又得「诸参」而「接者」）属「急就宿主回调」））而
 　令「」为「写匣」以（「列」于「急就值」）于「事鹄诸原」于（「缀」以「急就值」于「原」于（「读匣」以（「列」于「急就值」）于「事鹄诸原」））而
-　令「」为「品法」于「物」曰「原」于「名」曰『addEventListener』于「长」曰「二点零」于（（得「接者」又得「诸参」而「增听法」于「系」曰「系」于「接者」于「诸参」）属「急就宿主回调」）而
-　令「」为「品法」于「物」曰「原」于「名」曰『removeEventListener』于「长」曰「二点零」于（（得「接者」又得「诸参」而「去听法」于「系」曰「系」于「接者」于「诸参」）属「急就宿主回调」）而
-　令「」为「品法」于「物」曰「原」于「名」曰『dispatchEvent』于「长」曰「一点零」于（（得「接者」又得「诸参」而「发事法」于「系」曰「系」于「接者」于「诸参」）属「急就宿主回调」）而
+　令「」为
+　　「品法」
+　　　于「物」曰「原」
+　　　于「名」曰『addEventListener』
+　　　于「长」曰「二点零」
+　　　于（（得「接者」又得「诸参」而「增听法」于「系」曰「系」于「接者」于「诸参」）属「急就宿主回调」）而
+　令「」为
+　　「品法」
+　　　于「物」曰「原」
+　　　于「名」曰『removeEventListener』
+　　　于「长」曰「二点零」
+　　　于（（得「接者」又得「诸参」而「去听法」于「系」曰「系」于「接者」于「诸参」）属「急就宿主回调」）而
+　令「」为
+　　「品法」
+　　　于「物」曰「原」
+　　　于「名」曰『dispatchEvent』
+　　　于「长」曰「一点零」
+　　　于（（得「接者」又得「诸参」而「发事法」于「系」曰「系」于「接者」于「诸参」）属「急就宿主回调」）而
 　「原」
 也。
 
@@ -909,19 +1066,15 @@
 
 「事法」乃化「原」曰「急就值」又化「名」曰「文」又化「长」曰「小数」又化（化「急就值」又化「事件对象」又化（「列」于「急就值」）为「急就值」）为「有」者也。
 「事法」者得「原」曰「原」又得「名」曰「名」又得「长」曰「长」又得「行」而
-　「品法」
-　　于「物」曰「原」
-　　于「名」曰「名」
-　　于「长」曰「长」
-　　于（（得「接者」又得「诸参」而「行」于「接者」于（「解事」于「接者」）于「诸参」）属「急就宿主回调」）
+　「品法」于「物」曰「原」于「名」曰「名」于「长」曰「长」于（（得「接者」又得「诸参」而「行」于「接者」于（「解事」于「接者」）于「诸参」）属「急就宿主回调」）
 也。
 
 「诸常」乃化「原」曰「急就值」又化「造」曰「急就值」又化（「列」于（「文」合「数」））为「有」者也。
 「诸常」者得「原」曰「原」又得「造」曰「造」又得「诸项」而
 　「叠」以（「文」合「数」）又以「有」
 　　于（得「项」又得「无」而
-　　　令「」为「品常」于「物」曰「造」于「名」曰（「项」中「零」）于（「品回数」于（「项」中「一」））而
-　　　「品常」于「物」曰「原」于「名」曰（「项」中「零」）于（「品回数」于（「项」中「一」））
+　　　令「」为「品常」于「物」曰「造」于「名」曰（「项」中「零」）于「值」曰（「品回数」于（「项」中「一」））而
+　　　「品常」于「物」曰「原」于「名」曰（「项」中「零」）于「值」曰（「品回数」于（「项」中「一」））
 　　）
 　　于「元」
 　　于「诸项」
@@ -1060,14 +1213,15 @@
 　　　　　　于「零」
 　　　　　　于（得「序」又得「项」又得「无」而
 　　　　　　　令「原值」为「品参」于「诸参」于（「序」加「三」）而
-　　　　　　　令「新值」为若「品缺否」于「原值」则「事缺值」于「类」曰（「项」中「一」）于「缺」曰（「项」中「二」）否则「事换值」于「类」曰（「项」中「一」）于「原值」而
+　　　　　　　令「新值」为
+　　　　　　　　若「品缺否」于「原值」则「事缺值」于「类」曰（「项」中「一」）于「缺」曰（「项」中「二」）否则「事换值」于「类」曰（「项」中「一」）于「原值」而
 　　　　　　　若「文同」于（「项」中「零」）于『relatedTarget』则
 　　　　　　　　令「目或」为若「品空否」于「新值」则（「可无」以「事件目标」）否则（「可有」以「事件目标」于（「解鹄」于「新值」））而
 　　　　　　　　令「新事」为「解事」于「物」而
 　　　　　　　　令「」为「写匣」以（「或可有」于「事件目标」）于（「新事」中「原相关」）于「目或」而
 　　　　　　　　「写匣」以（「或可有」于「事件目标」）于（「新事」中「相关目标」）于「目或」
 　　　　　　　否则
-　　　　　　　　「事值置」于「物」于「名」曰（「项」中「零」）于「值」曰「新值」
+　　　　　　　　「事值置」于「物」曰「物」于「名」曰（「项」中「零」）于「值」曰「新值」
 　　　　　　）
 　　　　　　于「元」
 　　　　　　于「诸项」
@@ -1122,29 +1276,42 @@
 　令「」为
 　　「叠」以（「文」合「文」合「数」）又以「有」
 　　　于（得「项」又得「无」而
-　　　　「事读」于「原」曰「原」于「名」曰（「项」中「零」）于（得「物」又得「事」而
-　　　　　令「卷」为（「读匣」于「事舒卷钩」）于「元」而
-　　　　　「急就数值」于（「分厘」之「加」
-　　　　　　于（「鼠数」于「物」于（「项」中「一」））
-　　　　　　于（若（「项」中「二」）等于「零」则「卷」中「零」否则若（「项」中「二」）等于「一」则「卷」中「一」否则「零点零」））
-　　　　）
+　　　　「事读」
+　　　　　于「原」曰「原」
+　　　　　于「名」曰（「项」中「零」）
+　　　　　于（得「物」又得「事」而
+　　　　　　令「卷」为（「读匣」于「事舒卷钩」）于「元」而
+　　　　　　「急就数值」于（「分厘」之「加」
+　　　　　　　于（「鼠数」于「物」于（「项」中「一」））
+　　　　　　　于（若（「项」中「二」）等于「零」则「卷」中「零」否则若（「项」中「二」）等于「一」则「卷」中「一」否则「零点零」））
+　　　　　）
 　　　）
 　　　于「元」
-　　　于（「列」【『pageX』与『clientX』与「零」，『pageY』与『clientY』与「一」，『x』与『clientX』与「二」，『y』与『clientY』与「二」，『layerX』与『clientX』与「二」，『layerY』与『clientY』与「二」】）而
+　　　于（「列」
+　　　　【『pageX』与『clientX』与「零」
+　　　　，『pageY』与『clientY』与「一」
+　　　　，『x』与『clientX』与「二」
+　　　　，『y』与『clientY』与「二」
+　　　　，『layerX』与『clientX』与「二」
+　　　　，『layerY』与『clientY』与「二」
+　　　　】）而
 　「叠」以（「文」合「文」合「爻」）又以「有」
 　　于（得「项」又得「无」而
-　　　「事读」于「原」曰「原」于「名」曰（「项」中「零」）于（得「物」又得「事」而
-　　　　令「客」为「鼠数」于「物」于（「项」中「一」）而
-　　　　令「基」为
-　　　　　鉴「事主」于「事」而
-　　　　　　或有（「可有」于（「节点目标」于得「节」））则
-　　　　　　　令「偏角」为（「读匣」于「事偏基钩」）于「节」而
-　　　　　　　若（「项」中「二」）则「偏角」中「零」否则「偏角」中「一」
-　　　　　　或有得「其他」则
-　　　　　　　令「卷」为（「读匣」于「事舒卷钩」）于「元」而
-　　　　　　　「分厘」之「减」于「零点零」于（若（「项」中「二」）则「卷」中「零」否则「卷」中「一」）而
-　　　　「急就数值」于（「分厘」之「减」于「客」于「基」）
-　　　）
+　　　「事读」
+　　　　于「原」曰「原」
+　　　　于「名」曰（「项」中「零」）
+　　　　于（得「物」又得「事」而
+　　　　　令「客」为「鼠数」于「物」于（「项」中「一」）而
+　　　　　令「基」为
+　　　　　　鉴「事主」于「事」而
+　　　　　　　或有（「可有」于（「节点目标」于得「节」））则
+　　　　　　　　令「偏角」为（「读匣」于「事偏基钩」）于「节」而
+　　　　　　　　若（「项」中「二」）则「偏角」中「零」否则「偏角」中「一」
+　　　　　　　或有得「其他」则
+　　　　　　　　令「卷」为（「读匣」于「事舒卷钩」）于「元」而
+　　　　　　　　「分厘」之「减」于「零点零」于（若（「项」中「二」）则「卷」中「零」否则「卷」中「一」）而
+　　　　　「急就数值」于（「分厘」之「减」于「客」于「基」）
+　　　　）
 　　）
 　　于「元」
 　　于（「列」【『offsetX』与『clientX』与「阳」，『offsetY』与『clientY』与「阴」】）
@@ -1186,15 +1353,19 @@
 　若「文同」于「名」于『CustomEvent』则
 　　「事旧初」于「原」曰「原」于「名」曰『initCustomEvent』于「项」曰（「列」【『detail』与『值』与『null』】）
 　否则若「文同」于「名」于『UIEvent』则
-　　令「」为「事读」于「原」曰「原」于「名」曰『which』于（得「物」又得「事」而
-　　　令「键」为「急就取数」于（「急就取属」于「物」于（「急就文字自串」于『keyCode』））而
-　　　若「文同」于（「事接口名」于「事」）于『KeyboardEvent』则
-　　　　「急就数值」于「键」
-　　　否则
-　　　　鉴「事值取」于「物」于『which』而
-　　　　　或有（「可有」于得「值」）则「值」
-　　　　　或有「可无」则「急就数值」于（若「急就真值」于（「急就取属」于「物」于（「急就文字自串」于『keyCode』））则「键」否则「零点零」）
-　　）而
+　　令「」为
+　　　「事读」
+　　　　于「原」曰「原」
+　　　　于「名」曰『which』
+　　　　于（得「物」又得「事」而
+　　　　　令「键」为「急就取数」于（「急就取属」于「物」于（「急就文字自串」于『keyCode』））而
+　　　　　若「文同」于（「事接口名」于「事」）于『KeyboardEvent』则
+　　　　　　「急就数值」于「键」
+　　　　　否则
+　　　　　　鉴「事值取」于「物」于『which』而
+　　　　　　　或有（「可有」于得「值」）则「值」
+　　　　　　　或有「可无」则「急就数值」于（若「急就真值」于（「急就取属」于「物」于（「急就文字自串」于『keyCode』））则「键」否则「零点零」）
+　　　　）而
 　　「事旧初」于「原」曰「原」于「名」曰『initUIEvent』于「项」曰（「列」【『view』与『窗』与『null』，『detail』与『长』与『0』】）
 　否则若「文同」于「名」于『MouseEvent』则
 　　令「」为「装修饰态」于「原」而
@@ -1302,7 +1473,7 @@
 　　　　属「急就宿主回调」
 　　　）
 　　　于「写」曰（「可有」以「急就宿主回调」于（（得「接者」又得「诸参」而
-　　　　令「」为「事值置」于「接者」于「名」曰『returnValue』于「值」曰（「品回文」于（「品文参」于「诸参」于「零」））而
+　　　　令「」为「事值置」于「物」曰「接者」于「名」曰『returnValue』于「值」曰（「品回文」于（「品文参」于「诸参」于「零」））而
 　　　　「急就未定义」
 　　　）
 　　　　属「急就宿主回调」
@@ -1361,8 +1532,5 @@
 「装事品」者得「系」而
 　令「弃」为「装事鹄」于「系」而
 　令「」为「装事基」于「系」而
-　「叠」以「事接口」又以「有」
-　　于（得「口」又得「无」而「装派生事」于「系」于「口」）
-　　于「元」
-　　于（「事接口籍」于「元」）
+　「叠」以「事接口」又以「有」于（得「口」又得「无」而「装派生事」于「系」于「口」）于「元」于（「事接口籍」于「元」）
 也。
