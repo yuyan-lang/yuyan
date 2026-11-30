@@ -24,6 +24,16 @@
 　「叠」以「样式声明」又以「文」于（得「声」又得「积」而若「文同」于（「声」中「名称」）于「名」则（「声明值文」于「声」）否则「积」）于『』于「声明们」
 也。
 
+「掩名们」乃（「列」于「文」）也。
+「掩名们」者「列」【『mask-image』，『mask-position』，『mask-size』，『mask-repeat』，『mask-origin』，『mask-clip』，『mask-composite』，『mask-mode』】也。
+
+「：汉语：诸值：照名列逐名取「名=值」相连。
+　　文言：诸值：依名列逐名取「名=值」而连之。：」
+「诸值」乃化（「列」于「样式声明」）又化（「列」于「文」）为「文」者也。
+「诸值」者得「声明们」又得「名们」而
+　「缀文」于（「遍」以「文」又以「文」于「名们」于（得「名」而「名」接『=』接（「取掩值」于「声明们」于「名」曰「名」）））
+也。
+
 「主」者
 　令「弹性」为「展简写声明」于（「冠」于（「析样式声明」于『flex:2 3 10px』））而
 　令「方向」为「展简写声明」于（「冠」于（「析样式声明」于『flex-flow:wrap column』））而
@@ -48,12 +58,12 @@
 　令「」为
 　　若「俱且」
 　　　于（「俱且」
-　　　　于（「文同」于（「声明值文」于（「第」于「二」于「背景」））于『2px 1px, auto auto』）
+　　　　于（「文同」于（「声明值文」于（「第」于「二」于「背景」））于『2px 1px, auto』）
 　　　　于（「文同」于（「声明值文」于（「第」于「六」于「背景」））于『content-box, border-box』））
 　　　于（「俱且」于（「文同」于（「声明值文」于（「第」于「七」于「背景」））于『blue』）于（（「冠」于「背景」）中「重要」））则
 　　　　「元」
 　　否则
-　　　「告祸」以「有」于『背景简写尺寸盒域颜色或重要标志错误』而
+　　　「告祸」以「有」于（『背景简写尺寸盒域颜色或重要标志错误：』接（「间合」于『；』于（「遍」以「样式声明」又以「文」于「背景」于「述样声明」）））而
 　令「圆角」为「展简写声明」于（「冠」于（「析样式声明」于『border-radius:1px 2px 3px / 4px 5px !important』））而
 　令「」为
 　　若「俱且」
@@ -66,109 +76,74 @@
 　令「列表无」为「展简写声明」于（「冠」于（「析样式声明」于『list-style:none』））而
 　令「」为
 　　若「俱且」
-　　　于（「俱且」于（（「计」于「列表」）等于「三」）于（「文同」于（「声明值文」于（「冠」于「列表」））于『square』））
+　　　于（「俱且」于（（「计」于「列表」）等于「三」）于（「文同」于（「取掩值」于「列表」于「名」曰『list-style-type』）于『square』））
 　　　于（「俱且」
-　　　　于（「文同」于（「声明值文」于（「第」于「一」于「列表」））于『inside』）
-　　　　于（「俱且」于（（「冠」于「列表」）中「重要」）于（「文同」于（「声明值文」于（「冠」于「列表无」））于『none』）））则
+　　　　于（「文同」于（「取掩值」于「列表」于「名」曰『list-style-position』）于『inside』）
+　　　　于（「俱且」于（（「冠」于「列表」）中「重要」）于（「文同」于（「取掩值」于「列表无」于「名」曰『list-style-type』）于『none』）））则
 　　　　　「元」
 　　否则
 　　　「告祸」以「有」于『列表样式简写展开错误』而
 　令「掩简」为「展简写声明」于（「冠」于（「析样式声明」于『mask:url(甲.svg) no-repeat center / contain』））而
 　令「」为
 　　若「文同」
-　　　于（（「缀文」于（「遍」以「样式声明」又以「文」于「掩简」于（得「声」而「接」于（「声」中「名称」）于（「接」于『=』于（「声明值文」于「声」））））））
-　　　于『mask-image=url(甲.svg)mask-position=center centermask-size=containmask-repeat=no-repeatmask-origin=border-boxmask-clip=border-boxmask-composite=addmask-mode=match-source』则
+　　　于（（「诸值」于「掩简」于「掩名们」））
+　　　于『mask-image=url("甲.svg")mask-position=center centermask-size=containmask-repeat=no-repeatmask-origin=border-boxmask-clip=border-boxmask-composite=addmask-mode=match-source』则
 　　　　「元」
 　　否则
-　　　「告祸」以「有」于（「接」
-　　　　于『掩简全串错：』
-　　　　于（（「缀文」于（「遍」以「样式声明」又以「文」
-　　　　　于「掩简」
-　　　　　于（得「声」而「接」于（「声」中「名称」）于（「接」于『=』于（「声明值文」于「声」）））））））而
+　　　「告祸」以「有」于（「接」于『掩简全串错：』于（（「诸值」于「掩简」于「掩名们」）））而
 　令「掩层们」为「展简写声明」于（「冠」于（「析样式声明」于『mask:url(甲.svg), url(乙.svg) no-repeat』））而
 　令「」为
 　　若「文同」
-　　　于（（「缀文」于（「遍」以「样式声明」又以「文」
-　　　　于「掩层们」
-　　　　于（得「声」而「接」于（「声」中「名称」）于（「接」于『=』于（「声明值文」于「声」））））））
-　　　于『mask-image=url(甲.svg), url(乙.svg)mask-position=0% 0%, 0% 0%mask-size=auto, automask-repeat=repeat, no-repeatmask-origin=border-box, border-boxmask-clip=border-box, border-boxmask-composite=add, addmask-mode=match-source, match-source』则
+　　　于（（「诸值」于「掩层们」于「掩名们」））
+　　　于『mask-image=url("甲.svg"), url("乙.svg")mask-position=0% 0%, 0% 0%mask-size=auto, automask-repeat=repeat, no-repeatmask-origin=border-box, border-boxmask-clip=border-box, border-boxmask-composite=add, addmask-mode=match-source, match-source』则
 　　　　「元」
 　　否则
-　　　「告祸」以「有」于（「接」
-　　　　于『掩简两层错：』
-　　　　于（（「缀文」于（「遍」以「样式声明」又以「文」
-　　　　　于「掩层们」
-　　　　　于（得「声」而「接」于（「声」中「名称」）于（「接」于『=』于（「声明值文」于「声」）））））））而
+　　　「告祸」以「有」于（「接」于『掩简两层错：』于（（「诸值」于「掩层们」于「掩名们」）））而
 　令「掩双」为「展简写声明」于（「冠」于（「析样式声明」于『mask:url(甲.svg), url(乙.svg)』））而
 　令「」为
 　　若「文同」
-　　　于（（「缀文」于（「遍」以「样式声明」又以「文」于「掩双」于（得「声」而「接」于（「声」中「名称」）于（「接」于『=』于（「声明值文」于「声」））））））
-　　　于『mask-image=url(甲.svg), url(乙.svg)mask-position=0% 0%, 0% 0%mask-size=auto, automask-repeat=repeat, repeatmask-origin=border-box, border-boxmask-clip=border-box, border-boxmask-composite=add, addmask-mode=match-source, match-source』则
+　　　于（（「诸值」于「掩双」于「掩名们」））
+　　　于『mask-image=url("甲.svg"), url("乙.svg")mask-position=0% 0%, 0% 0%mask-size=auto, automask-repeat=repeat, repeatmask-origin=border-box, border-boxmask-clip=border-box, border-boxmask-composite=add, addmask-mode=match-source, match-source』则
 　　　　「元」
 　　否则
-　　　「告祸」以「有」于（「接」
-　　　　于『掩简多层默认位置错：』
-　　　　于（（「缀文」于（「遍」以「样式声明」又以「文」
-　　　　　于「掩双」
-　　　　　于（得「声」而「接」于（「声」中「名称」）于（「接」于『=』于（「声明值文」于「声」）））））））而
+　　　「告祸」以「有」于（「接」于『掩简多层默认位置错：』于（（「诸值」于「掩双」于「掩名们」）））而
 　令「掩盒」为「展简写声明」于（「冠」于（「析样式声明」于『mask:url(甲.svg) content-box padding-box』））而
 　令「」为
 　　若「文同」
-　　　于（（「缀文」于（「遍」以「样式声明」又以「文」于「掩盒」于（得「声」而「接」于（「声」中「名称」）于（「接」于『=』于（「声明值文」于「声」））））））
-　　　于『mask-image=url(甲.svg)mask-position=0% 0%mask-size=automask-repeat=repeatmask-origin=content-boxmask-clip=padding-boxmask-composite=addmask-mode=match-source』则
+　　　于（（「诸值」于「掩盒」于「掩名们」））
+　　　于『mask-image=url("甲.svg")mask-position=0% 0%mask-size=automask-repeat=repeatmask-origin=content-boxmask-clip=padding-boxmask-composite=addmask-mode=match-source』则
 　　　　「元」
 　　否则
-　　　「告祸」以「有」于（「接」
-　　　　于『掩简盒域错：』
-　　　　于（（「缀文」于（「遍」以「样式声明」又以「文」
-　　　　　于「掩盒」
-　　　　　于（得「声」而「接」于（「声」中「名称」）于（「接」于『=』于（「声明值文」于「声」）））））））而
+　　　「告祸」以「有」于（「接」于『掩简盒域错：』于（（「诸值」于「掩盒」于「掩名们」）））而
 　令「掩模」为「展简写声明」于（「冠」于（「析样式声明」于『mask:url(甲.svg) luminance subtract』））而
 　令「」为
 　　若「文同」
-　　　于（（「缀文」于（「遍」以「样式声明」又以「文」于「掩模」于（得「声」而「接」于（「声」中「名称」）于（「接」于『=』于（「声明值文」于「声」））））））
-　　　于『mask-image=url(甲.svg)mask-position=0% 0%mask-size=automask-repeat=repeatmask-origin=border-boxmask-clip=border-boxmask-composite=subtractmask-mode=luminance』则
+　　　于（（「诸值」于「掩模」于「掩名们」））
+　　　于『mask-image=url("甲.svg")mask-position=0% 0%mask-size=automask-repeat=repeatmask-origin=border-boxmask-clip=border-boxmask-composite=subtractmask-mode=luminance』则
 　　　　「元」
 　　否则
-　　　「告祸」以「有」于（「接」
-　　　　于『掩简合成模式错：』
-　　　　于（（「缀文」于（「遍」以「样式声明」又以「文」
-　　　　　于「掩模」
-　　　　　于（得「声」而「接」于（「声」中「名称」）于（「接」于『=』于（「声明值文」于「声」）））））））而
+　　　「告祸」以「有」于（「接」于『掩简合成模式错：』于（（「诸值」于「掩模」于「掩名们」）））而
 　令「掩全」为「展简写声明」于（「冠」于（「析样式声明」于『mask:inherit』））而
 　令「」为
 　　若「文同」
-　　　于（（「缀文」于（「遍」以「样式声明」又以「文」于「掩全」于（得「声」而「接」于（「声」中「名称」）于（「接」于『=』于（「声明值文」于「声」））））））
+　　　于（（「诸值」于「掩全」于「掩名们」））
 　　　于『mask-image=inheritmask-position=inheritmask-size=inheritmask-repeat=inheritmask-origin=inheritmask-clip=inheritmask-composite=inheritmask-mode=inherit』则
 　　　　「元」
 　　否则
-　　　「告祸」以「有」于（「接」
-　　　　于『掩简全局错：』
-　　　　于（（「缀文」于（「遍」以「样式声明」又以「文」
-　　　　　于「掩全」
-　　　　　于（得「声」而「接」于（「声」中「名称」）于（「接」于『=』于（「声明值文」于「声」）））））））而
+　　　「告祸」以「有」于（「接」于『掩简全局错：』于（（「诸值」于「掩全」于「掩名们」）））而
 　令「字体」为「展简写声明」于（「冠」于（「析样式声明」于『font:italic bold 20px/1.5 serif,monospace』））而
 　令「字体全局」为「展简写声明」于（「冠」于（「析样式声明」于『font:inherit』））而
-　令「字体对」为
-　　「俱且」
-　　　于（「文同」于（「声明值文」于（「冠」于「字体」））于『italic』）
-　　　于（「俱且」
-　　　　于（「文同」于（「声明值文」于（「第」于「二」于「字体」））于『bold』）
-　　　　于（「文同」于（「声明值文」于（「第」于「四」于「字体」））于『20px』））而
-　令「字体又对」为
-　　「俱且」
-　　　于（「文同」于（「声明值文」于（「第」于「五」于「字体」））于『1.5』）
-　　　于（「文同」于（「声明值文」于（「第」于「六」于「字体」））于『serif,monospace』）而
+　令「字体文」为「诸值」于「字体」于（「列」【『font-style』，『font-weight』，『font-size』，『line-height』，『font-family』】）而
 　令「字体空斜」为「展简写声明」于（「冠」于（「析样式声明」于『font: 16px / 32px Ahem』））而
-　令「字体空斜对」为
-　　（「文同」于（「声明值文」于（「第」于「四」于「字体空斜」））于『16px』）
-　　且（「文同」于（「声明值文」于（「第」于「五」于「字体空斜」））于『32px』）
-　　且（「文同」于（「声明值文」于（「第」于「六」于「字体空斜」））于『Ahem』）而
+　令「空斜文」为「诸值」于「字体空斜」于（「列」【『font-size』，『line-height』，『font-family』】）而
 　令「」为
-　　若（「字体对」）且（「字体又对」）且（「字体空斜对」）且（（「计」于「字体」）等于「一九」）且（（「计」于「字体全局」）等于「一九」）则
-　　　「元」
+　　若（「文同」于「字体文」于『font-style=italicfont-weight=boldfont-size=20pxline-height=1.5font-family=serif, monospace』）
+　　　且（「文同」于「空斜文」于『font-size=16pxline-height=32pxfont-family=Ahem』）
+　　　且（（「计」于「字体」）等于（「计」于「字体全局」））
+　　　且（「皆」以「样式声明」于（得「声」而「文同」于（「声明值文」于「声」）于『inherit』）于「字体全局」）则
+　　　　「元」
 　　否则
-　　　「告祸」以「有」于『字体简写展开错误』而
+　　　「告祸」以「有」于（『字体简写展开错误：』接「字体文」接「空斜文」）而
 　令「系统色」为
 　　「析样式色」于（「数值常境」于「元」）于（「造样式色」于「红」曰「零点零」于「绿」曰「零点零」于「蓝」曰「零点零」于「透明」曰「零点零」）于『canvastext』而
 　令「系统色对」为
@@ -263,5 +238,5 @@
 　令「首宣」为「第」于「零」于「声明」而
 　令「」为若「俱且」于（「文同」于（「首宣」中「名称」）于『color』）于（「首宣」中「重要」）则「元」否则「告祸」于『转义名称或重要标志错误』而
 　令「值文」为「缀文」于（「遍」于（（「第」于「二」于「声明」）中「值」）于「样式组件述」）而
-　若「文同」于「值文」于『calc(100% - 1e2px)』则「书」于『样式语法集成冒烟通过』否则「告祸」于（『组件序列化错误：』接「值文」）
+　若「文同」于「值文」于『calc(100% - 100px)』则「书」于『样式语法集成冒烟通过』否则「告祸」于（『组件序列化错误：』接「值文」）
 也。
