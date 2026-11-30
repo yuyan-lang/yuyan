@@ -18,7 +18,7 @@
 　令「标文」为（「急就文字作串」于（「急就作文字」于「标列」））而
 　若「文同」
 　　于「标文」
-　　于『一:true|二a:true|二b:true|三:true|四:true|五a:起|五b:已加|五c:1|五d:已中|五e:1|六a:起|六b:true|七a:起|七b:1|八:0|九:0|十a:起|十b:0/0|十一a:起|十一x:true|十一b:0|十一c:0|十二a:起|十二b:true|十二c:true|十二d:2|十二e:true|十二f:0|十三a:起|十三b:true|十三c:0|十四a:true|十四b:true|十四d:true』则
+　　于『一:true|二a:true|二b:true|三:true|四:true|五a:起|五b:已加|五c:1|五d:已中|五e:1|六a:起|六b:true|七a:起|七b:1|八:0|九:0|十a:起|十b:0/0|十一a:起|十一x:true|十一b:0|十一c:0|十二a:起|十二b:true|十二c:true|十二d:2|十二e:true|十二f:0|十三a:起|十三b:true|十三c:0|十四a:true|十四b:false|十四d:false』则
 　　　「书」于『事件目标冒烟通过』
 　否则
 　　「告祸」于（『事件目标冒烟不成：标志＝』接「标文」）
