@@ -173,16 +173,16 @@
 　　「接帛」于「首」于（「接帛」于「列文」于（「接帛」于（「单帛」于「零」）于（「编四字节无号数」于「零」）））
 也。
 
-「：汉语：通称本端客户端协商载荷。生成只提出已实现算法的客户端 KEXINIT 候选清单（curve25519-sha256、ssh-ed25519、chacha20-poly1305@openssh.com、aes128-gcm@openssh.com 与 aes256-gcm@openssh.com、无压缩）；还须完成密钥交换才能进入会话。
-　　文言：本端客户初议曲线、主钥、GCM 与无压缩。
+「：汉语：通称本端客户端协商载荷。生成只提出客户端已实现算法的 KEXINIT 候选清单（curve25519-sha256、ssh-ed25519、aes256-gcm@openssh.com、无压缩）；还须完成密钥交换才能进入会话。客户端的收发（「客会话收包」「客重换钥传」「密壳客」）只实现了 aes256-gcm，恰恰封与 aes128-gcm 只在服务端实现，所以不报：报了对端会挑恰恰封，客户端却按伽氏计数加密，第一条加密报文就被判包长非法（2026-11-30 远行回环测试撞上）。
+　　文言：本端客户初议曲线、主钥、GCM 与无压缩。客之收发惟具 aes256-gcm，恰恰封与 aes128-gcm 惟服者具之，故不陈：陈之则彼择恰恰封，而客以伽氏计数密之，首密报即判长非法。
 　　赋曰：曲线爱德伽氏密，客之初议已备齐。：」
 「本端客协商载荷」乃化「有」为「帛」者也。
 「本端客协商载荷」者得「无」而
 　「编协商载荷」于（「列」
 　　【「作帛」于『curve25519-sha256,curve25519-sha256@libssh.org』
 　　，「作帛」于『ssh-ed25519』
-　　，「作帛」于『chacha20-poly1305@openssh.com,aes128-gcm@openssh.com,aes256-gcm@openssh.com』
-　　，「作帛」于『chacha20-poly1305@openssh.com,aes128-gcm@openssh.com,aes256-gcm@openssh.com』
+　　，「作帛」于『aes256-gcm@openssh.com』
+　　，「作帛」于『aes256-gcm@openssh.com』
 　　，「作帛」于『hmac-sha2-256』
 　　，「作帛」于『hmac-sha2-256』
 　　，「作帛」于『none』
