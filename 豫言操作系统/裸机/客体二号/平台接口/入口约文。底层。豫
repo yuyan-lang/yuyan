@@ -212,6 +212,7 @@
 纳 相对建链 symlinkat 36 266 址、整、址 1
 纳 相对链接 linkat 37 265 整、址、整、址、整 1
 纳 相对改模式 fchmodat 53 268 整、址、整 1
+纳 相对设时刻 utimensat 88 280 整、空址、址、整 1
 纳 设备控制 ioctl 29 16 整、整、址 1
 纳 取处理器亲和 sched_getaffinity 123 204 整、整、址 1
 纳 建套接字 socket 198 41 整、整、整 1
@@ -287,6 +288,8 @@
 檎 相对建链 _symlinkat 址、整、址 1 正
 檎 相对链接 _linkat 整、址、整、址、整 1 正
 檎 相对改模式 _fchmodat 整、址、整、整 1 正
+檎 相对设时刻 _utimensat 整、址、址、整 1 正
+檎 句柄设时刻 _futimens 整、址 1 正
 檎 设备控制 _ioctl 整、整、变址 1 正
 檎 系统控制 _sysctl 址、整、址、址、整、整 1 正
 檎 按名系统控制 _sysctlbyname 址、址、址、整、整 1 正
@@ -452,6 +455,7 @@
 窗 按句柄取文件信息 GetFileInformationByHandle kernel32.dll 符、址 1
 窗 取文件属性扩宽 GetFileAttributesExW kernel32.dll 址、整、址 1
 窗 设文件属性宽 SetFileAttributesW kernel32.dll 址、整 1
+窗 设文件时刻 SetFileTime kernel32.dll 符、空址、空址、空址 1
 窗 按句柄取文件信息扩 GetFileInformationByHandleEx kernel32.dll 符、整、址、整 1
 窗 建目录宽 CreateDirectoryW kernel32.dll 址、整 1
 窗 删文件宽 DeleteFileW kernel32.dll 址 1
