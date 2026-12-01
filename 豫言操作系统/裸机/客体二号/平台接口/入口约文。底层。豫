@@ -1,0 +1,510 @@
+「：汉语：通称入口约文（entry bindings carried by the executor, 2026-12-01，#1402）。由编译器自带的入口约（冶铸「编者入口约」：服务约与林纳、林檎、轩窗的入口表）生成，勿手改；改了服务约或入口表，在仓根跑 应用/豫构/服号约生成。脚本。豫 重生，冶铸的单元测试「入口约」逐字比对。执行器导出「入口约文」指着这份文字，编译器降级时先查它，再查自带的表：旧编译器因此编得了用新服务、新系统调用的新执行器。格式见冶铸「入口约」。
+　　文言：入口约文：自编者自带之入口约（冶铸之编者入口约：服务约与林纳、林檎、轩窗之入口表）而生，勿手改；改则于仓根跑生成之脚本而重生，冶铸之试「入口约」逐字而校。执行器出入口约文以指此文，编者降时先查之，次查自带之表：故旧编者得编用新务、新呼之新器。其格见冶铸之入口约。
+　　赋曰：夫节随使往，籍附器行；一文在腹，百口知名。新务不须先告炉，旧炉开卷便分明。
+：」
+寻观「磐石」之书。
+
+「：汉语：入口约文的静态地址（以零结尾）。
+　　文言：入口约文之静址（零终）。：」
+「入口约文」乃化「有」为「整数」者也。
+「入口约文」者得「无」而
+　「静态文」于『「：多行：」
+务 写字节 0 1
+务 核验 1 2
+务 用户态 3 0
+务 读字节 4 0
+务 时钟滴答 5 0
+务 任务编号 6 0
+务 任务状态 8 1
+务 任务退出码 9 1
+务 等待任务 10 1
+务 终止任务 11 1
+务 复制任务 12 0
+务 回收任务 13 1
+务 发送消息 14 2
+务 接收消息 15 0
+务 消息来源 16 0
+务 等待消息 17 0
+务 退出任务 18 1
+务 设备配置读 19 1
+务 设备寄存器读 20 1
+务 设备寄存器写 21 2
+务 内存块 22 2
+务 内存块数 23 0
+务 搬入静态 24 2
+务 搬出静态 25 2
+务 墙钟秒 26 0
+务 中断查询 27 0
+务 持久块容量 28 0
+务 持久块读取 29 3
+务 持久块写入 30 3
+务 持久块同步 31 0
+务 提交帧 32 4
+务 帧缓冲信息 33 0
+务 读字体模块 34 2
+务 字体模块长度 35 0
+务 读鼠标字节 36 0
+务 装载任务 37 2
+务 读启动块 38 2
+务 处理器核数 39 0
+务 读他任务 41 4
+务 写他任务 42 4
+务 按段建任务 43 2
+务 归还内存块 44 2
+务 空闲内存块数 45 0
+务 任务信息 46 2
+务 鼠标位置 47 0
+务 进入受限 48 1
+务 克隆任务 49 0
+务 小睡 50 1
+务 共享区段 51 2
+务 低区映射 52 2
+务 按键模式 53 1
+务 读按键 54 0
+务 区段物块 55 1
+务 映物块 56 2
+务 显示模式数 57 0
+务 读显示模式 58 1
+务 设显示模式 59 2
+务 代码块映射 60 2
+务 网帧收 61 2
+务 网帧发 62 2
+务 网卡信息 63 1
+务 打断任务 64 1
+务 设备数 65 0
+务 设备信息 66 2
+务 关机 67 0
+务 重启 68 0
+务 磁盘数 70 0
+务 磁盘信息 71 2
+务 磁盘读取 72 2
+务 磁盘写入 73 2
+务 磁盘同步 74 1
+务 网卡记录 75 2
+务 代码块启缄 76 2
+务 代码块共用 77 2
+务 醒睡 78 1
+务 盘交读 134 3
+务 盘交写 135 3
+务 盘交冲 136 0
+务 盘查 137 0
+务 内存总块数 100 0
+务 交换区登记 101 2
+务 虚存状态 102 1
+务 读帧 103 2
+务 拟入 104 2
+务 读起居注 105 2
+务 写剪贴 106 2
+务 读剪贴 107 2
+务 图枢建资 110 1
+务 图枢写资 111 1
+务 图枢读资 112 1
+务 图枢提流 113 2
+务 图枢释资 114 1
+务 图枢待毕 115 0
+务 图枢可用 116 0
+务 读墙钟基准 121 1
+务 设墙钟偏移 122 2
+务 写起居注 123 2
+务 读墙钟偏移 142 1
+务 手柄数 143 0
+务 手柄名 144 2
+务 手柄态 145 2
+务 屏信息 130 2
+务 屏交帧 131 4
+务 屏设模 132 3
+务 屏变 133 0
+务 声流开 80 2
+务 声样写 81 3
+务 声流态 82 2
+务 声流关 83 1
+务 声卡信息 84 1
+务 蓝牙态 119 1
+务 蓝牙收 117 2
+务 蓝牙发 118 2
+务 蓝牙键报 120 3
+务 问额 300 1
+务 领存 301 2
+务 换毕 303 1
+务 还存 304 1
+务 役存明细 305 2
+务 重映模块 306 0
+务 区域明细 308 2
+务 陷阱明细 309 2
+务 抓差遣账 320 2
+务 问核块 360 2
+务 内核队计 365 2
+务 实例明细 368 2
+务 本客偏 385 1
+务 起实例役 386 4
+务 等役 387 2
+务 问域 361 2
+务 工作核数 362 0
+务 注入队 363 2
+务 剖役 336 4
+务 开工作核 321 1
+务 核睡 322 1
+务 核醒 323 1
+务 登候 324 1
+务 址睡 325 4
+务 址醒 326 2
+务 收工作核 327 0
+务 协程起 331 3
+务 切栈 339 2
+务 问锁违 388 1
+务 问协程 389 2
+务 析占 390 3
+务 域册读行 392 2
+务 登候四 393 4
+务 注入空 394 0
+务 豫行现场 395 2
+务 问仓录 400 2
+务 实例用途录 401 2
+务 协程续 398 3
+务 码身 413 2
+务 实例多核 412 2
+务 析持 420 3
+务 受限护页 421 3
+务 受限同步码 422 2
+务 放物块 423 1
+务 受限解映 424 2
+务 散会组 425 1
+务 退出 2 1
+务 用户陷阱 7 0
+务 触控设 124 2
+务 触控态 125 0
+务 让行 126 0
+务 核候明细 328 2
+纳 地址候令 futex 98 202 址、整、整、空址、空址、整 1
+纳 读 read 63 0 整、址、整 1
+纳 写 write 64 1 整、址、整 1
+纳 退出进程 exit_group 94 231 整 0
+纳 相对打开 openat 56 257 整、址、整、整 1
+纳 相对打开2 openat2 437 437 整、址、址、整 1
+纳 关闭 close 57 3 整 1
+纳 映射内存 mmap 222 9 整、整、整、整、整、整 1
+纳 改保护 mprotect 226 10 址、整、整 1
+纳 改保护长 mprotect 226 10 长、长、整 1
+纳 复制描述符3 dup3 24 292 整、整、整 1
+纳 定位文件 lseek 62 8 整、符、整 1
+纳 定位读64 pread64 67 17 整、址、整、长 1
+纳 定位写64 pwrite64 68 18 整、址、整、整 1
+纳 同步文件 fsync 82 74 整 1
+纳 同步文件数据 fdatasync 83 75 整 1
+纳 截断文件 ftruncate 46 77 整、整 1
+纳 文件控制 fcntl 25 72 整、整、整 1
+纳 建管道2 pipe2 59 293 址、整 1
+纳 带信号掩码轮询 ppoll 73 271 址、整、空址、空址 1
+纳 建候簿 epoll_create1 20 291 整 1
+纳 改候簿 epoll_ctl 21 233 整、整、整、址 1
+纳 候簿 epoll_pwait 22 281 整、址、整、整、空址 1
+纳 取时钟时间 clock_gettime 113 228 整、址 1
+纳 取时钟精度 clock_getres 114 229 整、址 1
+纳 取随机字节 getrandom 278 318 址、整、整 1
+纳 取扩展文件状态 statx 291 332 整、址、整、整、址 1
+纳 文件系统统计 statfs 43 137 址、址 1
+纳 读目录项64 getdents64 61 217 整、址、整 1
+纳 相对建目录 mkdirat 34 258 整、址、整 1
+纳 相对删除 unlinkat 35 263 整、址、整 1
+纳 相对改名2 renameat2 276 316 整、址、整、址、整 1
+纳 相对读链接 readlinkat 78 267 整、址、址、整 1
+纳 相对建链 symlinkat 36 266 址、整、址 1
+纳 相对链接 linkat 37 265 整、址、整、址、整 1
+纳 相对改模式 fchmodat 53 268 整、址、整 1
+纳 设备控制 ioctl 29 16 整、整、址 1
+纳 取处理器亲和 sched_getaffinity 123 204 整、整、址 1
+纳 建套接字 socket 198 41 整、整、整 1
+纳 绑定地址 bind 200 49 整、址、整 1
+纳 监听 listen 201 50 整、整 1
+纳 接受连接4 accept4 242 288 整、空址、空址、整 1
+纳 连接 connect 203 42 整、址、整 1
+纳 关闭套接字方向 shutdown 210 48 整、整 1
+纳 取套接字地址 getsockname 204 51 整、址、址 1
+纳 取对端地址 getpeername 205 52 整、址、址 1
+纳 发送到 sendto 206 44 整、址、整、整、空址、整 1
+纳 接收自 recvfrom 207 45 整、址、整、整、空址、空址 1
+纳 设套接字选项 setsockopt 208 54 整、整、整、址、整 1
+纳 取套接字选项 getsockopt 209 55 整、整、整、址、址 1
+纳 克隆任务 clone 220 56 整、整、整、整、整 1
+纳 执行程序 execve 221 59 址、址、址 1
+纳 依描述符切目录 fchdir 50 81 整 1
+纳 切换目录 chdir 49 80 址 1
+纳 设信号动作 rt_sigaction 134 13 整、址、空址、整 1
+纳 设信号栈 sigaltstack 132 131 址、空址 1
+纳 发信号 kill 129 62 整、整 1
+纳 新会话 setsid 157 112 无 1
+纳 等子进程4 wait4 260 61 整、空址、整、空址 1
+纳 取资源上限 getrlimit 163 97 整、址 1
+纳 设资源上限 setrlimit 164 160 整、址 1
+纳 挂载文件系统 mount 40 165 址、址、址、整、址 1
+纳 装模块 finit_module 273 313 整、址、整 1
+纳 取进程号 getpid 172 39 无 1
+纳 发线程信号 tgkill 131 234 整、整、整 1
+纳 取资源用量 getrusage 165 98 整、址 1
+纳 映射内存长 mmap 222 9 长、长、整、整、符、整 1
+纳 解除映射长 munmap 215 11 长、长 1
+纳 役候 pidfd_open 434 434 整、整 1
+纳 定位读绝 pread64 67 17 整、长、整、长 1
+纳 定位写绝 pwrite64 68 18 整、长、整、长 1
+纳 寄附柄 sendmsg 211 46 整、址、整 1
+纳 收附柄 recvmsg 212 47 整、址、整 1
+纳 屏信号 rt_sigprocmask 135 14 整、址、空址、整 1
+纳 信号句柄 signalfd4 74 289 符、址、整、整 1
+纳 取当前目录 getcwd 17 79 址、整 1
+纳 寓迎 accept4 242 288 整、空址、空址、整 1
+纳 寓管 pipe2 59 293 址、整 1
+纳 建伺 inotify_init1 26 294 整 1
+纳 加伺 inotify_add_watch 27 254 整、址、整 1
+檎 地址候令 ___ulock_wait2 整、址、长、长、长 1 否
+檎 地址醒令 ___ulock_wake 整、址、长 1 否
+檎 读 _read 整、址、整 1 正
+檎 写 _write 整、址、整 1 正
+檎 退出 _exit 整 0 否
+檎 相对打开 _openat 整、址、整、变整 1 正
+檎 打开 _open 址、整、变整 1 正
+檎 关闭 _close 整 1 正
+檎 定位文件 _lseek 整、符、整 1 正
+檎 定位读 _pread 整、址、整、长 1 正
+檎 定位写 _pwrite 整、址、整、符 1 正
+檎 同步文件 _fsync 整 1 正
+檎 截断文件 _ftruncate 整、符 1 正
+檎 文件控制 _fcntl 整、整、变整 1 正
+檎 文件控制址 _fcntl 整、整、变址 1 正
+檎 建管道 _pipe 址 1 正
+檎 轮询 _poll 址、整、整 1 正
+檎 取时钟时间 _clock_gettime 整、址 1 正
+檎 取时钟精度 _clock_getres 整、址 1 正
+檎 取熵 _getentropy 址、整 1 正
+檎 相对取文件状态 _fstatat 整、址、址、整 1 正
+檎 取文件状态 _fstat 整、址 1 正
+檎 读目录项64 ___getdirentries64 整、址、整、址 1 正
+檎 相对建目录 _mkdirat 整、址、整 1 正
+檎 相对删除 _unlinkat 整、址、整 1 正
+檎 相对改名 _renameat 整、址、整、址 1 正
+檎 相对读链接 _readlinkat 整、址、址、整 1 正
+檎 相对建链 _symlinkat 址、整、址 1 正
+檎 相对链接 _linkat 整、址、整、址、整 1 正
+檎 相对改模式 _fchmodat 整、址、整、整 1 正
+檎 设备控制 _ioctl 整、整、变址 1 正
+檎 系统控制 _sysctl 址、整、址、址、整、整 1 正
+檎 按名系统控制 _sysctlbyname 址、址、址、整、整 1 正
+檎 文件系统统计 _statfs 址、址 1 正
+檎 取当前目录 _getcwd 址、整 1 否
+檎 复制描述符2 _dup2 整、整 1 正
+檎 分叉进程 _fork 无 1 正
+檎 执行程序 _execve 址、址、址 1 正
+檎 建立进程 _posix_spawn 址、址、址、址、址、址 1 否
+檎 初始化进程文件动作 _posix_spawn_file_actions_init 址 1 否
+檎 释放进程文件动作 _posix_spawn_file_actions_destroy 址 1 否
+檎 进程文件动作复制句柄 _posix_spawn_file_actions_adddup2 址、整、整 1 否
+檎 进程文件动作切换目录 _posix_spawn_file_actions_addfchdir_np 址、整 1 否
+檎 初始化进程属性 _posix_spawnattr_init 址 1 否
+檎 释放进程属性 _posix_spawnattr_destroy 址 1 否
+檎 进程属性信号默认 _posix_spawnattr_setsigdefault 址、址 1 否
+檎 进程属性设置标志 _posix_spawnattr_setflags 址、整 1 否
+檎 依描述符切目录 _fchdir 整 1 正
+檎 切换目录 _chdir 址 1 正
+檎 设信号处理 _signal 整、整 1 否
+檎 设信号动作 _sigaction 整、址、空址 1 正
+檎 设信号栈 _sigaltstack 址、空址 1 正
+檎 发信号 _kill 整、整 1 正
+檎 等子进程 _waitpid 整、址、整 1 正
+檎 等子进程4 _wait4 整、址、整、址 1 正
+檎 取资源上限 _getrlimit 整、址 1 正
+檎 设资源上限 _setrlimit 整、址 1 正
+檎 进程资源用量 _proc_pid_rusage 整、整、址 1 正
+檎 建套接字 _socket 整、整、整 1 正
+檎 绑定地址 _bind 整、址、整 1 正
+檎 监听 _listen 整、整 1 正
+檎 接受连接 _accept 整、整、整 1 正
+檎 连接 _connect 整、址、整 1 正
+檎 关闭套接字方向 _shutdown 整、整 1 正
+檎 取套接字地址 _getsockname 整、址、址 1 正
+檎 取对端地址 _getpeername 整、址、址 1 正
+檎 发送到 _sendto 整、址、整、整、址、整 1 正
+檎 接收自 _recvfrom 整、址、整、整、址、址 1 正
+檎 设套接字选项 _setsockopt 整、整、整、址、整 1 正
+檎 取套接字选项 _getsockopt 整、整、整、址、址 1 正
+檎 取进程号 _getpid 无 1 否
+檎 发线程信号 _pthread_kill 长、整 1 否
+檎 取资源用量 _getrusage 整、址 1 正
+檎 寄附柄 _sendmsg 整、址、整 1 正
+檎 收附柄 _recvmsg 整、址、整 1 正
+檎 屏信号 _sigprocmask 整、址、空址 1 正
+檎 建候列 _kqueue 无 1 正
+檎 候列 _kevent 整、空址、整、址、整、空址 1 正
+本 打开动态库 dlopen 址、整 指 0 否
+本 查动态符号 dlsym 槽长、址 指 0 否
+本 原生动态调用块 豫言动态调用块 址 无 0 正
+本 原生取字节 memcpy 址、槽长、整 无 0 否
+本 原生放字节 memcpy 槽长、址、整 无 0 否
+本 原生分配 malloc 整 指 0 否
+本 原生释放 free 槽长 无 0 否
+本 原生对齐分配 posix_memalign 址、整、整 整 0 否
+本 原生系统库可用 getpid 无 整 0 否
+本 原生清零 memset 槽长、整、整 无 0 否
+本 取类 objc_getClass 址 指 0 正
+本 注册选择器名 sel_registerName 址 指 0 正
+本 推入自动释放池 objc_autoreleasePoolPush 无 指 0 正
+本 弹出自动释放池 objc_autoreleasePoolPop 槽长 无 0 正
+本 建核心数据 CFDataCreate 常0、址、符 指 0 正
+本 以核心数据建数据提供者 CGDataProviderCreateWithCFData 槽长 指 0 正
+本 建图像 CGImageCreate 整、整、常8、常32、整、槽长、常5、槽长 指 16 正
+本 释放核心对象 CFRelease 槽长 无 0 正
+本 建设备红绿蓝色彩空间 CGColorSpaceCreateDeviceRGB 无 指 0 正
+本 取金设备 MTLCreateSystemDefaultDevice 无 指 0 正
+本 消息 objc_msgSend 槽长、槽长 指 0 正
+本 消息整参 objc_msgSend 槽长、槽长、符 指 0 正
+本 消息槽参 objc_msgSend 槽长、槽长、槽长 指 0 正
+本 消息址参 objc_msgSend 槽长、槽长、址 指 0 正
+本 消息双参 objc_msgSend 槽长、槽长、槽双 指 0 正
+本 消息框参 objc_msgSend 槽长、槽长、槽框 指 0 正
+本 消息开窗 objc_msgSend 槽长、槽长、槽框、整、整、整 指 0 正
+本 消息取事件 objc_msgSend 槽长、槽长、全一、槽长、槽长、整 指 0 正
+本 消息取字节 objc_msgSend 槽长、槽长、址、整、整 整 0 正
+本 消息得整 objc_msgSend 槽长、槽长 整 0 正
+本 消息得双 objc_msgSend 槽长、槽长 双 0 正
+本 消息得点 objc_msgSend 槽长、槽长 点 0 正
+本 消息得框 objc_msgSend 槽长、槽长 框 0 正
+本 建线程 pthread_create 址、常0、桩址、址 整 0 否
+本 等线程 pthread_join 槽长、常0 整 0 否
+窗 地址候令 WaitOnAddress kernel32.dll 址、址、整、整 1
+窗 地址醒一 WakeByAddressSingle kernel32.dll 址 0
+窗 地址醒众 WakeByAddressAll kernel32.dll 址 0
+窗 开波形输出 waveOutOpen winmm.dll 址、符、址、整、整、整 1
+窗 准备波形头 waveOutPrepareHeader winmm.dll 长、址、整 1
+窗 解除波形头 waveOutUnprepareHeader winmm.dll 长、址、整 1
+窗 写波形输出 waveOutWrite winmm.dll 长、址、整 1
+窗 取波形位置 waveOutGetPosition winmm.dll 长、址、整 1
+窗 复位波形输出 waveOutReset winmm.dll 长 1
+窗 闭波形输出 waveOutClose winmm.dll 长 1
+窗 立窗类 RegisterClassExW user32.dll 址 1
+窗 建窗 CreateWindowExW user32.dll 整、整、址、整、整、整、整、整、整、整、整、整 1
+窗 显窗 ShowWindow user32.dll 长、整 1
+窗 设素准觉 SetProcessDpiAwarenessContext user32.dll 长 1
+窗 取窗素准 GetDpiForWindow user32.dll 长 1
+窗 取客户区 GetClientRect user32.dll 长、址 1
+窗 窗尚在 IsWindow user32.dll 长 1
+窗 取画境 GetDC user32.dll 长 1
+窗 释画境 ReleaseDC user32.dll 长、长 1
+窗 窥消息 PeekMessageW user32.dll 址、长、整、整、整 1
+窗 译消息 TranslateMessage user32.dll 址 1
+窗 遣消息 DispatchMessageW user32.dll 址 1
+窗 候消息或物 MsgWaitForMultipleObjects user32.dll 整、整、整、整、整 1
+窗 设窗题 SetWindowTextW user32.dll 长、址 1
+窗 载指形 LoadCursorW user32.dll 空址、整 1
+窗 设指形 SetCursor user32.dll 长 1
+窗 销窗 DestroyWindow user32.dll 长 1
+窗 屏转客户 ScreenToClient user32.dll 长、址 1
+窗 调窗框 AdjustWindowRectEx user32.dll 址、整、整、整 1
+窗 调窗框按素准 AdjustWindowRectExForDpi user32.dll 址、整、整、整、整 1
+窗 取系统素准 GetDpiForSystem user32.dll 无 1
+窗 取系统度量 GetSystemMetrics user32.dll 整 1
+窗 取工作区 SystemParametersInfoW user32.dll 整、整、址、整 1
+窗 开剪 OpenClipboard user32.dll 长 1
+窗 闭剪 CloseClipboard user32.dll 无 1
+窗 清剪 EmptyClipboard user32.dll 无 1
+窗 取剪之数 GetClipboardData user32.dll 整 1
+窗 设剪之数 SetClipboardData user32.dll 整、长 1
+窗 剪式可用 IsClipboardFormatAvailable user32.dll 整 1
+窗 取模块柄 GetModuleHandleW kernel32.dll 空址 1
+窗 取函数址 GetProcAddress kernel32.dll 长、址 1
+窗 全局分配 GlobalAlloc kernel32.dll 整、长 1
+窗 全局锁定 GlobalLock kernel32.dll 长 1
+窗 全局解锁 GlobalUnlock kernel32.dll 长 1
+窗 全局尺寸 GlobalSize kernel32.dll 长 1
+窗 置图素 SetDIBitsToDevice gdi32.dll 长、整、整、整、整、整、整、整、整、址、址、整 1
+窗 退出进程 ExitProcess kernel32.dll 整 0
+窗 分配虚拟内存 VirtualAlloc kernel32.dll 整、整、整、整 1
+窗 添加向量化异常处理 AddVectoredExceptionHandler kernel32.dll 整、长 1
+窗 虚拟分配长 VirtualAlloc kernel32.dll 长、长、整、整 1
+窗 虚拟释放长 VirtualFree kernel32.dll 长、长、整 1
+窗 内存移动 RtlMoveMemory ntdll.dll 长、长、长 0
+窗 取标准句柄 GetStdHandle kernel32.dll 符 1
+窗 建符号链接宽 CreateSymbolicLinkW kernel32.dll 址、址、整 1
+窗 建硬链接宽 CreateHardLinkW kernel32.dll 址、址、整 1
+窗 写文件 WriteFile kernel32.dll 符、址、整、址、整 1
+窗 读文件 ReadFile kernel32.dll 符、址、整、址、整 1
+窗 写控制台宽 WriteConsoleW kernel32.dll 符、址、整、址、整 1
+窗 读控制台宽 ReadConsoleW kernel32.dll 符、址、整、址、整 1
+窗 设控制台模式 SetConsoleMode kernel32.dll 符、整 1
+窗 取控制台屏幕缓冲信息 GetConsoleScreenBufferInfo kernel32.dll 符、址 1
+窗 取模块文件名宽 GetModuleFileNameW kernel32.dll 整、址、整 1
+窗 查进程信息 NtQueryInformationProcess ntdll.dll 符、整、址、整、址 1
+窗 取当前目录宽 GetCurrentDirectoryW kernel32.dll 整、址 1
+窗 设当前目录宽 SetCurrentDirectoryW kernel32.dll 址 1
+窗 取环境变量宽 GetEnvironmentVariableW kernel32.dll 址、址、整 1
+窗 取环境串宽 GetEnvironmentStringsW kernel32.dll 无 1
+窗 释环境串宽 FreeEnvironmentStringsW kernel32.dll 长 1
+窗 取性能计数 QueryPerformanceCounter kernel32.dll 址 1
+窗 取性能计数频率 QueryPerformanceFrequency kernel32.dll 址 1
+窗 取无偏中断时间 QueryUnbiasedInterruptTime kernel32.dll 址 1
+窗 取精确文件时间 GetSystemTimePreciseAsFileTime kernel32.dll 址 0
+窗 取最近错误 GetLastError kernel32.dll 无 1
+窗 关闭句柄 CloseHandle kernel32.dll 符 1
+窗 取控制台模式 GetConsoleMode kernel32.dll 符、址 1
+窗 乘除 MulDiv kernel32.dll 符、符、符 1
+窗 取文件类型 GetFileType kernel32.dll 符 1
+窗 取活动处理器数 GetActiveProcessorCount kernel32.dll 整 1
+窗 打开文件宽 CreateFileW kernel32.dll 址、整、整、整、整、整、整 1
+窗 按句柄取文件信息 GetFileInformationByHandle kernel32.dll 符、址 1
+窗 取文件属性扩宽 GetFileAttributesExW kernel32.dll 址、整、址 1
+窗 设文件属性宽 SetFileAttributesW kernel32.dll 址、整 1
+窗 按句柄取文件信息扩 GetFileInformationByHandleEx kernel32.dll 符、整、址、整 1
+窗 建目录宽 CreateDirectoryW kernel32.dll 址、整 1
+窗 删文件宽 DeleteFileW kernel32.dll 址 1
+窗 删目录宽 RemoveDirectoryW kernel32.dll 址 1
+窗 移文件扩宽 MoveFileExW kernel32.dll 址、址、整 1
+窗 设文件指针扩 SetFilePointerEx kernel32.dll 符、符、址、整 1
+窗 刷文件缓冲 FlushFileBuffers kernel32.dll 符 1
+窗 设文件长度 SetEndOfFile kernel32.dll 符 1
+窗 生成密码随机数 BCryptGenRandom bcrypt.dll 整、址、整、整 1
+窗 建匿名管道 CreatePipe kernel32.dll 址、址、整、整 1
+窗 建进程宽 CreateProcessW kernel32.dll 空址、空址、整、整、整、整、空址、空址、址、址 1
+窗 初始化进程线程属性表 InitializeProcThreadAttributeList kernel32.dll 空址、整、整、址 1
+窗 更新进程线程属性 UpdateProcThreadAttribute kernel32.dll 址、整、整、址、整、空址、空址 1
+窗 删除进程线程属性表 DeleteProcThreadAttributeList kernel32.dll 址 0
+窗 取进程退出码 GetExitCodeProcess kernel32.dll 符、址 1
+窗 终止进程 TerminateProcess kernel32.dll 符、整 1
+窗 等单个对象 WaitForSingleObject kernel32.dll 符、整 1
+窗 复制句柄 DuplicateHandle kernel32.dll 符、符、符、址、整、整、整 1
+窗 等多个对象 WaitForMultipleObjects kernel32.dll 整、址、整、整 1
+窗 建候事件 CreateEventW kernel32.dll 空址、整、整、空址 1
+窗 复位事件 ResetEvent kernel32.dll 符 1
+窗 文件控制 NtFsControlFile ntdll.dll 符、符、空址、空址、址、整、空址、整、空址、整 1
+窗 套选事件 WSAEventSelect ws2_32.dll 符、符、整 1
+窗 套收事件 WSAEnumNetworkEvents ws2_32.dll 符、符、址 1
+窗 全局存况 GlobalMemoryStatusEx kernel32.dll 址 1
+窗 虚存分段 VirtualQuery kernel32.dll 长、址、整 1
+窗 页驻查询 K32QueryWorkingSetEx kernel32.dll 符、址、整 1
+窗 取当前进程号 GetCurrentProcessId kernel32.dll 无 1
+窗 开进程 OpenProcess kernel32.dll 整、整、整 1
+窗 取进程时间 GetProcessTimes kernel32.dll 符、址、址、址、址 1
+窗 建进程快照 CreateToolhelp32Snapshot kernel32.dll 整、整 1
+窗 进程首项宽 Process32FirstW kernel32.dll 符、址 1
+窗 进程次项宽 Process32NextW kernel32.dll 符、址 1
+窗 取终径宽 GetFinalPathNameByHandleW kernel32.dll 符、址、整、整 1
+窗 探查命名管道 PeekNamedPipe kernel32.dll 符、空址、整、空址、空址、空址 1
+窗 设句柄信息 SetHandleInformation kernel32.dll 符、整、整 1
+窗 睡眠 Sleep kernel32.dll 整 0
+窗 启动套接字 WSAStartup ws2_32.dll 整、址 1
+窗 建套接字 socket ws2_32.dll 整、整、整 1
+窗 控制套接字 ioctlsocket ws2_32.dll 符、整、址 1
+窗 设套接字选项 setsockopt ws2_32.dll 符、整、整、址、整 1
+窗 取套接字选项 getsockopt ws2_32.dll 符、整、整、址、址 1
+窗 绑定地址 bind ws2_32.dll 符、址、整 1
+窗 监听 listen ws2_32.dll 符、整 1
+窗 接受连接 accept ws2_32.dll 符、空址、空址 1
+窗 连接 connect ws2_32.dll 符、址、整 1
+窗 取套接字地址 getsockname ws2_32.dll 符、址、址 1
+窗 关闭套接字方向 shutdown ws2_32.dll 符、整 1
+窗 关闭套接字 closesocket ws2_32.dll 符 1
+窗 接收 recv ws2_32.dll 符、址、整、整 1
+窗 发送 send ws2_32.dll 符、址、整、整 1
+窗 发送至 sendto ws2_32.dll 符、址、整、整、址、整 1
+窗 接收自 recvfrom ws2_32.dll 符、址、整、整、址、址 1
+窗 取对端地址 getpeername ws2_32.dll 符、址、址 1
+窗 套接字轮询 WSAPoll ws2_32.dll 址、整、符 1
+完
+』
+也。
