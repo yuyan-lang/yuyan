@@ -111,12 +111,12 @@
 也。
 
 「书」于（「间合」
-　于『「：换行：」』
-　于（「列」
+　于「隔」曰『「：换行：」』
+　于「诸」曰（「列」
 　　【『(module (type $ints (array (mut i64)))』
 　　，「洒扫项串作文」于（「回收项并」于（「缀」以「洒扫项串」
 　　　　于（「线性栈基」于「元」）
-　　　　于（「遍」以「数」又以「洒扫项串」于（「起讫」于「零」于「七」）于「生」）））
+　　　　于（「遍」以「数」又以「洒扫项串」于「诸」曰（「起讫」于「零」于「七」）于「术」曰「生」）））
 　　，『(func (export "frame") (param $p i32) (param $n i64) (result i32) (local $end i32)
  local.get $p local.get $n call $reserve local.tee $end i32.const -1 i32.eq if i32.const -1 return end
  local.get $p local.get $n i32.wrap_i64 i32.store

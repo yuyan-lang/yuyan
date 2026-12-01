@@ -340,12 +340,20 @@
 　否则
 　　令「默认列」为
 　　　「遍」以「文」又以「急就值」
-　　　　于（「列」【『getUTCFullYear』，『getUTCMonth』，『getUTCDate』，『getUTCHours』，『getUTCMinutes』，『getUTCSeconds』，『getUTCMilliseconds』】）
-　　　　于（得「字段」而「急就数值」于（「急就日历栏」于「字段」于「基数」））而
+　　　　于「诸」曰（「列」
+　　　　　【『getUTCFullYear』
+　　　　　，『getUTCMonth』
+　　　　　，『getUTCDate』
+　　　　　，『getUTCHours』
+　　　　　，『getUTCMinutes』
+　　　　　，『getUTCSeconds』
+　　　　　，『getUTCMilliseconds』
+　　　　　】）
+　　　　于「术」曰（得「字段」而「急就数值」于（「急就日历栏」于「字段」于「基数」））而
 　　令「合列」为
 　　　「遍」以「数」又以「急就值」
-　　　　于（「列」【「零」，「一」，「二」，「三」，「四」，「五」，「六」】）
-　　　　于（得「序」而
+　　　　于「诸」曰（「列」【「零」，「一」，「二」，「三」，「四」，「五」，「六」】）
+　　　　于「术」曰（得「序」而
 　　　　　令「参序」为「序」减「起」而
 　　　　　若「俱且」于（「不小于」于「参序」于「零」）于（「参序」小于（「计」于「参列」））则
 　　　　　　「急就误实参」于「参列」于「参序」

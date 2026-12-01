@@ -13,8 +13,8 @@
 　　「析片段」于『<style>div { display:inline } p { display:flex }</style><div></div><p></p><span hidden></span><table><tr><td></td></tr></table>』而
 　令「显示串」为
 　　「缀文」于（「遍」
-　　　于（「问择器全」于「默认页」于『style,div,p,span,table,tr,td』）
-　　　于（得「节」而（「样式取值属」于（「篇求样式」于「节」）于「性显」）接『|』））而
+　　　于「诸」曰（「问择器全」于「默认页」于『style,div,p,span,table,tr,td』）
+　　　于「术」曰（得「节」而（「样式取值属」于（「篇求样式」于「节」）于「性显」）接『|』））而
 　令「」为
 　　若「文同」于「显示串」于『none|inline|flex|none|table|table-row|table-cell|』则「元」否则「告祸」以「有」于（『用户代理显示级联错误：』接「显示串」）而
 　令「根」为「析片段」于『<section><p id="末" class="段" style="color:green; margin-left:3px; width:var(--失,8px)">文</p></section>』而

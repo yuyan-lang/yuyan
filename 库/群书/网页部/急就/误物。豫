@@ -379,8 +379,8 @@
 　令「错匣」为「置匣」以（「或可有」于「急就值」）于「可无」而
 　令「诸构」为
 　　「遍」以「文」又以（「文」合「急就值」）
-　　　于（「列」【『Error』，『EvalError』，『RangeError』，『ReferenceError』，『SyntaxError』，『TypeError』，『URIError』，『AggregateError』】）
-　　　于（得「名称文」而
+　　　于「诸」曰（「列」【『Error』，『EvalError』，『RangeError』，『ReferenceError』，『SyntaxError』，『TypeError』，『URIError』，『AggregateError』】）
+　　　于「术」曰（得「名称文」而
 　　　　令「原型物」为若「文同」于「名称文」于『Error』则「根原型」否则「急就新误原型」于「名称文」于（「可有」于「根原型」）而
 　　　　令「构」为「急就新误构造器」于「名称文」于「原型物」而
 　　　　令「」为若「文同」于「名称文」于『Error』则「写匣」于「错匣」于（「可有」于「构」）否则「元」而
@@ -390,7 +390,7 @@
 　　　文言：规范言七原生误器之 [[Prototype]] 为 Error 之器：试架之 assert_throws_js 循 Object.getPrototypeOf(TypeError) 而上求名 Error 之术，不得则判非 Error 之类。：」
 　令「」为
 　　「遍」以（「文」合「急就值」）又以「有」
-　　　于「诸构」
-　　　于（得「对」而若「文同」于（「对」中「零」）于『Error』则「元」否则（「急就设原型」于（「对」中「一」）于（「读匣」于「错匣」）））而
+　　　于「诸」曰「诸构」
+　　　于「术」曰（得「对」而若「文同」于（「对」中「零」）于『Error』则「元」否则（「急就设原型」于（「对」中「一」）于（「读匣」于「错匣」）））而
 　「诸构」
 也。
