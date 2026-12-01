@@ -187,12 +187,12 @@
 纳 改保护 mprotect 226 10 址、整、整 1
 纳 改保护长 mprotect 226 10 长、长、整 1
 纳 复制描述符3 dup3 24 292 整、整、整 1
-纳 定位文件 lseek 62 8 整、符、整 1
+纳 定位文件 lseek 62 8 整、长、整 1
 纳 定位读64 pread64 67 17 整、址、整、长 1
-纳 定位写64 pwrite64 68 18 整、址、整、整 1
+纳 定位写64 pwrite64 68 18 整、址、整、长 1
 纳 同步文件 fsync 82 74 整 1
 纳 同步文件数据 fdatasync 83 75 整 1
-纳 截断文件 ftruncate 46 77 整、整 1
+纳 截断文件 ftruncate 46 77 整、长 1
 纳 文件控制 fcntl 25 72 整、整、整 1
 纳 建管道2 pipe2 59 293 址、整 1
 纳 带信号掩码轮询 ppoll 73 271 址、整、空址、空址 1
@@ -264,11 +264,12 @@
 檎 相对打开 _openat 整、址、整、变整 1 正
 檎 打开 _open 址、整、变整 1 正
 檎 关闭 _close 整 1 正
-檎 定位文件 _lseek 整、符、整 1 正
+檎 定位文件 _lseek 整、长、整 1 正
+檎 定位文件长 _lseek 整、长、整 1 否
 檎 定位读 _pread 整、址、整、长 1 正
-檎 定位写 _pwrite 整、址、整、符 1 正
+檎 定位写 _pwrite 整、址、整、长 1 正
 檎 同步文件 _fsync 整 1 正
-檎 截断文件 _ftruncate 整、符 1 正
+檎 截断文件 _ftruncate 整、长 1 正
 檎 文件控制 _fcntl 整、整、变整 1 正
 檎 文件控制址 _fcntl 整、整、变址 1 正
 檎 建管道 _pipe 址 1 正
@@ -456,7 +457,7 @@
 窗 删文件宽 DeleteFileW kernel32.dll 址 1
 窗 删目录宽 RemoveDirectoryW kernel32.dll 址 1
 窗 移文件扩宽 MoveFileExW kernel32.dll 址、址、整 1
-窗 设文件指针扩 SetFilePointerEx kernel32.dll 符、符、址、整 1
+窗 设文件指针扩 SetFilePointerEx kernel32.dll 符、长、址、整 1
 窗 刷文件缓冲 FlushFileBuffers kernel32.dll 符 1
 窗 设文件长度 SetEndOfFile kernel32.dll 符 1
 窗 生成密码随机数 BCryptGenRandom bcrypt.dll 整、址、整、整 1
