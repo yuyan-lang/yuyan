@@ -694,4 +694,9 @@
 　　于（「急就行脚本」于『let r=[typeof globalThis,globalThis===this,globalThis.Promise===Promise,typeof globalThis.Array,eval("1+2"),(0,eval)("var zq=5;zq*2"),typeof zq];globalThis.gg=7;r.push(gg);try{eval("var =")}catch(e){r.push(e instanceof SyntaxError);}r.push(eval(5),eval("(function(){return 1})")());r.join("|");』）
 　　于（「急就字符串值」于（「急就文字自串」于『object|true|true|function|3|10|number|7|true|5|1』）））
 　于『捷思全局对象顶层 this 与 eval』。
+「断言」
+　于（「急就严格等」
+　　于（「急就行脚本」于『function foo(){return 1;}let bound=foo.bind(null);let p=new Proxy(foo,{get(t,k){throw new Error("读了");}});Math.max.toString()==="function max() { [native code] }"&&parseInt.toString()==="function parseInt() { [native code] }"&&escape.toString()==="function escape() { [native code] }"&&Function.prototype.toString.call(bound)==="function () { [native code] }"&&Function.prototype.toString.call(p)==="function () { [native code] }";』）
+　　于（「急就布尔」于「阳」））
+　于『捷思原生函数文字表示带函数名』。
 「书」于『捷思值冒烟通过』。
