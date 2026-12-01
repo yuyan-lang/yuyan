@@ -1,5 +1,5 @@
-「：汉语：通称网平测脚本驱动（wpt testdriver vendor）。网页一致性的运行器给网平测页面出的 testdriver-vendor：把 test_driver 的 action_sequence、send_keys、click 与几个无障碍查询接到本页的事件派发上。指针动作按官方次序走：移到新目标先派 pointerout／pointerleave／mouseout／mouseleave，再派 pointerover／pointerenter／mouseover／mouseenter，然后才是 move；按下、抬起与点击都先过一遍这个切换。取目标用页面自己的 document.elementFromPoint（篇系里接的页几何点下），没有就派给文档根。以元素为原点的移动按元素中心（WebDriver 的视内中心点）算，以 pointer 为原点的按当前位置算，指针位置在几次动作序列之间保留。无障碍查询读 aria-label 与 role。键名照 WebDriver 的特殊键（U+E000 起）译成 key 值；修饰键（Shift、Control、Alt、Meta）在 send_keys 里按一下按下、再按一下抬起，送完全部抬起，键盘事件带上修饰键状态；按着 Ctrl、Alt、Meta 时不打字。上下方向键落在数字框上照用户步进：keydown 没被取消就先派可取消的 beforeinput，没被取消、页面还在、焦点还在它上面才步进，再派 input 与 change。送键看元素所在文档的焦点，框里的元素也送得到。页面装了测驱函数时（运行器置网页测驱开，见篇员「装测驱」），指针移到新元素时设悬停态（:hover），按下设按下态、抬起清掉（:active），按下指针（mousedown 没被取消）走用户点按，送键前以键盘来源聚焦目标，Tab 键（keydown 没被取消）顺序移焦，按下算数的键（不是修饰键，也没按着 Ctrl、Alt、Meta）记一次键盘交互，:focus-visible 由此照选择器四级的启发规则判定。
-　　文言：网平测之驱动：网页一致性之行者所以予网平试页者：以 test_driver 之动作序列、送键、点击与数事，接于本页事件之派。指针之动循官方之次：移于新标则先派 out、leave、out、leave 四事，次派 over、enter、over、enter，然后乃移；按、抬与点击皆先过此切换。取标用页面自有之 document.elementFromPoint（篇系所接页几何之点下），无则派于根。以元素为原点之移依元素之中（WebDriver 视内之中点）算，以 pointer 为原点者依今位算，指针之位于数次动作序列之间存之。无障碍之问，读 aria-label 与 role。键名依 WebDriver 之特键（U+E000 起）译为 key 之值；修饰之键（Shift、Control、Alt、Meta）于送键中一按则下、再按则起，送毕尽起，键事带修饰之态；按着 Ctrl、Alt、Meta 则不入文。上下之键落于数框，依用户之步：keydown 未罢则先派可罢之 beforeinput，未罢、页犹在、焦犹在其上乃步之，次派 input 与 change。送键视元素所在之篇之焦，框中之节亦可送。页装测驱之函（行者置测驱开，见篇员「装测驱」），则指针移于新节设悬之态（:hover），按则设按之态、抬则去之（:active），按指针（mousedown 未罢）循用户点按，送键之前以键盘之源聚其标，Tab 之键（keydown 未罢）顺序移焦，按可计之键（非修饰，亦未按着 Ctrl、Alt、Meta）记一键盘之交，:focus-visible 由是依选择器四级之启发而判。：」
+「：汉语：通称网平测脚本驱动（wpt testdriver vendor）。网页一致性的运行器给网平测页面出的 testdriver-vendor：把 test_driver 的 action_sequence、send_keys、click 与几个无障碍查询接到本页的事件派发上。指针动作按官方次序走：移到新目标先派 pointerout／pointerleave／mouseout／mouseleave，再派 pointerover／pointerenter／mouseover／mouseenter，然后才是 move；按下、抬起与点击都先过一遍这个切换。取目标用页面自己的 document.elementFromPoint（篇系里接的页几何点下），没有就派给文档根。以元素为原点的移动按元素中心（WebDriver 的视内中心点）算，以 pointer 为原点的按当前位置算，指针位置在几次动作序列之间保留。无障碍查询读 aria-label 与 role。键名照 WebDriver 的特殊键（U+E000 起）译成 key 值；修饰键（Shift、Control、Alt、Meta）在 send_keys 里按一下按下、再按一下抬起，送完全部抬起，键盘事件带上修饰键状态；按着 Ctrl、Alt、Meta 时不打字。上下方向键落在数字框上照用户步进：keydown 没被取消就先派可取消的 beforeinput，没被取消、页面还在、焦点还在它上面才步进，再派 input 与 change。送键看元素所在文档的焦点，框里的元素也送得到。页面装了测驱函数时（运行器置网页测驱开，见篇员「装测驱」），指针移到新元素时设悬停态（:hover），按下设按下态、抬起清掉（:active），按下指针（mousedown 没被取消）走用户点按，送键前以键盘来源聚焦目标，Tab 键（keydown 没被取消）顺序移焦，按着 Shift 则逆序移焦（Shift+Tab），按下算数的键（不是修饰键，也没按着 Ctrl、Alt、Meta）记一次键盘交互，:focus-visible 由此照选择器四级的启发规则判定。
+　　文言：网平测之驱动：网页一致性之行者所以予网平试页者：以 test_driver 之动作序列、送键、点击与数事，接于本页事件之派。指针之动循官方之次：移于新标则先派 out、leave、out、leave 四事，次派 over、enter、over、enter，然后乃移；按、抬与点击皆先过此切换。取标用页面自有之 document.elementFromPoint（篇系所接页几何之点下），无则派于根。以元素为原点之移依元素之中（WebDriver 视内之中点）算，以 pointer 为原点者依今位算，指针之位于数次动作序列之间存之。无障碍之问，读 aria-label 与 role。键名依 WebDriver 之特键（U+E000 起）译为 key 之值；修饰之键（Shift、Control、Alt、Meta）于送键中一按则下、再按则起，送毕尽起，键事带修饰之态；按着 Ctrl、Alt、Meta 则不入文。上下之键落于数框，依用户之步：keydown 未罢则先派可罢之 beforeinput，未罢、页犹在、焦犹在其上乃步之，次派 input 与 change。送键视元素所在之篇之焦，框中之节亦可送。页装测驱之函（行者置测驱开，见篇员「装测驱」），则指针移于新节设悬之态（:hover），按则设按之态、抬则去之（:active），按指针（mousedown 未罢）循用户点按，送键之前以键盘之源聚其标，Tab 之键（keydown 未罢）顺序移焦，按着 Shift 则逆序移焦（Shift+Tab），按可计之键（非修饰，亦未按着 Ctrl、Alt、Meta）记一键盘之交，:focus-visible 由是依选择器四级之启发而判。：」
 寻观「豫章」之书。
 寻观「豫章」之「形制」之「帛书」之书。
 
@@ -51,6 +51,7 @@
 　　，『  hooks["__豫言测驱键聚"] = typeof __豫言测驱键聚 === "function" ? __豫言测驱键聚 : null;』
 　　，『  hooks["__豫言测驱按键"] = typeof __豫言测驱按键 === "function" ? __豫言测驱按键 : null;』
 　　，『  hooks["__豫言测驱制表"] = typeof __豫言测驱制表 === "function" ? __豫言测驱制表 : null;』
+　　，『  hooks["__豫言测驱逆制表"] = typeof __豫言测驱逆制表 === "function" ? __豫言测驱逆制表 : null;』
 　　，『  hooks["__豫言测驱点按"] = typeof __豫言测驱点按 === "function" ? __豫言测驱点按 : null;』
 　　，『  hooks["__豫言测驱悬停"] = typeof __豫言测驱悬停 === "function" ? __豫言测驱悬停 : null;』
 　　，『  hooks["__豫言测驱按下"] = typeof __豫言测驱按下 === "function" ? __豫言测驱按下 : null;』
@@ -112,7 +113,7 @@
 　　，『    if (kb) { kb(); }』
 　　，『  };』
 　　，『  var tabFrom = function (from) {』
-　　，『    var tab = hook("__豫言测驱制表");』
+　　，『    var tab = mods.Shift ? hook("__豫言测驱逆制表") : hook("__豫言测驱制表");』
 　　，『    if (tab && !chord()) { tab(from); }』
 　　，『  };』
 　　，『  var printable = function (k) {』
