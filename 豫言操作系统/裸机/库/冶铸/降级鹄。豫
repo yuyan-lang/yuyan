@@ -812,6 +812,7 @@
 　，『调窗框』与『AdjustWindowRectEx』与『user32.dll』与（「列」【「址参」，「整参」，「整参」，「整参」】）与「一」
 　，『调窗框按素准』与『AdjustWindowRectExForDpi』与『user32.dll』与（「列」【「址参」，「整参」，「整参」，「整参」，「整参」】）与「一」
 　，『取系统素准』与『GetDpiForSystem』与『user32.dll』与（「罄」以「参类」）与「一」
+　，『取系统度量』与『GetSystemMetrics』与『user32.dll』与（「列」【「整参」】）与「一」
 　，『取工作区』与『SystemParametersInfoW』与『user32.dll』与（「列」【「整参」，「整参」，「址参」，「整参」】）与「一」
 　，『开剪』与『OpenClipboard』与『user32.dll』与（「列」【「长参」】）与「一」
 　，『闭剪』与『CloseClipboard』与『user32.dll』与（「罄」以「参类」）与「一」
