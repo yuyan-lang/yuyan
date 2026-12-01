@@ -1,5 +1,5 @@
-「：汉语：通称网平测脚本驱动（wpt testdriver vendor）。网页一致性的运行器给网平测页面出的 testdriver-vendor：把 test_driver 的 action_sequence、send_keys、click 与几个无障碍查询接到本页的事件派发上。指针动作按官方次序走：移到新目标先派 pointerout／pointerleave／mouseout／mouseleave，再派 pointerover／pointerenter／mouseover／mouseenter，然后才是 move；按下、抬起与点击都先过一遍这个切换。取目标用页面自己的 document.elementFromPoint（篇系里接的页几何点下），没有就派给文档根。无障碍查询读 aria-label 与 role。
-　　文言：网平测之驱动：网页一致性之行者所以予网平试页者：以 test_driver 之动作序列、送键、点击与数事，接于本页事件之派。指针之动循官方之次：移于新标则先派 out、leave、out、leave 四事，次派 over、enter、over、enter，然后乃移；按、抬与点击皆先过此切换。取标用页面自有之 document.elementFromPoint（篇系所接页几何之点下），无则派于根。无障碍之问，读 aria-label 与 role。：」
+「：汉语：通称网平测脚本驱动（wpt testdriver vendor）。网页一致性的运行器给网平测页面出的 testdriver-vendor：把 test_driver 的 action_sequence、send_keys、click 与几个无障碍查询接到本页的事件派发上。指针动作按官方次序走：移到新目标先派 pointerout／pointerleave／mouseout／mouseleave，再派 pointerover／pointerenter／mouseover／mouseenter，然后才是 move；按下、抬起与点击都先过一遍这个切换。取目标用页面自己的 document.elementFromPoint（篇系里接的页几何点下），没有就派给文档根。以元素为原点的移动按元素中心（WebDriver 的视内中心点）算，以 pointer 为原点的按当前位置算，指针位置在几次动作序列之间保留。无障碍查询读 aria-label 与 role。键名照 WebDriver 的特殊键（U+E000 起）译成 key 值；修饰键（Shift、Control、Alt、Meta）在 send_keys 里按一下按下、再按一下抬起，送完全部抬起，键盘事件带上修饰键状态；按着 Ctrl、Alt、Meta 时不打字。上下方向键落在数字框上照用户步进：keydown 没被取消就先派可取消的 beforeinput，没被取消、页面还在、焦点还在它上面才步进，再派 input 与 change。送键看元素所在文档的焦点，框里的元素也送得到。页面装了测驱函数时（运行器置网页测驱开，见篇员「装测驱」），指针移到新元素时设悬停态（:hover），按下设按下态、抬起清掉（:active），按下指针（mousedown 没被取消）走用户点按，送键前以键盘来源聚焦目标，Tab 键（keydown 没被取消）顺序移焦，按下算数的键（不是修饰键，也没按着 Ctrl、Alt、Meta）记一次键盘交互，:focus-visible 由此照选择器四级的启发规则判定。
+　　文言：网平测之驱动：网页一致性之行者所以予网平试页者：以 test_driver 之动作序列、送键、点击与数事，接于本页事件之派。指针之动循官方之次：移于新标则先派 out、leave、out、leave 四事，次派 over、enter、over、enter，然后乃移；按、抬与点击皆先过此切换。取标用页面自有之 document.elementFromPoint（篇系所接页几何之点下），无则派于根。以元素为原点之移依元素之中（WebDriver 视内之中点）算，以 pointer 为原点者依今位算，指针之位于数次动作序列之间存之。无障碍之问，读 aria-label 与 role。键名依 WebDriver 之特键（U+E000 起）译为 key 之值；修饰之键（Shift、Control、Alt、Meta）于送键中一按则下、再按则起，送毕尽起，键事带修饰之态；按着 Ctrl、Alt、Meta 则不入文。上下之键落于数框，依用户之步：keydown 未罢则先派可罢之 beforeinput，未罢、页犹在、焦犹在其上乃步之，次派 input 与 change。送键视元素所在之篇之焦，框中之节亦可送。页装测驱之函（行者置测驱开，见篇员「装测驱」），则指针移于新节设悬之态（:hover），按则设按之态、抬则去之（:active），按指针（mousedown 未罢）循用户点按，送键之前以键盘之源聚其标，Tab 之键（keydown 未罢）顺序移焦，按可计之键（非修饰，亦未按着 Ctrl、Alt、Meta）记一键盘之交，:focus-visible 由是依选择器四级之启发而判。：」
 寻观「豫章」之书。
 寻观「豫章」之「形制」之「帛书」之书。
 
@@ -21,10 +21,10 @@
 　　，『    return root();』
 　　，『  };』
 　　，『  var fire = function (type, target, x, y, button, detail, bub) {』
-　　，『    if (!target) { return; }』
+　　，『    if (!target) { return true; }』
 　　，『    var ev = doc.createEvent("MouseEvent");』
 　　，『    ev.initMouseEvent(type, bub, true, window, detail || 0, x, y, x, y, false, false, false, false, button || 0, null);』
-　　，『    target.dispatchEvent(ev);』
+　　，『    return target.dispatchEvent(ev);』
 　　，『  };』
 　　，『  var hover = function (x, y) {』
 　　，『    var t = at(x, y);』
@@ -35,6 +35,8 @@
 　　，『        fire("mouseout", last, x, y, 0, 0, true);』
 　　，『        fire("mouseleave", last, x, y, 0, 0, false);』
 　　，『      }』
+　　，『      var hv = hook("__豫言测驱悬停");』
+　　，『      if (hv && t) { hv(t); }』
 　　，『      if (t) {』
 　　，『        fire("pointerover", t, x, y, 0, 0, true);』
 　　，『        fire("pointerenter", t, x, y, 0, 0, false);』
@@ -45,71 +47,184 @@
 　　，『    }』
 　　，『    return t || root();』
 　　，『  };』
+　　，『  var hooks = {};』
+　　，『  hooks["__豫言测驱键聚"] = typeof __豫言测驱键聚 === "function" ? __豫言测驱键聚 : null;』
+　　，『  hooks["__豫言测驱按键"] = typeof __豫言测驱按键 === "function" ? __豫言测驱按键 : null;』
+　　，『  hooks["__豫言测驱制表"] = typeof __豫言测驱制表 === "function" ? __豫言测驱制表 : null;』
+　　，『  hooks["__豫言测驱点按"] = typeof __豫言测驱点按 === "function" ? __豫言测驱点按 : null;』
+　　，『  hooks["__豫言测驱悬停"] = typeof __豫言测驱悬停 === "function" ? __豫言测驱悬停 : null;』
+　　，『  hooks["__豫言测驱按下"] = typeof __豫言测驱按下 === "function" ? __豫言测驱按下 : null;』
+　　，『  hooks["__豫言测驱抬起"] = typeof __豫言测驱抬起 === "function" ? __豫言测驱抬起 : null;』
+　　，『  var hook = function (name) { return hooks[name] || null; };』
 　　，『  var press = function (x, y) {』
 　　，『    var t = hover(x, y);』
 　　，『    fire("pointerdown", t, x, y, 0, 1, true);』
-　　，『    fire("mousedown", t, x, y, 0, 1, true);』
+　　，『    var go = fire("mousedown", t, x, y, 0, 1, true);』
+　　，『    var dn = hook("__豫言测驱按下");』
+　　，『    if (dn && t) { dn(t); }』
+　　，『    var tap = hook("__豫言测驱点按");』
+　　，『    if (tap && t && go) { tap(t); }』
 　　，『  };』
 　　，『  var release = function (x, y, button) {』
 　　，『    var t = hover(x, y);』
 　　，『    var b = button || 0;』
 　　，『    fire("pointerup", t, x, y, b, 1, true);』
 　　，『    fire("mouseup", t, x, y, b, 1, true);』
+　　，『    var up = hook("__豫言测驱抬起");』
+　　，『    if (up) { up(); }』
 　　，『    fire("click", t, x, y, b, 1, true);』
 　　，『  };』
+　　，『  var special = {};』
+　　，『  var named = function (code, name) { special[String.fromCharCode(code)] = name; };』
+　　，『  named(0xE003, "Backspace");』
+　　，『  named(0xE004, "Tab");』
+　　，『  named(0xE006, "Enter");』
+　　，『  named(0xE007, "Enter");』
+　　，『  named(0xE008, "Shift");』
+　　，『  named(0xE009, "Control");』
+　　，『  named(0xE00A, "Alt");』
+　　，『  named(0xE00C, "Escape");』
+　　，『  named(0xE00D, " ");』
+　　，『  named(0xE012, "ArrowLeft");』
+　　，『  named(0xE013, "ArrowUp");』
+　　，『  named(0xE014, "ArrowRight");』
+　　，『  named(0xE015, "ArrowDown");』
+　　，『  named(0xE017, "Delete");』
+　　，『  named(0xE03D, "Meta");』
+　　，『  named(0xE050, "Shift");』
+　　，『  named(0xE051, "Control");』
+　　，『  named(0xE052, "Alt");』
+　　，『  named(0xE053, "Meta");』
+　　，『  var keyName = function (k) { return special[k] || k; };』
+　　，『  var mods = { Shift: false, Control: false, Alt: false, Meta: false };』
+　　，『  var isMod = function (name) { return name === "Shift" || name === "Control" || name === "Alt" || name === "Meta"; };』
+　　，『  var chord = function () { return mods.Control || mods.Alt || mods.Meta; };』
 　　，『  var key = function (target, type, value) {』
 　　，『    var ev = doc.createEvent("KeyboardEvent");』
-　　，『    ev.initKeyboardEvent(type, true, true, window, value || "", 0, false, false, false, false);』
+　　，『    ev.initKeyboardEvent(type, true, true, window, value || "", 0, mods.Control, mods.Alt, mods.Shift, mods.Meta);』
 　　，『    var el = target || doc.activeElement || root();』
-　　，『    if (el) { el.dispatchEvent(ev); }』
+　　，『    if (el) { return el.dispatchEvent(ev); }』
+　　，『    return true;』
 　　，『  };』
-　　，『  var origin = function (a) {』
+　　，『  var counted = function (name) {』
+　　，『    if (isMod(name) || chord()) { return; }』
+　　，『    var kb = hook("__豫言测驱按键");』
+　　，『    if (kb) { kb(); }』
+　　，『  };』
+　　，『  var tabFrom = function (from) {』
+　　，『    var tab = hook("__豫言测驱制表");』
+　　，『    if (tab && !chord()) { tab(from); }』
+　　，『  };』
+　　，『  var printable = function (k) {』
+　　，『    if (k.length !== 1) { return false; }』
+　　，『    var c = k.charCodeAt(0);』
+　　，『    return c >= 32 && !(c >= 0xE000 && c <= 0xF8FF);』
+　　，『  };』
+　　，『  var origin = function (a, st) {』
 　　，『    var o = a.origin;』
+　　，『    if (o === "pointer") { return { x: st.x, y: st.y }; }』
 　　，『    if (o && typeof o === "object" && typeof o.getBoundingClientRect === "function") {』
 　　，『      var r = o.getBoundingClientRect();』
-　　，『      return { x: r.left || 0, y: r.top || 0 };』
+　　，『      return { x: Math.floor((r.left || 0) + (r.width || 0) / 2), y: Math.floor((r.top || 0) + (r.height || 0) / 2) };』
 　　，『    }』
 　　，『    return { x: 0, y: 0 };』
 　　，『  };』
 　　，『  var move = function (a, st) {』
-　　，『    var o = origin(a);』
+　　，『    var o = origin(a, st);』
 　　，『    if (typeof a.x === "number") { st.x = o.x + a.x; }』
 　　，『    if (typeof a.y === "number") { st.y = o.y + a.y; }』
+　　，『  };』
+　　，『  var keyDownOne = function (target, k) {』
+　　，『    var name = keyName(k);』
+　　，『    if (isMod(name)) { mods[name] = true; key(target, "keydown", name); return; }』
+　　，『    counted(name);』
+　　，『    if (name === "Tab") {』
+　　，『      var from = doc.activeElement || root();』
+　　，『      if (key(from, "keydown", "Tab")) { tabFrom(from); }』
+　　，『      return;』
+　　，『    }』
+　　，『    key(target, "keydown", name);』
+　　，『  };』
+　　，『  var keyUpOne = function (target, k) {』
+　　，『    var name = keyName(k);』
+　　，『    if (isMod(name)) { mods[name] = false; }』
+　　，『    key(target, "keyup", name);』
 　　，『  };』
 　　，『  var one = function (a, st) {』
 　　，『    var t = a.type || "";』
 　　，『    if (t === "pointerMove") { move(a, st); var mt = hover(st.x, st.y); fire("pointermove", mt, st.x, st.y, 0, 0, true); fire("mousemove", mt, st.x, st.y, 0, 0, true); }』
 　　，『    else if (t === "pointerDown") { move(a, st); press(st.x, st.y); }』
 　　，『    else if (t === "pointerUp") { move(a, st); release(st.x, st.y, a.button || 0); }』
-　　，『    else if (t === "keyDown") { key(a.target, "keydown", a.value || ""); }』
-　　，『    else if (t === "keyUp") { key(a.target, "keyup", a.value || ""); }』
+　　，『    else if (t === "keyDown") { keyDownOne(a.target, a.value || ""); }』
+　　，『    else if (t === "keyUp") { keyUpOne(a.target, a.value || ""); }』
 　　，『  };』
+　　，『  var pointerAt = { x: 0, y: 0 };』
 　　，『  var run = function (actions) {』
 　　，『    if (!actions) { return; }』
 　　，『    for (var i = 0; i < actions.length; i++) {』
 　　，『      var seq = actions[i];』
 　　，『      var acts = (seq && seq.actions) || [];』
-　　，『      var st = { x: 0, y: 0 };』
+　　，『      var st = pointerAt;』
 　　，『      for (var j = 0; j < acts.length; j++) { one(acts[j], st); }』
 　　，『    }』
 　　，『  };』
+　　，『  var numberInput = function (el) { return !!el && el.tagName === "INPUT" && String(el.type).toLowerCase() === "number"; };』
+　　，『  var alive = function (el) {』
+　　，『    var d = el.ownerDocument;』
+　　，『    var w = d ? d.defaultView : null;』
+　　，『    if (!w || d.activeElement !== el) { return false; }』
+　　，『    var fe = null;』
+　　，『    try { fe = w.frameElement; } catch (e) { fe = null; }』
+　　，『    return !(fe && !fe.isConnected);』
+　　，『  };』
+　　，『  var spin = function (el, up) {』
+　　，『    var bi = new InputEvent("beforeinput", { bubbles: true, cancelable: true, composed: true, inputType: "insertReplacementText" });』
+　　，『    if (!el.dispatchEvent(bi) || !alive(el)) { return; }』
+　　，『    try { if (up) { el.stepUp(); } else { el.stepDown(); } } catch (e) { return; }』
+　　，『    el.dispatchEvent(new InputEvent("input", { bubbles: true, composed: true, inputType: "insertReplacementText" }));』
+　　，『    el.dispatchEvent(new Event("change", { bubbles: true }));』
+　　，『  };』
 　　，『  var typeOne = function (el, k) {』
 　　，『    var target = el || doc.activeElement || root();』
-　　，『    var names = { "\uE003": "Backspace", "\uE017": "Delete", "\uE006": "Enter" };』
-　　，『    var name = names[k] || k;』
-　　，『    key(target, "keydown", name);』
-　　，『    if (k === "\uE003") { doc.execCommand("delete", false, null); }』
-　　，『    else if (k === "\uE017") { doc.execCommand("deleteForward", false, null); }』
-　　，『    else if (k === "\uE006") { doc.execCommand("insertText", false, String.fromCharCode(10)); }』
-　　，『    else if (k.length === 1) { doc.execCommand("insertText", false, k); }』
-　　，『    key(target, "keypress", name);』
+　　，『    var name = keyName(k);』
+　　，『    if (isMod(name)) {』
+　　，『      mods[name] = !mods[name];』
+　　，『      key(target, mods[name] ? "keydown" : "keyup", name);』
+　　，『      return;』
+　　，『    }』
+　　，『    counted(name);』
+　　，『    if (name === "Tab") {』
+　　，『      var from = doc.activeElement || root();』
+　　，『      if (key(from, "keydown", "Tab")) { tabFrom(from); }』
+　　，『      key(doc.activeElement || root(), "keyup", "Tab");』
+　　，『      return;』
+　　，『    }』
+　　，『    var go = key(target, "keydown", name);』
+　　，『    if (go && !chord() && (name === "ArrowUp" || name === "ArrowDown") && numberInput(target)) { spin(target, name === "ArrowUp"); }』
+　　，『    if (!chord()) {』
+　　，『      if (name === "Backspace") { doc.execCommand("delete", false, null); }』
+　　，『      else if (name === "Delete") { doc.execCommand("deleteForward", false, null); }』
+　　，『      else if (name === "Enter") { doc.execCommand("insertText", false, String.fromCharCode(10)); }』
+　　，『      else if (printable(name)) { doc.execCommand("insertText", false, name); }』
+　　，『    }』
+　　，『    if (name === "Enter" || printable(name)) { key(target, "keypress", name); }』
 　　，『    key(target, "keyup", name);』
+　　，『  };』
+　　，『  var releaseMods = function (target) {』
+　　，『    var all = ["Shift", "Control", "Alt", "Meta"];』
+　　，『    for (var i = 0; i < all.length; i++) {』
+　　，『      if (mods[all[i]]) { mods[all[i]] = false; key(target, "keyup", all[i]); }』
+　　，『    }』
 　　，『  };』
 　　，『  window.test_driver_internal = {』
 　　，『    action_sequence: function (actions, context) { run(actions); return done(); },』
 　　，『    send_keys: function (element, keys) {』
 　　，『      var s = String(keys === null || keys === undefined ? "" : keys);』
-　　，『      for (var i = 0; i < s.length; i++) { typeOne(element, s.charAt(i)); }』
+　　，『      var edoc = (element && element.ownerDocument) || doc;』
+　　，『      var focusKb = hook("__豫言测驱键聚");』
+　　，『      if (focusKb && element && edoc.activeElement !== element) { focusKb(element); }』
+　　，『      for (var i = 0; i < s.length; i++) { typeOne(edoc.activeElement === element ? element : null, s.charAt(i)); }』
+　　，『      releaseMods(edoc.activeElement === element ? element : null);』
 　　，『      return done();』
 　　，『    },』
 　　，『    click: function (element, context) {』
