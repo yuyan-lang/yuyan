@@ -262,6 +262,9 @@
 纳 寓管 pipe2 59 293 址、整 1
 纳 建伺 inotify_init1 26 294 整 1
 纳 加伺 inotify_add_watch 27 254 整、址、整 1
+纳 取父进程号 getppid 173 110 无 1
+纳 进程控制 prctl 167 157 整、整 1
+纳 设调度优先 setpriority 140 141 整、整、整 1
 檎 地址候令 ___ulock_wait2 整、址、长、长、长 1 否
 檎 地址醒令 ___ulock_wake 整、址、长 1 否
 檎 读 _read 整、址、整 1 正
@@ -349,6 +352,7 @@
 檎 屏信号 _sigprocmask 整、址、空址 1 正
 檎 建候列 _kqueue 无 1 正
 檎 候列 _kevent 整、空址、整、址、整、空址 1 正
+檎 设调度优先 _setpriority 整、整、整 1 正
 本 打开动态库 dlopen 址、整 指 0 否
 本 查动态符号 dlsym 槽长、址 指 0 否
 本 原生动态调用块 豫言动态调用块 址 无 0 正
@@ -522,6 +526,10 @@
 窗 接收自 recvfrom ws2_32.dll 符、址、整、整、址、址 1
 窗 取对端地址 getpeername ws2_32.dll 符、址、址 1
 窗 套接字轮询 WSAPoll ws2_32.dll 址、整、符 1
+窗 建作业对象 CreateJobObjectW kernel32.dll 空址、空址 1
+窗 设作业信息 SetInformationJobObject kernel32.dll 符、整、址、整 1
+窗 进程入作业 AssignProcessToJobObject kernel32.dll 符、符 1
+窗 设优先级类 SetPriorityClass kernel32.dll 符、整 1
 完
 』
 也。
