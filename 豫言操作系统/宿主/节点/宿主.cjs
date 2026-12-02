@@ -615,17 +615,9 @@ function 执行(参数, 缓存, 轮, 本工 = workerData) {
   let 退出码=0;
   // 文言：_start 先行静态之初置，乃召入口之函。汉语：_start 先做静态初始化，再调用入口函数「入口」（提案 00006）。
   try{if(单元目录)装入单元们(单元目录);else{今实例=new WebAssembly.Instance(模块,{...造导入(模块),...打断之导入(模块)});今实例.exports._start();}}catch(错){if(错.退出码===undefined)throw 错;退出码=错.退出码;}finally{文件能力.清理();终端输入.退出();}
-  // 文言：承构志之工务，书定标行；显设 豫言诺驿统计 者，仍书旧详数。旧通调已删，其调用数为零。汉语：仅继承构建日志的 worker 写 marker 行；显式 豫言诺驿统计 仍保留详细 JSON；宿主调用数字段计旧通用调用，删除后为零。
-  const 工务任务=本工.编译线程||本工.参数?.includes('--mode=worker');
-  const 工务统计=工务任务&&!!process.env.豫言构建日志运行;
-  if(!工务统计&&process.env.豫言诺驿统计!=='1')return {模块,退出码};
-  if(工务统计){
-    const 统计=JSON.stringify({模块准备毫秒:Math.round(编译毕-开始),执行毫秒:Math.round(performance.now()-编译毕),宿主调用数:0});
-    const 行='YY_BUILD_TASK_STATS\t'+统计;
-    if(本工.复用线程)写输出(2,Buffer.from(行+'\n'));else console.error(行);
-  }else{
-    const 统计=JSON.stringify({轮次:轮,复用模块:!!缓存,引擎:process.versions.v8,进程:process.pid,线程:threadId,编译工作模式:process.env.豫言诺驿编译工作模式??'threads',模块准备毫秒:编译毕-开始,执行毫秒:performance.now()-编译毕,宿主调用数:0});
-    if(本工.复用线程)写输出(2,Buffer.from(统计+'\n'));else console.error(统计);
-  }
+  // 文言：显设 豫言诺驿统计 者，书详数。工务之统旧书标行于误出，构建之驱十二月二日起不复析之（役统随常驻之工之果帧另交，议一八三八），故删。汉语：显式 豫言诺驿统计=1 时印详细 JSON；编译工作任务的统计 marker 行已删（2026-12-02，#1838：构建驱动不再从误出解析统计，任务统计随常驻工作者的结果帧另交）。
+  if(process.env.豫言诺驿统计!=='1')return {模块,退出码};
+  const 统计=JSON.stringify({轮次:轮,复用模块:!!缓存,引擎:process.versions.v8,进程:process.pid,线程:threadId,编译工作模式:process.env.豫言诺驿编译工作模式??'threads',模块准备毫秒:编译毕-开始,执行毫秒:performance.now()-编译毕,宿主调用数:0});
+  if(本工.复用线程)写输出(2,Buffer.from(统计+'\n'));else console.error(统计);
   return {模块,退出码};
 }
