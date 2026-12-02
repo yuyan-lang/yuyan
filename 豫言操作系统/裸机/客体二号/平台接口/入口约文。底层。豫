@@ -270,6 +270,7 @@
 纳 等信号 rt_sigtimedwait 137 128 址、空址、址、整 1
 纳 建计时器 timer_create 107 222 整、址、址 1
 纳 设计时器 timer_settime 110 223 整、整、址、空址 1
+纳 重映射 mremap 216 25 长、长、长、整、长 1
 檎 地址候令 ___ulock_wait2 整、址、长、长、长 1 否
 檎 地址醒令 ___ulock_wake 整、址、长 1 否
 檎 读 _read 整、址、整 1 正
