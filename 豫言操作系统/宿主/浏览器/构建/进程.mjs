@@ -461,6 +461,7 @@ export class 进程表 {
       case '设长': { const 旧 = this.文件系统.读(参[0]), 新 = new Uint8Array(参[1]); 新.set(旧.subarray(0, Math.min(旧.length, 参[1]))); this.文件系统.写(参[0], 新); return undefined; }
       case '列详': return this.文件系统.列(参[0]).map(名 => { const 全 = 规范路径(名, 参[0]); return [名, this.文件系统.是目录(全) ? 1 : this.文件系统.是文件(全) ? 0 : 2]; });
       case '建目录': this.文件系统.建目录(参[0]); return undefined;
+      case '新建目录': return this.文件系统.新建目录(参[0]);
       case '删径': {
         if (this.文件系统.是目录(参[0])) { if (this.文件系统.列(参[0]).length) throw Error('目录非空：' + 参[0]); this.文件系统.删全部(参[0]); }
         else this.文件系统.删文件(参[0]);
