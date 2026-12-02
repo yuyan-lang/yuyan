@@ -289,6 +289,7 @@
 檎 相对建目录 _mkdirat 整、址、整 1 正
 檎 相对删除 _unlinkat 整、址、整 1 正
 檎 相对改名 _renameat 整、址、整、址 1 正
+檎 相对改名扩 _renameatx_np 整、址、整、址、整 1 正
 檎 相对读链接 _readlinkat 整、址、址、整 1 正
 檎 相对建链 _symlinkat 址、整、址 1 正
 檎 相对链接 _linkat 整、址、整、址、整 1 正
