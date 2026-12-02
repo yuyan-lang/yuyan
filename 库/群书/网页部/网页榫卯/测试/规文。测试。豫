@@ -34,6 +34,11 @@
 　　　于「名」曰『空 @media 嵌在 div 里不占多余行』
 　　　于「实」曰（「首规文」于『div { @media screen { } }』）
 　　　于「望」曰『div {「：换行：」  @media screen {「：换行：」}「：换行：」}』而
+　令「」为
+　　「检查」
+　　　于「名」曰『嵌在样式规则里的 @font-face 整条丢掉』
+　　　于「实」曰（「首规文」于『div { @font-face { &.a { font-size: 10px; } } @media screen { &.a { color: red; } @font-face { &.a { font-size: 10px; } } } }』）
+　　　于「望」曰『div {「：换行：」  @media screen {「：换行：」  &.a { color: red; }「：换行：」}「：换行：」}』而
 　「书」于『规文缩进测试通过』
 也。
 
