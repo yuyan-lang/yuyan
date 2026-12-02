@@ -265,6 +265,11 @@
 纳 取父进程号 getppid 173 110 无 1
 纳 进程控制 prctl 167 157 整、整 1
 纳 设调度优先 setpriority 140 141 整、整、整 1
+纳 取线程号 gettid 178 186 无 1
+纳 设备控制长 ioctl 29 16 整、整、长 1
+纳 等信号 rt_sigtimedwait 137 128 址、空址、址、整 1
+纳 建计时器 timer_create 107 222 整、址、址 1
+纳 设计时器 timer_settime 110 223 整、整、址、空址 1
 檎 地址候令 ___ulock_wait2 整、址、长、长、长 1 否
 檎 地址醒令 ___ulock_wake 整、址、长 1 否
 檎 读 _read 整、址、整 1 正
