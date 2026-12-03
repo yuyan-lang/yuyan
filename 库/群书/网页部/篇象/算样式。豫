@@ -687,11 +687,11 @@
 　　　　　　（「写匣」于「色文」于「文」）
 　　　　））而
 　　令「样」为
-　　　若（（「文同」于（「样式取值」于「样」于『-webkit-text-stroke-width』）于『』）且（非（「文同」于（「读匣」于「宽文」）于『』）））则
+　　　若（（非（「非无」于（「样式写值」于「样」于「名」曰『-webkit-text-stroke-width』）））且（非（「文同」于（「读匣」于「宽文」）于『』）））则
 　　　　（「样式入」于「样」于『-webkit-text-stroke-width』于（「读匣」于「宽文」））
 　　　否则
 　　　　「样」而
-　　若（（「文同」于（「样式取值」于「样」于『-webkit-text-stroke-color』）于『』）
+　　若（（非（「非无」于（「样式写值」于「样」于「名」曰『-webkit-text-stroke-color』）））
 　　　且（（非（「文同」于（「读匣」于「色文」）于『』））且（「试色」于（「数值常境」于「元」）于（「读匣」于「色文」）））
 　　）则
 　　　（「样式入」于「样」于『-webkit-text-stroke-color』于（「读匣」于「色文」））
@@ -700,8 +700,8 @@
 　）
 也。
 
-「：汉语：通称折前缀别名（fold vendor-prefixed aliases）。老站常写 -webkit- 前缀的同一个属性：逐对看，标准属性为空而带前缀的有值时就把它抄过去。管的一批：transform、transform-origin、transition、animation、box-shadow、border-radius、border-image、background-clip、background-size、box-sizing、flex、flex-direction、flex-wrap、align-items、justify-content、align-self、order、filter、column-count、column-gap、column-width、text-size-adjust、appearance、user-select，以及 mask 一族、backdrop-filter、clip-path、hyphens 的 -webkit- 写法；-moz-、-ms-、-o- 也收常见的一批（阴影、圆角、变换、过渡、动画、用户选择、外观、背景裁、盒制、弹性、断词）。
-　　文言：折前缀别名：老站常书 -webkit- 前缀之同性：逐对而视，常性空而带前缀者有值则以之抄往。所司一批：transform、transform-origin、transition、animation、box-shadow、border-radius、border-image、background-clip、background-size、box-sizing、flex、flex-direction、flex-wrap、align-items、justify-content、align-self、order、filter、column-count、column-gap、column-width、text-size-adjust、appearance、user-select，以及 mask 一族、backdrop-filter、clip-path、hyphens 的 -webkit- 写法；-moz-、-ms-、-o- 也收常见的一批（阴影、圆角、变换、过渡、动画、用户选择、外观、背景裁、盒制、弹性、断词）。：」
+「：汉语：通称折前缀别名（fold vendor-prefixed aliases）。老站常写 -webkit- 前缀的同一个属性：逐对看，标准属性没写过（经「样式写值」判：「样式取值」没写过会兜底取初值，比空串分不出）而带前缀的写过时就把它抄过去。管的一批：transform、transform-origin、transition、animation、box-shadow、border-radius、border-image、background-clip、background-size、box-sizing、flex、flex-direction、flex-wrap、align-items、justify-content、align-self、order、filter、column-count、column-gap、column-width、text-size-adjust、appearance、user-select，以及 mask 一族、backdrop-filter、clip-path、hyphens 的 -webkit- 写法；-moz-、-ms-、-o- 也收常见的一批（阴影、圆角、变换、过渡、动画、用户选择、外观、背景裁、盒制、弹性、断词）。
+　　文言：折前缀别名：老站常书 -webkit- 前缀之同性：逐对而视，常性未书（经「样式写值」判之：「样式取值」未书则兜底取初，比空不能辨）而带前缀者书之则以之抄往。所司一批：transform、transform-origin、transition、animation、box-shadow、border-radius、border-image、background-clip、background-size、box-sizing、flex、flex-direction、flex-wrap、align-items、justify-content、align-self、order、filter、column-count、column-gap、column-width、text-size-adjust、appearance、user-select，以及 mask 一族、backdrop-filter、clip-path、hyphens 的 -webkit- 写法；-moz-、-ms-、-o- 也收常见的一批（阴影、圆角、变换、过渡、动画、用户选择、外观、背景裁、盒制、弹性、断词）。：」
 「前缀对表」乃（「列」于（「文」合「文」））也。
 「前缀对表」者
 　「列」
@@ -773,7 +773,7 @@
 　　于（得「对」又得「积」而
 　　　令「旧名」为（「对」中「零」）而
 　　　令「新名」为（「对」中「一」）而
-　　　若（（「文同」于（「样式取值」于「积」于「新名」）于『』）且（非（「文同」于（「样式取值」于「积」于「旧名」）于『』）））则
+　　　若（（非（「非无」于（「样式写值」于「积」于「名」曰「新名」）））且（「非无」于（「样式写值」于「积」于「名」曰「旧名」）））则
 　　　　（「样式入」于「积」于「新名」于（「样式取值」于「积」于「旧名」））
 　　　否则
 　　　　「积」
@@ -792,16 +792,16 @@
 　令「次段」为若（「计」以「样式组件」于「分段」）大于「一」则（「条件串」于（「列」【「冠」以「样式组件」于（「倒」于「分段」）】））否则「首段」而
 　令「纵旧」为（若（「文同」于「次段」于『』）则「首段」否则「次段」）而
 　令「样」为
-　　若（（「文同」于（「样式取值」于「样」于『row-gap』）于『』）且（非（「文同」于（「样式取值」于「样」于『grid-row-gap』）于『』）））则
+　　若（（非（「非无」于（「样式写值」于「样」于「名」曰『row-gap』）））且（「非无」于（「样式写值」于「样」于「名」曰『grid-row-gap』）））则
 　　　（「样式入」于「样」于『row-gap』于（「样式取值」于「样」于『grid-row-gap』））
-　　否则若（（（「文同」于（「样式取值」于「样」于『row-gap』）于『』））且（非（「文同」于「首段」于『』）））则
+　　否则若（（（非（「非无」于（「样式写值」于「样」于「名」曰『row-gap』））））且（非（「文同」于「首段」于『』）））则
 　　　（「样式入」于「样」于『row-gap』于「首段」）
 　　否则
 　　　「样」而
 　令「样」为
-　　若（（「文同」于（「样式取值」于「样」于『column-gap』）于『』）且（非（「文同」于（「样式取值」于「样」于『grid-column-gap』）于『』）））则
+　　若（（非（「非无」于（「样式写值」于「样」于「名」曰『column-gap』）））且（「非无」于（「样式写值」于「样」于「名」曰『grid-column-gap』）））则
 　　　（「样式入」于「样」于『column-gap』于（「样式取值」于「样」于『grid-column-gap』））
-　　否则若（（（「文同」于（「样式取值」于「样」于『column-gap』）于『』））且（非（「文同」于「纵旧」于『』）））则
+　　否则若（（（非（「非无」于（「样式写值」于「样」于「名」曰『column-gap』））））且（非（「文同」于「纵旧」于『』）））则
 　　　（「样式入」于「样」于『column-gap』于「纵旧」）
 　　否则
 　　　「样」而
@@ -815,7 +815,7 @@
 　令「向文」为（「样式小写」于（「样式取值」于「样」于『-webkit-box-orient』））而
 　令「反文」为（「样式小写」于（「样式取值」于「样」于『-webkit-box-direction』））而
 　令「样」为
-　　若（（「文同」于（「样式取值」于「样」于『flex-direction』）于『』）
+　　若（（非（「非无」于（「样式写值」于「样」于「名」曰『flex-direction』）））
 　　　且（（（「文同」于「向文」于『vertical』）或（（「文同」于「向文」于『horizontal』）或（非（「文同」于「反文」于『』）））））
 　　）则（
 　　　令「竖」为（「文同」于「向文」于『vertical』）而
@@ -833,14 +833,14 @@
 　令「长文」为（「样式取值」于「样」于『-webkit-box-flex』）而
 　令「样」为
 　　若（（非（「文同」于「长文」于『』））
-　　　且（（「文同」于（「样式取值」于「样」于『flex-grow』）于『』）且（「文同」于（「样式取值」于「样」于『flex』）于『』））
+　　　且（（非（「非无」于（「样式写值」于「样」于「名」曰『flex-grow』）））且（非（「非无」于（「样式写值」于「样」于「名」曰『flex』））））
 　　）则
 　　　（「样式入」于「样」于『flex-grow』于「长文」）
 　　否则
 　　　「样」而
 　令「包文」为（「样式小写」于（「样式取值」于「样」于『-webkit-box-pack』））而
 　令「样」为
-　　若（（非（「文同」于「包文」于『』））且（「文同」于（「样式取值」于「样」于『justify-content』）于『』））则
+　　若（（非（「文同」于「包文」于『』））且（非（「非无」于（「样式写值」于「样」于「名」曰『justify-content』））））则
 　　　（「样式入」
 　　　　于「样」
 　　　　于『justify-content』
@@ -854,7 +854,7 @@
 　　　「样」而
 　令「齐文」为（「样式小写」于（「样式取值」于「样」于『-webkit-box-align』））而
 　令「样」为
-　　若（（非（「文同」于「齐文」于『』））且（「文同」于（「样式取值」于「样」于『align-items』）于『』））则
+　　若（（非（「文同」于「齐文」于『』））且（非（「非无」于（「样式写值」于「样」于「名」曰『align-items』））））则
 　　　（「样式入」
 　　　　于「样」
 　　　　于『align-items』
@@ -863,12 +863,12 @@
 　　　「样」而
 　令「序文」为（「样式取值」于「样」于『-webkit-box-ordinal-group』）而
 　令「样」为
-　　若（（非（「文同」于「序文」于『』））且（「文同」于（「样式取值」于「样」于『order』）于『』））则
+　　若（（非（「文同」于「序文」于『』））且（非（「非无」于（「样式写值」于「样」于「名」曰『order』））））则
 　　　（「样式入」于「样」于『order』于（「述数」于（「大者」于「零」于（（「识数」于「序文」）减「一」））））
 　　否则
 　　　「样」而
 　令「行文」为（「样式小写」于（「样式取值」于「样」于『-webkit-box-lines』））而
-　若（（非（「文同」于「行文」于『』））且（「文同」于（「样式取值」于「样」于『flex-wrap』）于『』））则
+　若（（非（「文同」于「行文」于『』））且（非（「非无」于（「样式写值」于「样」于「名」曰『flex-wrap』））））则
 　　（「样式入」于「样」于『flex-wrap』于（若「文同」于「行文」于『multiple』则『wrap』否则『nowrap』））
 　否则
 　　「样」
@@ -878,9 +878,9 @@
 　　文言：折旧别名：以老站犹用之别名折就常性：word-wrap 与 overflow-wrap 同义，作者未书 overflow-wrap 则以 word-wrap 之值填之。余别名（grid-gap 之族、-webkit-line-clamp）尚未接，俟后。：」
 「折旧别名」乃化「计算样式」为「计算样式」者也。
 「折旧别名」者得「样」而
-　令「正」为（「样式取值」于「样」于『overflow-wrap』）而
+　令「正」为（「样式写值」于「样」于「名」曰『overflow-wrap』）而
 　令「旧」为（「样式取值」于「样」于『word-wrap』）而
-　令「样」为若（（「文同」于「正」于『』）且（非（「文同」于「旧」于『』）））则（「样式入」于「样」于『overflow-wrap』于「旧」）否则「样」而
+　令「样」为若（（非（「非无」于「正」））且（非（「文同」于「旧」于『』）））则（「样式入」于「样」于『overflow-wrap』于「旧」）否则「样」而
 　令「样」为（「折隙别名」于「样」）而
 　令「样」为（「折旧弹性」于「样」）而
 　令「样」为（「折旧弹性余」于「样」）而
