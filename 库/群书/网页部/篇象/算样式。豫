@@ -888,51 +888,54 @@
 　「折前缀别名」于「样」
 也。
 
-「：汉语：通称折空白长属性（fold white-space longhands into white-space）。white-space 在 CSS Text 里是 white-space-collapse 与 text-wrap-mode 两条长属性的简写，本引擎后面一律按 white-space 的取值判空白与断行：这里先按简写取两条轴，再用写了的长属性覆盖对应的轴，最后折回与这对轴等价的 white-space 取值。两条长属性都没写时原样返回。等价表：collapse+wrap=normal、collapse+nowrap=nowrap、preserve+wrap=pre-wrap、preserve+nowrap=pre、preserve-breaks+wrap=pre-line、break-spaces+wrap=break-spaces；没有简写等价的组合（preserve-breaks 配 nowrap、break-spaces 配 nowrap、preserve-spaces 配任一种）退回最接近的简写值（pre-line、break-spaces、pre-wrap），并在注释里记明这一层近似。
-　　文言：折空白长属性：white-space 于 CSS Text 为 white-space-collapse 与 text-wrap-mode 二长性之简，本引擎后皆依 white-space 之值判空白与断行：此先依简取其轴，次以所书之长性覆其轴，终折还为与二轴相当之 white-space 值。二长性皆未书则原样而还。相当之表：collapse 与 wrap 为 normal、collapse 与 nowrap 为 nowrap、preserve 与 wrap 为 pre-wrap、preserve 与 nowrap 为 pre、preserve-breaks 与 wrap 为 pre-line、break-spaces 与 wrap 为 break-spaces；无简可当之合（preserve-breaks 配 nowrap、break-spaces 配 nowrap、preserve-spaces 配任一），退就最近之简（pre-line、break-spaces、pre-wrap），注中明此近似。：」
+「：汉语：通称折空白长属性（fold white-space longhands into white-space）。white-space 在 CSS Text 里是 white-space-collapse 与 text-wrap-mode 两条长属性的简写，本引擎后面一律按 white-space 的取值判空白与断行：这里先按 white-space 的值取两条轴（整词照等价表；两段写法与单写的长属性值按词取：值两边补空格，用两边带空格的词去找，preserve 不会撞上 preserve-breaks），再用写过的长属性覆盖对应的轴（写没写过经「样式写值」判：「样式取值」没写过会兜底取初值，比空串分不出），最后折回与这对轴等价的 white-space 取值；折出的值与原值相同就原样返回。等价表：collapse+wrap=normal、collapse+nowrap=nowrap、preserve+wrap=pre-wrap、preserve+nowrap=pre、preserve-breaks+wrap=pre-line、break-spaces+wrap=break-spaces；没有整词等价的组合（preserve-breaks 配 nowrap、break-spaces 配 nowrap、preserve-spaces 配任一种）退回最接近的整词（pre-line、break-spaces、pre-wrap），并在注释里记明这一层近似。
+　　文言：折空白长属性：white-space 于 CSS Text 为 white-space-collapse 与 text-wrap-mode 二长性之简，本引擎后皆依 white-space 之值判空白与断行：此先依 white-space 之值取其二轴（整词依相当之表；两段之书与单书长性之值依词而取：值两旁补空，以两旁带空之词求之，preserve 不误中 preserve-breaks），次以所书之长性覆其轴（书否经「样式写值」判之：「样式取值」未书则兜底取初，比空不能辨），终折还为与二轴相当之 white-space 值；所折与原值同则原样而还。相当之表：collapse 与 wrap 为 normal、collapse 与 nowrap 为 nowrap、preserve 与 wrap 为 pre-wrap、preserve 与 nowrap 为 pre、preserve-breaks 与 wrap 为 pre-line、break-spaces 与 wrap 为 break-spaces；无整词可当之合（preserve-breaks 配 nowrap、break-spaces 配 nowrap、preserve-spaces 配任一），退就最近之词（pre-line、break-spaces、pre-wrap），注中明此近似。
+　　赋曰：整词按表分双轴，两段补空觅一词；长性书时覆旧轴，简名折处返新形。：」
 「折空白长属性」乃化「计算样式」为「计算样式」者也。
 「折空白长属性」者得「样」而
 　令「白文」为（「样式小写」于（「样式取值」于「样」于『white-space』））而
+　令「白垫」为（『 』接「白文」接『 』）而
 　令「折轴」为
-　　（
-　　　若（「文同」于「白文」于『pre』）
-　　　　或（（「文同」于「白文」于『pre-wrap』）
-　　　　　或（（「文同」于「白文」于『pre-line』）或（（「文同」于「白文」于『break-spaces』）或（「文同」于「白文」于『preserve-spaces』）））
-　　　　）则（
-　　　　　若「文同」于「白文」于『pre-line』则
-　　　　　　『preserve-breaks』
-　　　　　否则
-　　　　　　（若「文同」于「白文」于『break-spaces』则『break-spaces』否则（若「文同」于「白文」于『preserve-spaces』则『preserve-spaces』否则『preserve』））
-　　　　）
+　　若（「文同」于「白文」于『pre』）或（（「文同」于「白文」于『pre-wrap』）或（「文含」于「针」曰『 preserve 』于「全文」曰「白垫」））则
+　　　『preserve』
+　　否则若（「文同」于「白文」于『pre-line』）或（「文含」于「针」曰『 preserve-breaks 』于「全文」曰「白垫」）则
+　　　『preserve-breaks』
+　　否则若「文含」于「针」曰『 break-spaces 』于「全文」曰「白垫」则
+　　　『break-spaces』
+　　否则若「文含」于「针」曰『 preserve-spaces 』于「全文」曰「白垫」则
+　　　『preserve-spaces』
+　　否则
+　　　『collapse』而
+　令「绕轴」为
+　　若（「文同」于「白文」于『pre』）或（（「文含」于「针」曰『 nowrap 』于「全文」曰「白垫」）或（「文含」于「针」曰『 -webkit-nowrap 』于「全文」曰「白垫」））则
+　　　『nowrap』
+　　否则
+　　　『wrap』而
+　令「折终」为
+　　鉴（「样式写值」于「样」于「名」曰『white-space-collapse』）而
+　　　或有（「可有」于得「折书」）则（「样式小写」于「折书」）
+　　　或有「可无」则「折轴」而
+　令「绕终」为
+　　鉴（「样式写值」于「样」于「名」曰『text-wrap-mode』）而
+　　　或有（「可有」于得「绕书」）则（「样式小写」于「绕书」）
+　　　或有「可无」则「绕轴」而
+　令「新白」为
+　　若（「文同」于「绕终」于『nowrap』）则（
+　　　若（「文同」于「折终」于『preserve』）则
+　　　　『pre』
 　　　否则
-　　　　『collapse』
-　　）而
-　令「绕轴」为（若（（「文同」于「白文」于『nowrap』）或（「文同」于「白文」于『pre』））则『nowrap』否则『wrap』）而
-　令「折书」为（「样式小写」于（「样式取值」于「样」于『white-space-collapse』））而
-　令「绕书」为（「样式小写」于（「样式取值」于「样」于『text-wrap-mode』））而
-　令「折终」为（若「文同」于「折书」于『』则「折轴」否则「折书」）而
-　令「绕终」为（若「文同」于「绕书」于『』则「绕轴」否则「绕书」）而
-　若（（「文同」于「折书」于『』）且（「文同」于「绕书」于『』））则
-　　「样」
-　否则（
-　　令「新白」为
-　　　若（「文同」于「绕终」于『nowrap』）则（
-　　　　若（「文同」于「折终」于『preserve』）则
-　　　　　『pre』
+　　　　（若（「文同」于「折终」于『preserve-breaks』）则『pre-line』否则（若（「文同」于「折终」于『break-spaces』）则『break-spaces』否则『nowrap』））
+　　）否则（
+　　　若（「文同」于「折终」于『preserve』）则
+　　　　『pre-wrap』
+　　　否则（
+　　　　若（「文同」于「折终」于『preserve-breaks』）则
+　　　　　『pre-line』
 　　　　否则
-　　　　　（若（「文同」于「折终」于『preserve-breaks』）则『pre-line』否则（若（「文同」于「折终」于『break-spaces』）则『break-spaces』否则『nowrap』））
-　　　）否则（
-　　　　若（「文同」于「折终」于『preserve』）则
-　　　　　『pre-wrap』
-　　　　否则（
-　　　　　若（「文同」于「折终」于『preserve-breaks』）则
-　　　　　　『pre-line』
-　　　　　否则
-　　　　　　（若（「文同」于「折终」于『break-spaces』）则『break-spaces』否则（若（「文同」于「折终」于『preserve-spaces』）则『pre-wrap』否则『normal』））
-　　　　）
-　　　）而
-　　（「样式入」于「样」于『white-space』于「新白」）
-　）
+　　　　　（若（「文同」于「折终」于『break-spaces』）则『break-spaces』否则（若（「文同」于「折终」于『preserve-spaces』）则『pre-wrap』否则『normal』））
+　　　）
+　　）而
+　若「文同」于「新白」于「白文」则「样」否则（「样式入」于「样」于『white-space』于「新白」）
 也。
 
 「带条件算节样式体」乃化「样式条件环境」又化「篇节」又化（「列」于「样式来源」）又化「爻」为「计算样式」者也。
