@@ -422,12 +422,13 @@ jobs:
         if: ${{ !cancelled() }}
         run: |
           set -euo pipefail
-          # 文言：某平台本轮未成则无其包，不发史版。
-          # 汉语：某个平台本轮没造出包，就不发历史版本。
+          # 文言：诸器各存其成者，四者俱备乃抄诸社区。
+          # 汉语：各平台独立归档已构建的工具链，供官网按平台取用。社区复制仍等四包齐备。
+          complete=true
           for file in "$RUNNER_TEMP/yuyan-wasm.tar.gz" "$RUNNER_TEMP"/原生包/yuyan-native-{linux-x64,linux-arm64,macos-arm64}.tar.gz; do
-            if [ ! -f "$file" ]; then
-              echo "::notice::缺 $(basename "$file")：该平台本轮没造出包，不发历史版本"
-              exit 0
+            if [ ! -s "$file" ]; then
+              echo "::notice::缺 $(basename "$file")，仅归档本轮已构建的平台"
+              complete=false
             fi
           done
 
@@ -471,11 +472,14 @@ jobs:
               historical="historical-binaries-$n"
             done
           }
-          publish yuyan-wasm "$RUNNER_TEMP/yuyan-wasm.tar.gz"
+          if [ -s "$RUNNER_TEMP/yuyan-wasm.tar.gz" ]; then
+            publish yuyan-wasm "$RUNNER_TEMP/yuyan-wasm.tar.gz"
+          fi
           for file in "$RUNNER_TEMP"/原生包/yuyan-native-*.tar.gz; do
+            [ -s "$file" ] || continue
             publish "$(basename "$file" .tar.gz)" "$file"
           done
-          echo "done=true" >> "$GITHUB_OUTPUT"
+          echo "done=$complete" >> "$GITHUB_OUTPUT"
 
       # 文言：草稿预发行（旧在系统发行之作）：本轮有光盘乃动之：无则建之；有同名之草稿，则更其说明与所指之提交，去旧资产而传新者；其标签已正式发行者不动，但示警。恒为草稿，终不发之，何时公之由用户定。
       # 汉语：草稿预发行（原在系统发行作业里）：本轮有光盘才动：没有就新建；已有同名草稿，就更新说明与目标提交，删掉旧资产再上传新的；该标签已正式发布的不动，只给警告。始终保持草稿，绝不发布，何时公开由用户决定。
