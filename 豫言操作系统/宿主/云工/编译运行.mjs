@@ -40,7 +40,7 @@ function 解析请求(文) {
   if (项.reduce((总, [, 内容]) => 总 + 编码.encode(内容).length, 0) > 编译运行限额.内容字节) throw Error('项目超过 256 KiB');
   const entry = 值.entry ?? '入口。豫';
   if (!合法路径(entry) || !Object.hasOwn(files, entry)) throw Error('入口文件不存在');
-  return {files, entry};
+  return {files, entry, stream: 值.stream === true};
 }
 
 // 文言：产物 Base64 分块而成，免展开之栈溢。汉语：与旧云桥相同的分块 String.fromCharCode + btoa。
@@ -117,7 +117,7 @@ export function 创建编译运行器工厂({编译模块, 桥模块, 取标准�
       文件.写('/包上下文', '豫构包上下文二\n豫言\t豫章\t/库/豫章/豫章。包。豫\n访客\t云项目\t/用户程序/云项目。包。豫\t豫言\t豫章');
       for (const [名, 内容] of Object.entries(运行.请求.files)) 文件.写('/用户程序/' + 名, 内容);
       发(运行, {type: 'stage', label: '正在执行豫言编译器'});
-      const 结果 = await 执行模块(编译模块, 桥模块, 文件, ['/用户程序/' + 运行.请求.entry, '--package-context', '/包上下文', '-o', '/程序.wasm'],
+      const 结果 = await 执行模块(编译模块, 桥模块, 文件, ['/用户程序/' + 运行.请求.entry, '--package-context', '/包上下文', '-o', '/程序.wasm', ...(运行.请求.stream ? [] : ['--no-debug-print'])],
         {编译: true, 报告: 事 => 发(运行, 事)});
       if (!结果.ok) { 文件 = null; 收尾(运行, {type: 'finished', result: 结果}); return; }
       const 产物 = 文件.读('/程序.wasm');
