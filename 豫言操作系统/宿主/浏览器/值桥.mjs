@@ -84,7 +84,7 @@ export function 创建豫言实例(程序模块, 值桥模块, {输出 = () => {
   const 格式化时间 = 格式 => {
     const 时 = new Date();
     const 段 = {'%Y': String(时.getFullYear()), '%m': 补零(时.getMonth() + 1), '%d': 补零(时.getDate()), '%H': 补零(时.getHours()), '%M': 补零(时.getMinutes()), '%S': 补零(时.getSeconds()), '%%': '%'};
-    return 文字(格式).replace(/%([%A-Za-z])/gu, (_, 键) => { if (!(键 in 段)) throw Error('暂不支持日期格式：%' + 键); return 段[键]; });
+    return 文字(格式).replace(/%[%A-Za-z]/gu, 键 => { if (!(键 in 段)) throw Error('暂不支持日期格式：' + 键); return 段[键]; });
   };
   // 汉语：浏览器没有同步的宿主文件系统：文件操作抛出可接的豫言异常并明说不支持（错误码 58）；需要文件的程序用豫寓藏书的异步接口。
   // 文言：浏览器无同步之宿主文系统：文之术告可承之祸而明言不支持（误码五十八）；需文者用豫寓藏书之异步接口。
