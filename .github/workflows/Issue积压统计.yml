@@ -1,11 +1,7 @@
 name: Issue 积压统计
 # 与代码行数统计一致：发行版保存历史，独立分支提供 SVG 图。
 on:
-  issues:
-    types: [opened, closed, reopened, deleted, transferred]
   workflow_dispatch:
-  schedule:
-    - cron: '17 0 * * *'
 permissions:
   contents: write
   issues: read
@@ -41,10 +37,7 @@ jobs:
           else
             echo "发行版里还没有 issue-history.json，从这一次记起"
           fi
-      - name: 统计、去重并生成图表
-        env:
-          EVENT_ACTION: ${{ github.event.action }}
-          EVENT_ID: ${{ github.event.issue.id }}
+      - name: 手动采样并生成图表
         run: |
           cat > "$RUNNER_TEMP/record.py" <<'PY'
           import json, os, subprocess, datetime, html, pathlib
@@ -60,12 +53,6 @@ jobs:
           query='query($owner:String!,$repo:String!){repository(owner:$owner,name:$repo){issues(states:OPEN){totalCount} all:issues{totalCount}}}'
           result=gh('graphql','-f',f'query={query}','-F',f'owner={owner}','-F',f'repo={repo}')['data']['repository']
           now=datetime.datetime.now(datetime.timezone.utc).isoformat()
-          action=os.getenv('EVENT_ACTION','')
-          issue_id=os.getenv('EVENT_ID','')
-          key=f'{action}:{issue_id}' if action and issue_id else ''
-          if key and key not in {x['key'] for x in data['events']}:
-              data['events'].append({'key':key,'action':action,'issue_id':issue_id,'observed_at':now})
-          # Store real snapshots only; event triggers may coalesce while queued.
           data['snapshots'].append({'at':now,'open':result['issues']['totalCount'],'total':result['all']['totalCount']})
           history.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
           rows=data['snapshots']
@@ -103,7 +90,7 @@ jobs:
           - 采集时间 / Collected: {now}
           - 历史采样点 / Samples: {len(rows)}
 
-          数据每次 Issue 新建、关闭、重新打开时采样，每日定时补采。首次运行建立基准；历史记录从启用时开始。
+          每次手动运行时采样一次。首次运行建立基准；历史记录从启用时开始。
           Data is sampled on issue changes and daily. The first run establishes the baseline; historical samples begin at activation.
 
           下载发行版资产 issue-history.json 可获取完整时间序列。/ Download issue-history.json for the complete time series.
