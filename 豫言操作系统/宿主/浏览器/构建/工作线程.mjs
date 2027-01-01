@@ -3,7 +3,7 @@
 //   旧模式保留每任务一个线程与 Atomics.wait 同步等待；让行检查点按十毫秒时间片交替运行任务。
 //   页面须跨源隔离（crossOriginIsolated），才有 SharedArrayBuffer。标准库与构建基础的带类型导入经共用胶水 边界.mjs 接入。
 import {造豫言抛出, 底码说明} from './边界.mjs';
-import {续行, 造边界导入, 解码值, 取编模} from './编码.mjs';
+import {续行, 造边界导入, 解码值, 取编模, 可跨卷挂起} from './编码.mjs';
 import {造豫寓实现, 单元现况} from './豫寓.mjs';
 
 // 汉语：由网页汇编声明异常标签和可变全局。Safari 的脚本构造器不接受 eqref，直接导入实例的导出值可保留精确类型。
@@ -61,7 +61,7 @@ function 元素数(字) {
 }
 
 let 控制 = null, 数据 = null, 桥模块 = null;
-const 异步 = typeof WebAssembly.Suspending === 'function' && typeof WebAssembly.promising === 'function';
+const 异步 = 可跨卷挂起;
 const 任务们 = new Map();
 const 宏候们 = [];
 const 信道 = new MessageChannel();

@@ -52,6 +52,29 @@ export function 解码值(字节) {
 
 import {造边界导入 as 原造边界导入, 读边界段, 包装实现} from './边界.mjs';
 
+// 汉语：跨模块挂起能力。以普通调用、尾调用、表调用串起三个实例，验证宿主承诺能穿过这些栈帧恢复。
+// 文言：三卷相承，或径召，或尾召，或循表召，悬而能复，乃可共工。
+// 赋曰：循表穿梭越数关，尾声相接入前山。悬丝一缕还初处，众役同舟共往还。
+async function 验跨卷挂起() {
+  if (typeof WebAssembly.Suspending !== 'function' || typeof WebAssembly.promising !== 'function') return false;
+  // (module (import "m" "f" (func)) (func (export "f") call 0))
+  // 文言：同首异末。汉语：三个模块共用类型、导入和函数声明，调用指令分别为 call、return_call 和 call_indirect。
+  const 首 = [0,97,115,109,1,0,0,0,1,4,1,96,0,0,2,7,1,1,109,1,102,0,0,3,2,1,0];
+  const 出 = [7,5,1,1,102,0,1];
+  const 接 = (f, ...尾) => new WebAssembly.Instance(new WebAssembly.Module(Uint8Array.of(...首, ...尾)), {m: {f}}).exports.f;
+  const 内 = 接(new WebAssembly.Suspending(async () => {}), ...出,10,6,1,4,0,16,0,11);
+  const 中 = 接(内, ...出,10,6,1,4,0,18,0,11);
+  const 外 = 接(中, 4,4,1,112,0,1,...出,9,7,1,0,65,0,11,1,0,10,9,1,7,0,65,0,17,0,0,11);
+  try {
+    await WebAssembly.promising(外)();
+    return true;
+  } catch (错) {
+    console.warn('跨模块挂起不可用，使用独立工作线程', 错);
+    return false;
+  }
+}
+export const 可跨卷挂起 = await 验跨卷挂起();
+
 // 汉语：按字节缓存模块。先按长度与散列分桶，再逐字节核对，编译函数可返回模块或编译中的 Promise。
 // 文言：以长与散分籍，以字与节核同；模成则藏，诺至亦存。
 // 赋曰：字长分籍各成行，散值寻仓待核章。同帛共模承旧器，异文别铸立新梁。
@@ -82,7 +105,7 @@ export const 续行 = 函 => {
     };
     return 进('next');
   };
-  实.异步 = typeof WebAssembly.Suspending === 'function' && typeof WebAssembly.promising === 'function';
+  实.异步 = 可跨卷挂起;
   return 实;
 };
 
