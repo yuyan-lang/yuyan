@@ -5,7 +5,7 @@
 //   不是 Wasm 的程序只认几个内建命令（mkdir、rm、cp、mv、true、false），其余报不存在（-2），标准库随之得退出码 127。
 //   父进程结束时收拾它没人收取的子任务记录：已结束的删去，运行中的改挂给初始任务（提案 00043 第六条）；「亲行」让子进程继承父进程的标准输入。
 import {规范路径, 文, 错码} from './文件系统.mjs';
-import {编码值, 取编模} from './编码.mjs';
+import {编码值, 取编模, 可跨卷挂起} from './编码.mjs';
 import {中继客} from './中继客.mjs';
 
 const 编码器 = new TextEncoder(), 解码器 = new TextDecoder();
@@ -59,7 +59,7 @@ export class 进程表 {
     this.工作线程网址 = 工作线程网址;
     this.系统环境 = 系统环境;
     this.处理器数 = 处理器数 ?? (typeof navigator !== 'undefined' ? navigator.hardwareConcurrency : 4) ?? 4;
-    this.异步 = typeof WebAssembly.Suspending === 'function' && typeof WebAssembly.promising === 'function';
+    this.异步 = 可跨卷挂起;
     this.池数 = Math.max(2, this.处理器数);
     this.记录们 = new Map();
     this.线程们 = [];
@@ -434,7 +434,7 @@ export class 进程表 {
       case '是目录': return 系统.是目录(参[0]);
       case '是文件': return 系统.是文件(参[0]);
       case '可执行': return 系统.是文件(参[0]) && (参[0].endsWith('.wasm') || 是网页汇编字节(系统.读(参[0])));
-      case '真实路径': { const 径 = 规范路径(参[0]); if (!系统.存在(径)) throw Error('文件或目录不存在：' + 径); return 径; }
+      case '真实路径': { const 径 = 规范路径(参[0]); return 系统.存在(径) ? 径 : ''; }
       case '时间': return 系统.时间(参[0]);
       // 汉语：文件号问内存文件系统这个条目的号，重写换新号、改名随文件走（2026-10-27，议题 935）。文言：文号问内存文系统此条之号，复书则新、易名则随（十月二十七日，议九百三十五）。
       case '号': return this.文件系统.号(参[0]);

@@ -3,8 +3,19 @@
 //   旧模式保留每任务一个线程与 Atomics.wait 同步等待；让行检查点按十毫秒时间片交替运行任务。
 //   页面须跨源隔离（crossOriginIsolated），才有 SharedArrayBuffer。标准库与构建基础的带类型导入经共用胶水 边界.mjs 接入。
 import {造豫言抛出, 底码说明} from './边界.mjs';
-import {续行, 造边界导入, 解码值, 取编模} from './编码.mjs';
+import {续行, 造边界导入, 解码值, 取编模, 可跨卷挂起} from './编码.mjs';
 import {造豫寓实现, 单元现况} from './豫寓.mjs';
+
+// 汉语：由网页汇编声明异常标签和可变全局。Safari 的脚本构造器不接受 eqref，直接导入实例的导出值可保留精确类型。
+// 文言：卷中立标置格，诸卷共承，型无所失。
+// (module (tag (export "escape") (param eqref eqref)) (tag (export "error") (param eqref)))
+const 例标模 = new WebAssembly.Module(Uint8Array.of(
+  0,97,115,109,1,0,0,0, 1,10,2,96,2,109,109,0,96,1,109,0, 13,5,2,0,0,0,1,
+  7,18,2,6,101,115,99,97,112,101,4,0,5,101,114,114,111,114,4,1));
+// (module (global (export "g") (mut eqref) (ref.null eq)))
+const 共常模 = new WebAssembly.Module(Uint8Array.of(
+  0,97,115,109,1,0,0,0, 6,6,1,109,1,208,109,11, 7,5,1,1,103,3,0));
+const 述错 = 错 => 错?.stack && !错.stack.includes(String(错)) ? String(错) + '\n' + 错.stack : (错?.stack ?? String(错));
 
 const 编码器 = new TextEncoder(), 解码器 = new TextDecoder();
 const 文 = 值 => 值 instanceof Uint8Array ? 解码器.decode(值) : String(值);
@@ -50,7 +61,7 @@ function 元素数(字) {
 }
 
 let 控制 = null, 数据 = null, 桥模块 = null;
-const 异步 = typeof WebAssembly.Suspending === 'function' && typeof WebAssembly.promising === 'function';
+const 异步 = 可跨卷挂起;
 const 任务们 = new Map();
 const 宏候们 = [];
 const 信道 = new MessageChannel();
@@ -440,7 +451,7 @@ function 运行(任务) {
       catch (错) {
         if (错?.退出码 !== undefined) throw 错;
         if (错?.打断) { Atomics.store(打断字, 0, 0); return 2; }
-        出(2, 编码器.encode('装网汇单元：' + (错?.stack ?? 错) + '\n')); return 1;
+        出(2, 编码器.encode('装网汇单元：' + 述错(错) + '\n')); return 1;
       }
       finally { 程序名 = 旧名; 参数 = 旧参; }
     }),
@@ -451,20 +462,19 @@ function 运行(任务) {
   // 文言：本进程之单元界：零号表、二异常之标与已装诸单元之出（同诺驿宿主）。汉语：本进程的单元环境：零号表、两个异常标签与已装单元的导出，各单元共用（同诺驿宿主）。
   let 单元界 = null;
   const 装一单元 = (字, 名) => {
-    单元界 ??= {表: new WebAssembly.Table({element: 'anyfunc', initial: 0}), 标签: {escape: new WebAssembly.Tag({parameters: ['eqref', 'eqref']}), error: new WebAssembly.Tag({parameters: ['eqref']})}, 导出们: new Map()};
+    单元界 ??= {表: new WebAssembly.Table({element: 'anyfunc', initial: 0}), 标签: new WebAssembly.Instance(例标模).exports, 共常们: new Map(), 导出们: new Map()};
     const 模 = 取编模(模块缓存, 字, () => new WebAssembly.Module(字)), 基 = 单元界.表.length;
     单元界.表.grow(元素数(字));
-    const 单元 = {}, 共常 = {};
-    // 文言：共常之导入（构常，字段为内容键）：有则共之，无则新开一可变之全局，初为空引，由本卷启端见空乃造（议一八八二）。
-    // 汉语：“共常”的导入（构造常量，字段是内容键）：已有就共用，没有就新开一个可变全局，初值空引用，由本单元的启动函数见空才造（#1882）。
-    单元界.共常们 ??= new Map();
-    for (const 导 of WebAssembly.Module.imports(模)) if (导.module === '单元') {
-      if (!单元界.导出们.has(导.name)) throw Error('单元导入未找到：' + 导.name + '（' + 名 + '）');
-      单元[导.name] = 单元界.导出们.get(导.name);
-    } else if (导.module === '共常') {
-      if (!单元界.共常们.has(导.name)) 单元界.共常们.set(导.name, new WebAssembly.Global({value: 'eqref', mutable: true}, null));
-      共常[导.name] = 单元界.共常们.get(导.name);
-    }
+    // 汉语：实例化时按导入名取值，兼容无法枚举回收类型导入的浏览器。同一内容键只分配一个可变全局。
+    // 文言：依名授物，同键共格，俟卷立而取之。
+    const 单元 = new Proxy(Object.create(null), {get(_, 键) {
+      if (!单元界.导出们.has(键)) throw Error('单元导入未找到：' + 键 + '（' + 名 + '）');
+      return 单元界.导出们.get(键);
+    }});
+    const 共常 = new Proxy(Object.create(null), {get(_, 键) {
+      if (!单元界.共常们.has(键)) 单元界.共常们.set(键, new WebAssembly.Instance(共常模).exports.g);
+      return 单元界.共常们.get(键);
+    }});
     const 运行时 = {表: 单元界.表, 表基: new WebAssembly.Global({value: 'i32', mutable: false}, 基), escape: 单元界.标签.escape, error: 单元界.标签.error};
     // 文言：辍察之一导入（提案〇〇〇四三第六步）：断例，诸单元共之，例读断字，见标则抛。
     // 汉语：打断检查点的一个导入（提案 00043 第六步）：打断例程，各单元共用；例程读标志字，见标就抛。
@@ -509,7 +519,7 @@ self.onmessage = async ({data: 消息}) => {
     if (错?.退出码 !== undefined) 码 = 错.退出码;
     else {
       码 = 1;
-      self.postMessage({种: '出', 号, 流: 2, 值: 编码器.encode('构建宿主：程序异常终止：' + (错?.stack ?? 错) + '\n')});
+      self.postMessage({种: '出', 号, 流: 2, 值: 编码器.encode('构建宿主：程序异常终止：' + 述错(错) + '\n')});
     }
   }
   任务们.delete(号);
