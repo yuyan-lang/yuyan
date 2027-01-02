@@ -19,17 +19,22 @@ canvas[data-yy-显示面]{display:none}
 body.桌面中{margin:0;overflow:hidden}
 body.桌面中> :not(canvas):not(input[data-yy-显示面输入]){display:none}
 body.桌面中 canvas[data-yy-显示面]{display:block;position:fixed;inset:0;width:100vw;height:100dvh;touch-action:none}
+body.桌面中>#载入:not(:empty){display:block;position:fixed;bottom:36px;left:50%;transform:translateX(-50%);padding:6px 12px;background:#fff;color:#222;border-radius:6px;pointer-events:none;max-width:90vw}
+#键盘{display:none}
+@media(pointer:coarse){body.桌面中>button#键盘{display:block;position:fixed;bottom:76px;left:0;width:30px;height:34px;padding:0;border:0;background:#f8f7f2;color:#222;font-size:19px}}
 </style>
 <header class="豫导航"><a class="豫标志" href="/" aria-label="豫言首页">豫<b>言</b></a><a class="豫站名" href="/豫言操作系统.汉语.html">豫言操作系统</a><nav class="豫导航内" aria-label="全站导航"><a href="/">首页</a><a href="/豫言操作系统.汉语.html">愿景</a><a href="/文档/">文档</a><a href="https://github.com/yuyan-lang/yuyan">GitHub ↗</a></nav></header>
 <main id="正文">
 <h1>豫言操作系统 · 网页行在</h1>
-<p class="说明">这是豫言操作系统的开机壳（豫构交互），与原生系统同一份程序：每句豫言都在浏览器里编译成单元再运行。点下面的屏幕直接打字，同原生开机壳缺省中文组字：字母拼成拼音，1-9 或空格选字，Esc 把字母当英文留下，{ } 输入引号；再次回车执行。输入「问津」列出命令，「图形」进入桌面；第一句要先编译标准库与壳命令，稍候片刻。</p>
+<p><a href="?开机壳">进入开发命令行</a> · <a href="./">启动图形桌面</a></p>
+<section id="命令行" hidden><p class="说明">这是豫言操作系统的开机壳（豫构交互），与原生系统同一份程序：每句豫言都在浏览器里编译成单元再运行。点下面的屏幕直接打字，同原生开机壳缺省中文组字：字母拼成拼音，1-9 或空格选字，Esc 把字母当英文留下，{ } 输入引号；再次回车执行。输入「问津」列出命令，「图形」进入桌面；第一句要先编译标准库与壳命令，稍候片刻。</p>
 <pre id="屏" aria-live="polite"></pre>
 <textarea id="键" aria-label="向开机壳键入" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea>
-<p id="状态">正在启动</p>
+</section><p id="状态" role="status">正在启动</p>
 </main>
 <footer class="豫页脚"><span>豫言 · 以中文写程序，以函数组织计算。<span id="提交"></span></span><nav><a href="https://github.com/yuyan-lang/yuyan">源码</a><a href="https://github.com/yuyan-lang/yuyan/issues">问题反馈</a></nav></footer>
-<canvas width="1280" height="800" data-yy-显示面="主窗口" data-yy-显示面前缀="宫"></canvas>
+<canvas data-手动键盘 width="1280" height="800" data-yy-显示面="主窗口" data-yy-显示面前缀="宫"></canvas>
+<button id="键盘" aria-label="显示软键盘">⌨</button><div id="载入" role="status"></div>
 <script type="module">
 // 汉语：页面只当屏幕与键盘：页面终端显示开机壳的输出，每个键原样送进壳的标准输入；命令全由同一个豫言程序（豫构交互）处理。
 // 文言：页惟为屏与键：页之终端示开机壳之出，每键原样付壳之标准入；诸令皆由同一豫言程序（豫构交互）治之。
@@ -38,6 +43,7 @@ import {造终端} from './终端.mjs';
 import {字体表} from './字体表.mjs';
 const 屏 = document.getElementById('屏'), 键 = document.getElementById('键'), 状态 = document.getElementById('状态');
 let 会话 = null;
+document.getElementById('键盘').onclick = () => document.querySelector('input[data-yy-显示面输入]')?.focus({preventScroll:true});
 const 终端 = 造终端({屏, 键, 送: 文 => 会话?.送入(文), 原始: () => 会话?.原始() ?? true, 断: () => 会话?.打断()});
 // 汉语：快照缺省取同目录的 源.tar.gz 与 工具.tar.gz，桌面的两个程序在 桌面.tar.gz（第一次进桌面才取）；本机测试可用网址参数 源=、工具=、桌面= 另指。
 // 文言：快照默取同目之源、工具二档，桌面二程在桌面之档（初入桌面乃取）；本机之试可以网址之参另指。
@@ -48,15 +54,18 @@ const 桌面快照 = new URL(参.get('桌面') ?? './桌面.tar.gz', location.hr
 //       网址参数 字体= 把全部族名指到同一个文件（旧测试用法），字体基= 另指字体目录。
 // 文言：字体：依族名各宣发行之文（族名与文见 字体表.mjs；默在站之 /操作系统/字体/ 下，文楷仍用 /操作系统/字体.ttf）。网址之参 字体= 以诸族共指一文（旧试之用），字体基= 另指字体之目。
 const 字体基 = 参.get('字体基') ?? '../字体/';
-for (const [族, 文件] of 字体表) {
+const 分卷 = ['开机壳','源','工具','桌面'].some(名 => 参.has(名)) ? null : {开屏: new URL('./开屏.tar.gz', location.href), 窗口: new URL('./窗口.tar.gz', location.href)};
+const 载入 = document.getElementById('载入');
+document.getElementById('命令行').hidden = Boolean(分卷);
+for (const [族, 文件] of [...字体表, ['桌面字','桌面字.ttf']]) {
   const 链 = document.createElement('link');
   链.setAttribute('data-yy-字体', 族);
-  链.setAttribute('href', 参.get('字体') ?? (族 === '文楷' ? new URL('../' + 文件, location.href).href : new URL(文件, new URL(字体基, location.href)).href));
+  链.setAttribute('href', 参.get('字体') ?? (族 === '桌面字' ? './桌面字.ttf' : 族 === '文楷' ? new URL('../' + 文件, location.href).href : new URL(文件, new URL(字体基, location.href)).href));
   document.head.append(链);
 }
 // 汉语：进出桌面：图形桌面任务拿到屏幕时只留画布，退出后回到命令行。文言：入出桌面：图形桌面之务得屏则惟留画布，退则复命令行。
-const 示屏 = 开 => { document.body.classList.toggle('桌面中', 开); if (!开) 终端.聚焦(); };
-const 出 = (流, 文) => 终端.写(文);
+const 示屏 = 开 => { document.body.classList.toggle('桌面中', 开); 载入.textContent = 开 ? "正在绘制桌面…" : ""; if (!开 && !分卷) 终端.聚焦(); };
+const 出 = (流, 文) => { 终端.写(文); if (分卷 && 流 === 2) 状态.textContent = 文; };
 // 汉语：页脚写语言仓提交号（站点发布时写在 /操作系统/来源提交），报问题时对得上是哪一版。文言：页脚书语言仓之提交号（站布时书于 /操作系统/来源提交），报误则知其版。
 fetch(new URL('../来源提交', location.href)).then(回 => (回.ok ? 回.text() : '')).then(号 => {
   号 = 号.trim();
@@ -67,14 +76,14 @@ fetch(new URL('../来源提交', location.href)).then(回 => (回.ok ? 回.text(
   document.getElementById('提交').append(' · ', 链);
 }).catch(() => {});
 try {
-  会话 = await 起行在({快照们, 桌面快照, 出, 示屏, 报: 文 => { 状态.textContent = 文; }});
+  会话 = await 起行在({快照们, 桌面快照, 分卷, 出, 示屏, 报: 文 => { (document.body.classList.contains("桌面中") ? 载入 : 状态).textContent = 文; }});
   // 汉语：留给浏览器控制台查看任务表与文件（只读的调试入口）。文言：留之以供浏览器控制台察任务表与文件。
   globalThis.网页行在 = 会话;
-  状态.textContent = '开机壳已起：点屏幕打字';
-  终端.聚焦();
+  if (会话.壳号) { document.getElementById('命令行').hidden = false; 状态.textContent = '开机壳已起：点屏幕打字'; 终端.聚焦(); }
   const 记录 = await 会话.完成;
-  状态.textContent = '开机壳已退出，退出码 ' + 记录.码;
+  状态.textContent = (会话.壳号 ? '开机壳' : '桌面') + '已退出，退出码 ' + 记录.码;
 } catch (错) {
+  示屏(false);
   状态.textContent = '启动失败：' + (错?.message ?? 错);
   console.error(错);
 }
