@@ -561,7 +561,7 @@
 　若「为零」于「第」则
 　　「静态文」于『PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin』
 　否则若「第」等于「一」则
-　　「静态文」于『HOME=/root』
+　　若（「格取四」于「格身份」）等于「一零零零」则「静态文」于『HOME=/home/yuyan』否则「静态文」于『HOME=/root』
 　否则若「第」等于「二」则
 　　「静态文」于『TERM=vt100』
 　否则若「第」等于「三」则
