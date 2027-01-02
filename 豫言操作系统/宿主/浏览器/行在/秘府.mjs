@@ -49,9 +49,10 @@ export function 改区(旧, 新) {
 
 // 文言：举秘府之树而读入。汉语：把秘府里的一棵树读进内存文件系统（文件的修改时间取写回的时间）。
 //   快照树整棵不在秘府里，但暂用的 /tmp 底下有共享缓存要读，所以目录要下探，只按“当存”取舍。
-async function 读入(柄, 径, 系统) {
+async function 读入(柄, 径, 系统, 缓存稍后 = false) {
   for await (const [名, 子] of 柄.entries()) {
     const 全 = 子径(径, 名);
+    if (缓存稍后 && 全 === '/tmp') continue;
     if (子.kind === 'directory') {
       if (当存(全)) 系统.建目录(全);
       if (当存(全) || 缓存根.startsWith(全 + '/')) await 读入(子, 全, 系统);
@@ -125,13 +126,21 @@ function 清旧号(系统) {
 // 文言：接秘府：读入其树，而后截内存文件系统之改以书回。返 {可写, 刷, 等}。
 // 汉语：接上秘府：先把秘府里的树读进内存文件系统，再截下内存文件系统的改动（写、删、改名、建目录）稍后写回。
 //   返回 {可写, 刷, 等}：可写说明本页是否写回，刷() 立刻写回积下的改动，等() 候写回办完；报错(文) 收写回失败的说明。
-export async function 接秘府(系统, {报错 = () => {}, 稍候毫秒 = 300} = {}) {
+export async function 接秘府(系统, {报错 = () => {}, 稍候毫秒 = 300, 缓存稍后 = false} = {}) {
   if (typeof navigator === 'undefined' || !navigator.storage?.getDirectory) return {可写: false, 刷: async () => {}, 等: async () => {}};
   const 根柄 = await (await navigator.storage.getDirectory()).getDirectoryHandle('网页行在', {create: true});
-  await 读入(根柄, '/', 系统);
+  // 汉语：延后装入的快照和旧缓存沿用开机时的写入方法，避免原样写回。文言：后载之卷亦循初法，毋重书之。
+  const 初装 = {写: 系统.写.bind(系统), 建目录: 系统.建目录.bind(系统)};
+  await 读入(根柄, '/', 初装, 缓存稍后);
+  const 补缓存 = async () => {
+    for await (const [名, 子] of 根柄.entries()) {
+      if (名 === 'tmp' && 子.kind === 'directory') await 读入(子, '/tmp', 初装);
+    }
+    if (可写) 清旧号(系统);
+  };
   const 可写 = typeof FileSystemFileHandle !== 'undefined' && 'createWritable' in FileSystemFileHandle.prototype
     && await new Promise(成 => navigator.locks?.request('网页行在秘府', {ifAvailable: true}, 锁 => { 成(Boolean(锁)); return 锁 ? new Promise(() => {}) : undefined; }) ?? 成(true));
-  if (!可写) return {可写, 刷: async () => {}, 等: async () => {}};
+  if (!可写) return {可写, 补缓存, 刷: async () => {}, 等: async () => {}};
   let 链 = Promise.resolve(), 定时 = null;
   // 文言：脏：径与所改之区（无则整篇，或已删、已改类而须依内存之状定）。汉语：待写回的路径与它改动的区段（null 表示整篇写，或已删、已换了类，到时按内存里的样子定）。
   const 脏 = new Map();
@@ -172,5 +181,5 @@ export async function 接秘府(系统, {报错 = () => {}, 稍候毫秒 = 300} 
   // 文言：缓存根下旧语义号之目开机即删。汉语：开机时删去缓存根下旧语义号的目录（经上面的记，稍后写回秘府）。
   清旧号(系统);
   globalThis.addEventListener?.('pagehide', () => { if (脏.size) 刷(); });
-  return {可写, 刷, 等: () => 链};
+  return {可写, 补缓存, 刷, 等: () => 链};
 }
